@@ -1,66 +1,15 @@
 import usePartidaStore from "../../store/partida";
 import Card from "./Card";
-import usePlayersStore from "../../store/players";
 
 const CartasMesa = () => {
-	const { mesa, cardSelected, addCardMesa, turnoPlayer, getCard, cambiarTurno, backCard, setMsn, cardsSteals } = usePartidaStore(state => ({
+	const { mesa, jugarCarta } = usePartidaStore(state => ({
 		mesa: state.mesa,
-		orderMesa: state.orderMesa,
-		cardSelected: state.cardSelected,
-		addCardMesa: state.addCardMesa,
-		turnoPlayer: state.turnoPlayer,
-		getCard: state.getCard,
-		cambiarTurno: state.cambiarTurno,
-		backCard: state.backCard,
-		setMsn: state.setMsn,
-		cardsSteals: state.cardsSteals
+		jugarCarta: state.jugarCarta,
 	}));
 
-	const { pushCardPlayer, stealCard, players } = usePlayersStore(state => ({
-		pushCardPlayer: state.pushCardPlayer,
-		stealCard: state.stealCard,
-		players: state.players,
-	}))
-
+	// index es el hueco: -1 antes de la primera carta, y k despues de mesa[k]
 	const handleClickPosition = (index) => {
-		let correcto = false;
-		if (Object.entries(cardSelected).length === 0) {
-			setMsn("SELECT A CARD", 2)
-		} else {
-			switch (true) {
-				case index === -1:
-					correcto = Number(mesa[index + 1].year) > Number(cardSelected.year) && true
-					break;
-				case index === (mesa.length - 1):
-					correcto = Number(mesa[index].year) < Number(cardSelected.year) && true
-					break;
-
-				default:
-					if (Number(mesa[index].year) < Number(cardSelected.year) && Number(cardSelected.year) < Number(mesa[index + 1].year)) {
-						correcto = true
-					}
-					break;
-			}
-			if (correcto) {
-				addCardMesa(cardSelected)
-				setMsn("¡¡ CORRECT !!", 1)
-			} else {
-				setMsn("ERROR :(", 0)
-				/*
-				veces que se roba del mazo. Tengo que mejorarlo
-				 */			
-				console.log(cardsSteals);	
-				for ( let i = 1; i <= cardsSteals; i++){
-					stealCard(turnoPlayer, getCard())
-				}
-				
-				//stealCard(turnoPlayer, getCard())
-				backCard(cardSelected)
-			}
-			pushCardPlayer(turnoPlayer, cardSelected.id);
-			cambiarTurno(players);
-			//setMsn(`TURNO DE ${players[turnoPlayer].nick}`,0)
-		}
+		jugarCarta(index);
 	}
 
 	return (

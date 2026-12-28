@@ -1,14 +1,10 @@
-import { useEffect, useState } from "react";
-import usePlayersStore from "../../store/players";
 import Card from "./Card";
+import usePlayersStore from "../../store/players";
 import usePartidaStore from "../../store/partida";
 
 const Player = () => {
 
-  const [player, setPlayer] = useState([])
-
-  const { getPlayer, players } = usePlayersStore(state => ({
-    getPlayer: state.getPlayer,
+  const { players } = usePlayersStore(state => ({
     players: state.players
   }))
 
@@ -16,9 +12,8 @@ const Player = () => {
     turnoPlayer: state.turnoPlayer
   }))
 
-  useEffect(() => {
-    setPlayer(getPlayer(turnoPlayer))
-  }, [players, turnoPlayer, getPlayer])
+  // Jugador de turno, leido directamente del store para no mostrar datos anteriores
+  const player = players[turnoPlayer] ?? { nick: "", cards: [] };
 
 
   return (
@@ -26,7 +21,7 @@ const Player = () => {
       <div className="flex flex-col border-4 mx-10 p-10 rounded-lg border-white overflow-x-auto ">
         <div className="flex flex-full flex-row place-content-center">
           {
-            player.cards?.map((carta, index) => {
+            player.cards.map((carta, index) => {
               return (
                 <div key={index}>
                   <Card {...carta} index={index} selectable showImage />

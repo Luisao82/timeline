@@ -1,18 +1,13 @@
-import { useEffect, useState } from "react";
 import Card from "./Card";
 import usePartidaStore from "../../store/partida";
 
 const Deck = () => {
 
-  const [card, setCard] = useState({})
-  const { nextCardMazo, mazo } = usePartidaStore(state => ({
-    nextCardMazo: state.nextCardMazo,
+  // Carta visible del mazo; con el mazo vacio no se muestra ninguna
+  const { mazo } = usePartidaStore(state => ({
     mazo: state.mazo
   }))
-
-  useEffect(() => {
-    setCard(nextCardMazo);
-  }, [mazo, nextCardMazo])
+  const card = mazo[0] ?? {};
 
   return (
     <div className="flex flex-col border-4 mx-10 px-10 py-5 rounded-lg border-white w-full h-full text-center">

@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import usePartidaStore from "../../store/partida";
 import usePlayersStore from "../../store/players";
 import { useNavigate } from "react-router-dom";
@@ -9,44 +9,39 @@ const Inicio = () => {
 
   const navigate = useNavigate();
   const [nick, setNick] = useState([])
-  const { getCard, nCartas, initMesa } = usePartidaStore(state => ({
-    shuffleCards: state.shuffleCards,
-    mazo: state.mazo,
-    getCard: state.getCard,
-    nCartas: state.nCartas,
-    initMesa: state.initMesa,
-    mesa: state.mesa
+
+  const { iniciarPartida, reiniciarPartida } = usePartidaStore(state => ({
+    iniciarPartida: state.iniciarPartida,
+    reiniciarPartida: state.reiniciarPartida,
   }));
 
-  const { createPlayer, nPlayers, setNPlayers } = usePlayersStore(state => ({
-    createPlayer: state.createPlayer,
-    players: state.players,
+  const { nPlayers, setNPlayers } = usePlayersStore(state => ({
     nPlayers: state.nPlayers,
     setNPlayers: state.setNPlayers,
-
   }))
 
+  // Entrar o volver a "/" empieza siempre desde cero: sin jugadores, con el mazo completo.
+  useEffect(() => {
+    reiniciarPartida();
+  }, [reiniciarPartida])
+
   const handleClickJugar = () => {
-    nick.length ? generarPartida() : alert("Debes introducir un Nick")
+    // nick[0] no se usa: los jugadores son 1..nPlayers
+    const nicks = [];
+    for (let i = 1; i <= nPlayers; i++) {
+      const texto = (nick[i] ?? "").trim();
+      if (texto === "") {
+        alert("Debes introducir un Nick");
+        return;
+      }
+      nicks.push(texto);
+    }
+    iniciarPartida(nicks);
+    navigate('/Partida');
   };
 
-  const handleClickNJugadores = (num) => setNPlayers(num);
+  const handleClickNJugadores = (num) => setNPlayers(Number(num));
 
-  const generarPartida = () => {
-
-    for (var i = 1; i <= nPlayers; i++) {
-      let cards = [];
-      for (let i = 1; i <= nCartas; i++) {
-        cards = cards.concat(getCard());
-      }
-      createPlayer(i, nick[i], cards)
-
-    }
-    initMesa();
-    navigate('/Partida')
-
-  }
-  //console.log(nPlayers);
   return (
     <div className=" bg-fondo bg-cover">
       {nPlayers ? <RegJugadores onHandleClickJugar={handleClickJugar} setNick={setNick} nick={nick} /> : <NJugadores onHandleClickNJugardor={handleClickNJugadores} />}

@@ -10,9 +10,9 @@ const App = () => {
     
    }));
 
+  // Llena el mazo al arrancar. Es idempotente: StrictMode puede ejecutar el efecto dos veces.
   useEffect(() => {
-    getCards().catch(null);
-      
+    getCards();
   },[getCards])
 
   return (

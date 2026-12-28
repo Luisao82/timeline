@@ -16,13 +16,13 @@ const Configuration = () => {
   const [cards, setCards] = useState(nCartas)
 
   const handleChangeDificult = (e) => {    
-    setDificult(e.target.value)
-    setCardsSteal(e.target.value)
+    setDificult(Number(e.target.value))
+    setCardsSteal(Number(e.target.value))
   }
 
   const handleChangeCards = (e) => {
-    setNCards(e.target.value)
-    setCards(e.target.value)
+    setNCards(Number(e.target.value))
+    setCards(Number(e.target.value))
   }
 
   const navigate = useNavigate();
@@ -35,11 +35,11 @@ const Configuration = () => {
         <label className="flex place-content-center text-6xl font-lilita text-white">Configuration</label>
         <div className="flex flex-col p-3">
           <div className=" font-lilita text-3xl text-white">
-            <lable>Dificult</lable>
+            <label>Dificult</label>
             <input className=" bg-black" type='range' min='1' max='3' value={dificult} onChange={handleChangeDificult}/> {dificult}
           </div>
           <div className=" font-lilita text-lg text-white">
-            <lable>Nº Cards</lable>
+            <label>Nº Cards</label>
             <input type='range' min='5' max='8' value={cards} onChange={handleChangeCards}/> {cards}
             </div>
         </div>  

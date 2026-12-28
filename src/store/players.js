@@ -54,36 +54,18 @@ const usePlayersStore = create((set, get) => ({
 
   },
 
+  /* Si no hay carta (mazo vacio) no hace nada */
   stealCard: (indexPlayer, objCardSteal) => {
-    if (objCardSteal) {
-      const playersTemp = get().players;
-      let playersNew = [];
-
-      playersTemp.map((player, index) => {
-        //debugger
-        if (index === indexPlayer) {
-          let newCardsPlayer = []
-          newCardsPlayer = player.cards.concat(objCardSteal)
-          const objPlayNew = {
-            id: player.id,
-            nick: player.nick,
-            cards: newCardsPlayer
-          }
-
-          playersNew = playersNew.concat(objPlayNew)
-        } else {
-          playersNew = playersNew.concat(player)
-        }
-
-        return null
-
-      })
-
-      set({ players: playersNew })
-    } else {
-      console.log("fin de mazo");
+    if (!objCardSteal) {
+      return;
     }
-
+    const playersNew = get().players.map((player, index) => {
+      if (index === indexPlayer) {
+        return { id: player.id, nick: player.nick, cards: player.cards.concat(objCardSteal) };
+      }
+      return player;
+    });
+    set({ players: playersNew });
   }
 }))
 

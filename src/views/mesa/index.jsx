@@ -5,8 +5,17 @@ import ListPlayers from "../../components/mesa/ListPlayers"
 import Deck from "../../components/mesa/Deck";
 import SelectedCarddBoard from "../../components/mesa/SelectedCardBoard";
 import logo from "../../assets/Logo.png"
+import { Navigate } from "react-router-dom";
+import usePlayersStore from "../../store/players";
 
 const Mesa = () => {
+  const nJugadores = usePlayersStore((state) => state.players.length);
+
+  // Sin jugadores (entrada directa o recarga) no hay partida: volver al inicio.
+  if (nJugadores === 0) {
+    return <Navigate to="/" replace />;
+  }
+
   return (
     <div className="flex flex-row bg-fondo bg-green-900">
       <div className="w-4/5 h-screen bg-cover bg-fondo p-1">
