@@ -1,4 +1,3 @@
-import axios from "axios";
 import { create } from "zustand";
 import cartas from "../assets/cartas.json";
 
@@ -28,12 +27,7 @@ const usePartidaStore = create((set, get) => ({
 	Metodo para recoger todas las cartas
 	*/
 	getCards: async () => {
-		// server-json
-		/*
-		const resultado = await axios.get("http://localhost:3001/cartas/")				
-		set({ mazo: resultado.data.sort(function () { return Math.random() - 0.5 }) })
-		*/
-		// directamente al json 
+		// directamente al json
 		const resultado = cartas		
 		set({ mazo: resultado.cartas.sort(function () { return Math.random() - 0.5 }) })
 	},
