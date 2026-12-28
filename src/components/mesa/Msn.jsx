@@ -1,3 +1,4 @@
+import useArrastreStore from "../../store/arrastre"
 import usePartidaStore from "../../store/partida"
 import usePlayersStore from "../../store/players"
 import Icono from "../ui/Iconos";
@@ -29,16 +30,17 @@ el resultado de la ultima jugada hasta que el jugador siguiente elija carta.
 const Msn = ({ jugada = null }) => {
   const msn = usePartidaStore((state) => state.msn);
   const cardSelected = usePartidaStore((state) => state.cardSelected);
+  const arrastrando = useArrastreStore((state) => state.arrastrando);
   const terminada = usePartidaStore((state) => state.partidaTerminada);
   const turnoPlayer = usePartidaStore((state) => state.turnoPlayer);
   const nick = usePlayersStore((state) => state.players[turnoPlayer]?.nick);
 
   let tipo = "guia";
   let titulo = "Elige una carta";
-  let detalle = `Toca una carta de la mano de ${nick}.`;
+  let detalle = `Arrastra una carta de la mano de ${nick} a la línea de tiempo.`;
   if (cardSelected.id !== undefined) {
     titulo = "¿Dónde va?";
-    detalle = `Toca un hueco + para colocar «${cardSelected.title}».`;
+    detalle = `${arrastrando ? "Suéltala en" : "Elige"} un hueco + para colocar «${cardSelected.title}».`;
   } else if (msn.type !== undefined) {
     tipo = msn.type;
     titulo = msn.text;
