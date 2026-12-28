@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.5.2] - 2026-12-28
+
+### Cambiado
+- El título de la línea de tiempo y el de la mano van en una franja propia, y la sombra de los lados ya no parece cortada.
+
 ## [0.5.1] - 2026-12-28
 
 ### Añadido
