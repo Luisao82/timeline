@@ -1,10 +1,12 @@
 import { useState } from "react";
 import usePartidaStore from "../../store/partida";
+import { buscarTema } from "../../temas";
 import Boton from "../ui/Boton";
 import Modal from "../ui/Modal";
 
 const MenuPartida = ({ onCerrar, onSalir }) => {
   const cardsSteals = usePartidaStore((state) => state.cardsSteals);
+  const tema = buscarTema(usePartidaStore((state) => state.tema));
   const terminada = usePartidaStore((state) => state.partidaTerminada);
   const [confirmando, setConfirmando] = useState(false);
 
@@ -27,6 +29,7 @@ const MenuPartida = ({ onCerrar, onSalir }) => {
         <li>Suéltala en el hueco <strong>+</strong> donde creas que va. Si la sueltas fuera, vuelve a tu mano y no pierdes el turno.</li>
         <li>Si aciertas, se queda en la mesa. Si fallas, vuelve al mazo y robas {cardsSteals} {cardsSteals === 1 ? "carta" : "cartas"}.</li>
       </ol>
+      <p className="mt-3"><strong>Tema: {tema.nombre}.</strong> {tema.regla}</p>
       <p className="mt-3">Gana quien antes se quede sin cartas. Los demás siguen hasta terminar las suyas.</p>
       <p className="mt-3 text-sm">Con teclado: elige la carta con Intro y después el hueco.</p>
       <div className="mt-5 flex flex-col gap-3">

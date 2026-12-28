@@ -31,8 +31,10 @@ const Mesa = () => {
 
   const cerrar = () => setAbierto(null);
   const salir = () => navigate("/");
+  const nicks = () => usePlayersStore.getState().players.map((j) => j.nick);
+  const cambiarTema = () => navigate("/", { state: { nicks: nicks() } });
   const repetir = () => {
-    iniciarPartida(usePlayersStore.getState().players.map((j) => j.nick));
+    iniciarPartida(nicks());
     setJugada(null);
     setFinVisto(false);
   };
@@ -67,7 +69,7 @@ const Mesa = () => {
       )}
       {abierto === "menu" && <MenuPartida onCerrar={cerrar} onSalir={salir} />}
       {terminada && !finVisto && !abierto && (
-        <FinPartida onCerrar={() => setFinVisto(true)} onRepetir={repetir} onCambiar={salir} />
+        <FinPartida onCerrar={() => setFinVisto(true)} onRepetir={repetir} onTema={cambiarTema} onCambiar={salir} />
       )}
     </div>
   )

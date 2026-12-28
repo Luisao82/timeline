@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#1f5f5b" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#7fb5a5" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#fcd34d" stroke-width="5" d="M200 64Q204 80 220 84Q204 88 200 104Q196 88 180 84Q196 80 200 64Z"/>
+<path fill="#fcd34d" stroke-width="5" d="M88 174Q92.4 191.6 110 196Q92.4 200.4 88 218Q83.6 200.4 66 196Q83.6 191.6 88 174Z"/>
+<path fill="#fcd34d" stroke-width="5" d="M312 174Q316.4 191.6 334 196Q316.4 200.4 312 218Q307.6 200.4 290 196Q307.6 191.6 312 174Z"/>
+<path fill="#fcd34d" stroke-width="5" d="M200 288Q204.8 307.2 224 312Q204.8 316.8 200 336Q195.2 316.8 176 312Q195.2 307.2 200 288Z"/>
+<path stroke="#2b1608" stroke-width="38" d="M156.4 248L316 80"/>
+<path stroke="#b5402a" stroke-width="24" d="M156.4 248L316 80"/>
+<path stroke="#fdf0cf" stroke-width="5" d="M170.1 233.6L311.4 84.8"/>
+<path stroke="#2b1608" stroke-width="42" d="M88 320L149.6 255.2"/>
+<path stroke="#d97706" stroke-width="28" d="M88 320L149.6 255.2"/>
+<path stroke="#78350f" stroke-width="10" d="M88 320L149.6 255.2" transform="translate(6 4)"/>
+<path stroke="#2b1608" stroke-width="28" stroke-dasharray="6 9" stroke-linecap="butt" d="M92.6 315.2L129 276.8"/>
+<path stroke="#2b1608" stroke-width="38" d="M243.6 248L84 80"/>
+<path stroke="#7fb5a5" stroke-width="24" d="M243.6 248L84 80"/>
+<path stroke="#fdf0cf" stroke-width="5" d="M229.9 233.6L88.6 84.8"/>
+<path stroke="#2b1608" stroke-width="42" d="M312 320L250.4 255.2"/>
+<path stroke="#d97706" stroke-width="28" d="M312 320L250.4 255.2"/>
+<path stroke="#78350f" stroke-width="10" d="M312 320L250.4 255.2" transform="translate(6 4)"/>
+<path stroke="#2b1608" stroke-width="28" stroke-dasharray="6 9" stroke-linecap="butt" d="M307.4 315.2L271 276.8"/>
+</g>
+</svg>

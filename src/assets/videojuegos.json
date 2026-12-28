@@ -1,0 +1,904 @@
+{
+  "cartas": [
+    {
+      "id": 201,
+      "year": "1962",
+      "yearShow": "1962",
+      "title": "Spacewar!",
+      "description": "Ordenador PDP-1. Steve Russell y otros, MIT",
+      "img": "cartas/201.svg",
+      "details": ""
+    },
+    {
+      "id": 202,
+      "year": "1972",
+      "yearShow": "1972",
+      "title": "Pong",
+      "description": "Recreativa. Atari",
+      "img": "cartas/202.svg",
+      "details": ""
+    },
+    {
+      "id": 203,
+      "year": "1976",
+      "yearShow": "1976",
+      "title": "Breakout",
+      "description": "Recreativa. Atari",
+      "img": "cartas/203.svg",
+      "details": ""
+    },
+    {
+      "id": 204,
+      "year": "1978",
+      "yearShow": "1978",
+      "title": "Space Invaders",
+      "description": "Recreativa. Taito",
+      "img": "cartas/204.svg",
+      "details": ""
+    },
+    {
+      "id": 205,
+      "year": "1979",
+      "yearShow": "1979",
+      "title": "Asteroids",
+      "description": "Recreativa. Atari",
+      "img": "cartas/205.svg",
+      "details": ""
+    },
+    {
+      "id": 206,
+      "year": "1979",
+      "yearShow": "1979",
+      "title": "Galaxian",
+      "description": "Recreativa. Namco",
+      "img": "cartas/206.svg",
+      "details": ""
+    },
+    {
+      "id": 207,
+      "year": "1980",
+      "yearShow": "1980",
+      "title": "Pac-Man",
+      "description": "Recreativa. Namco",
+      "img": "cartas/207.svg",
+      "details": ""
+    },
+    {
+      "id": 208,
+      "year": "1980",
+      "yearShow": "1980",
+      "title": "Missile Command",
+      "description": "Recreativa. Atari",
+      "img": "cartas/208.svg",
+      "details": ""
+    },
+    {
+      "id": 209,
+      "year": "1980",
+      "yearShow": "1980",
+      "title": "Battlezone",
+      "description": "Recreativa. Atari",
+      "img": "cartas/209.svg",
+      "details": ""
+    },
+    {
+      "id": 210,
+      "year": "1981",
+      "yearShow": "1981",
+      "title": "Donkey Kong",
+      "description": "Recreativa. Nintendo",
+      "img": "cartas/210.svg",
+      "details": ""
+    },
+    {
+      "id": 211,
+      "year": "1981",
+      "yearShow": "1981",
+      "title": "Frogger",
+      "description": "Recreativa. Konami",
+      "img": "cartas/211.svg",
+      "details": ""
+    },
+    {
+      "id": 212,
+      "year": "1981",
+      "yearShow": "1981",
+      "title": "Galaga",
+      "description": "Recreativa. Namco",
+      "img": "cartas/212.svg",
+      "details": ""
+    },
+    {
+      "id": 213,
+      "year": "1982",
+      "yearShow": "1982",
+      "title": "Pitfall!",
+      "description": "Atari 2600. Activision",
+      "img": "cartas/213.svg",
+      "details": ""
+    },
+    {
+      "id": 214,
+      "year": "1982",
+      "yearShow": "1982",
+      "title": "Q*bert",
+      "description": "Recreativa. Gottlieb",
+      "img": "cartas/214.svg",
+      "details": ""
+    },
+    {
+      "id": 215,
+      "year": "1982",
+      "yearShow": "1982",
+      "title": "Pole Position",
+      "description": "Recreativa. Namco",
+      "img": "cartas/215.svg",
+      "details": ""
+    },
+    {
+      "id": 216,
+      "year": "1982",
+      "yearShow": "1982",
+      "title": "Dig Dug",
+      "description": "Recreativa. Namco",
+      "img": "cartas/216.svg",
+      "details": ""
+    },
+    {
+      "id": 217,
+      "year": "1983",
+      "yearShow": "1983",
+      "title": "Manic Miner",
+      "description": "ZX Spectrum. Matthew Smith",
+      "img": "cartas/217.svg",
+      "details": ""
+    },
+    {
+      "id": 218,
+      "year": "1983",
+      "yearShow": "1983",
+      "title": "Atic Atac",
+      "description": "ZX Spectrum. Ultimate Play the Game",
+      "img": "cartas/218.svg",
+      "details": ""
+    },
+    {
+      "id": 219,
+      "year": "1983",
+      "yearShow": "1983",
+      "title": "Jetpac",
+      "description": "ZX Spectrum. Ultimate Play the Game",
+      "img": "cartas/219.svg",
+      "details": ""
+    },
+    {
+      "id": 220,
+      "year": "1983",
+      "yearShow": "1983",
+      "title": "Dragon's Lair",
+      "description": "Recreativa. Cinematronics",
+      "img": "cartas/220.svg",
+      "details": ""
+    },
+    {
+      "id": 221,
+      "year": "1983",
+      "yearShow": "1983",
+      "title": "Lode Runner",
+      "description": "Apple II. Brøderbund",
+      "img": "cartas/221.svg",
+      "details": ""
+    },
+    {
+      "id": 222,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Tetris",
+      "description": "Ordenador Elektronika 60. Alekséi Pázhitnov",
+      "img": "cartas/222.svg",
+      "details": ""
+    },
+    {
+      "id": 223,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Knight Lore",
+      "description": "ZX Spectrum. Ultimate Play the Game",
+      "img": "cartas/223.svg",
+      "details": ""
+    },
+    {
+      "id": 224,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Elite",
+      "description": "BBC Micro. David Braben e Ian Bell",
+      "img": "cartas/224.svg",
+      "details": ""
+    },
+    {
+      "id": 225,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Jet Set Willy",
+      "description": "ZX Spectrum. Matthew Smith",
+      "img": "cartas/225.svg",
+      "details": ""
+    },
+    {
+      "id": 226,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Duck Hunt",
+      "description": "NES. Nintendo",
+      "img": "cartas/226.svg",
+      "details": ""
+    },
+    {
+      "id": 227,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Boulder Dash",
+      "description": "Atari 8 bits. First Star Software",
+      "img": "cartas/227.svg",
+      "details": ""
+    },
+    {
+      "id": 228,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Karateka",
+      "description": "Apple II. Jordan Mechner",
+      "img": "cartas/228.svg",
+      "details": ""
+    },
+    {
+      "id": 229,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Super Mario Bros.",
+      "description": "NES. Nintendo",
+      "img": "cartas/229.svg",
+      "details": ""
+    },
+    {
+      "id": 230,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Gauntlet",
+      "description": "Recreativa. Atari Games",
+      "img": "cartas/230.svg",
+      "details": ""
+    },
+    {
+      "id": 231,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Ghosts 'n Goblins",
+      "description": "Recreativa. Capcom",
+      "img": "cartas/231.svg",
+      "details": ""
+    },
+    {
+      "id": 232,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Commando",
+      "description": "Recreativa. Capcom",
+      "img": "cartas/232.svg",
+      "details": ""
+    },
+    {
+      "id": 233,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Abu Simbel Profanation",
+      "description": "ZX Spectrum. Dinamic",
+      "img": "cartas/233.svg",
+      "details": ""
+    },
+    {
+      "id": 234,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Saboteur!",
+      "description": "ZX Spectrum. Durell Software",
+      "img": "cartas/234.svg",
+      "details": ""
+    },
+    {
+      "id": 235,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "The Way of the Exploding Fist",
+      "description": "Commodore 64. Beam Software",
+      "img": "cartas/235.svg",
+      "details": ""
+    },
+    {
+      "id": 236,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "The Legend of Zelda",
+      "description": "NES. Nintendo",
+      "img": "cartas/236.svg",
+      "details": ""
+    },
+    {
+      "id": 237,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Bubble Bobble",
+      "description": "Recreativa. Taito",
+      "img": "cartas/237.svg",
+      "details": ""
+    },
+    {
+      "id": 238,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Arkanoid",
+      "description": "Recreativa. Taito",
+      "img": "cartas/238.svg",
+      "details": ""
+    },
+    {
+      "id": 239,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Out Run",
+      "description": "Recreativa. Sega",
+      "img": "cartas/239.svg",
+      "details": ""
+    },
+    {
+      "id": 240,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Metroid",
+      "description": "NES. Nintendo",
+      "img": "cartas/240.svg",
+      "details": ""
+    },
+    {
+      "id": 241,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Castlevania",
+      "description": "NES. Konami",
+      "img": "cartas/241.svg",
+      "details": ""
+    },
+    {
+      "id": 242,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Dragon Quest",
+      "description": "NES. Enix",
+      "img": "cartas/242.svg",
+      "details": ""
+    },
+    {
+      "id": 243,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Livingstone, supongo",
+      "description": "Amstrad CPC. Opera Soft",
+      "img": "cartas/243.svg",
+      "details": ""
+    },
+    {
+      "id": 244,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "La abadía del crimen",
+      "description": "Amstrad CPC. Opera Soft",
+      "img": "cartas/244.svg",
+      "details": ""
+    },
+    {
+      "id": 245,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Fernando Martín Basket Master",
+      "description": "ZX Spectrum. Dinamic",
+      "img": "cartas/245.svg",
+      "details": ""
+    },
+    {
+      "id": 246,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Game Over",
+      "description": "ZX Spectrum. Dinamic",
+      "img": "cartas/246.svg",
+      "details": ""
+    },
+    {
+      "id": 247,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Final Fantasy",
+      "description": "NES. Square",
+      "img": "cartas/247.svg",
+      "details": ""
+    },
+    {
+      "id": 248,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Mega Man",
+      "description": "NES. Capcom",
+      "img": "cartas/248.svg",
+      "details": ""
+    },
+    {
+      "id": 249,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Street Fighter",
+      "description": "Recreativa. Capcom",
+      "img": "cartas/249.svg",
+      "details": ""
+    },
+    {
+      "id": 250,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "R-Type",
+      "description": "Recreativa. Irem",
+      "img": "cartas/250.svg",
+      "details": ""
+    },
+    {
+      "id": 251,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Metal Gear",
+      "description": "MSX2. Konami",
+      "img": "cartas/251.svg",
+      "details": ""
+    },
+    {
+      "id": 252,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Maniac Mansion",
+      "description": "Commodore 64. Lucasfilm Games",
+      "img": "cartas/252.svg",
+      "details": ""
+    },
+    {
+      "id": 253,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Contra",
+      "description": "Recreativa. Konami",
+      "img": "cartas/253.svg",
+      "details": ""
+    },
+    {
+      "id": 254,
+      "year": "1989",
+      "yearShow": "1989",
+      "title": "Prince of Persia",
+      "description": "Apple II. Brøderbund",
+      "img": "cartas/254.svg",
+      "details": ""
+    },
+    {
+      "id": 255,
+      "year": "1989",
+      "yearShow": "1989",
+      "title": "SimCity",
+      "description": "Macintosh. Maxis",
+      "img": "cartas/255.svg",
+      "details": ""
+    },
+    {
+      "id": 256,
+      "year": "1989",
+      "yearShow": "1989",
+      "title": "Golden Axe",
+      "description": "Recreativa. Sega",
+      "img": "cartas/256.svg",
+      "details": ""
+    },
+    {
+      "id": 257,
+      "year": "1990",
+      "yearShow": "1990",
+      "title": "The Secret of Monkey Island",
+      "description": "PC. Lucasfilm Games",
+      "img": "cartas/257.svg",
+      "details": ""
+    },
+    {
+      "id": 258,
+      "year": "1991",
+      "yearShow": "1991",
+      "title": "Lemmings",
+      "description": "Amiga. DMA Design",
+      "img": "cartas/258.svg",
+      "details": ""
+    },
+    {
+      "id": 259,
+      "year": "1991",
+      "yearShow": "1991",
+      "title": "Civilization",
+      "description": "PC. MicroProse",
+      "img": "cartas/259.svg",
+      "details": ""
+    },
+    {
+      "id": 260,
+      "year": "1991",
+      "yearShow": "1991",
+      "title": "Sonic the Hedgehog",
+      "description": "Mega Drive. Sega",
+      "img": "cartas/260.svg",
+      "details": ""
+    },
+    {
+      "id": 261,
+      "year": "1991",
+      "yearShow": "1991",
+      "title": "Another World",
+      "description": "Amiga. Éric Chahi",
+      "img": "cartas/261.svg",
+      "details": ""
+    },
+    {
+      "id": 262,
+      "year": "1992",
+      "yearShow": "1992",
+      "title": "Wolfenstein 3D",
+      "description": "PC. id Software",
+      "img": "cartas/262.svg",
+      "details": ""
+    },
+    {
+      "id": 263,
+      "year": "1992",
+      "yearShow": "1992",
+      "title": "Super Mario Kart",
+      "description": "Super Nintendo. Nintendo",
+      "img": "cartas/263.svg",
+      "details": ""
+    },
+    {
+      "id": 264,
+      "year": "1992",
+      "yearShow": "1992",
+      "title": "Mortal Kombat",
+      "description": "Recreativa. Midway",
+      "img": "cartas/264.svg",
+      "details": ""
+    },
+    {
+      "id": 265,
+      "year": "1992",
+      "yearShow": "1992",
+      "title": "Alone in the Dark",
+      "description": "PC. Infogrames",
+      "img": "cartas/265.svg",
+      "details": ""
+    },
+    {
+      "id": 266,
+      "year": "1993",
+      "yearShow": "1993",
+      "title": "Doom",
+      "description": "PC. id Software",
+      "img": "cartas/266.svg",
+      "details": ""
+    },
+    {
+      "id": 267,
+      "year": "1993",
+      "yearShow": "1993",
+      "title": "Myst",
+      "description": "Macintosh. Cyan",
+      "img": "cartas/267.svg",
+      "details": ""
+    },
+    {
+      "id": 268,
+      "year": "1993",
+      "yearShow": "1993",
+      "title": "FIFA International Soccer",
+      "description": "Mega Drive. EA Sports",
+      "img": "cartas/268.svg",
+      "details": ""
+    },
+    {
+      "id": 269,
+      "year": "1994",
+      "yearShow": "1994",
+      "title": "Tekken",
+      "description": "Recreativa. Namco",
+      "img": "cartas/269.svg",
+      "details": ""
+    },
+    {
+      "id": 270,
+      "year": "1994",
+      "yearShow": "1994",
+      "title": "Warcraft",
+      "description": "PC. Blizzard",
+      "img": "cartas/270.svg",
+      "details": ""
+    },
+    {
+      "id": 271,
+      "year": "1994",
+      "yearShow": "1994",
+      "title": "Donkey Kong Country",
+      "description": "Super Nintendo. Rare",
+      "img": "cartas/271.svg",
+      "details": ""
+    },
+    {
+      "id": 272,
+      "year": "1995",
+      "yearShow": "1995",
+      "title": "Worms",
+      "description": "Amiga. Team17",
+      "img": "cartas/272.svg",
+      "details": ""
+    },
+    {
+      "id": 273,
+      "year": "1995",
+      "yearShow": "1995",
+      "title": "Chrono Trigger",
+      "description": "Super Nintendo. Square",
+      "img": "cartas/273.svg",
+      "details": ""
+    },
+    {
+      "id": 274,
+      "year": "1996",
+      "yearShow": "1996",
+      "title": "Tomb Raider",
+      "description": "Sega Saturn. Core Design",
+      "img": "cartas/274.svg",
+      "details": ""
+    },
+    {
+      "id": 275,
+      "year": "1996",
+      "yearShow": "1996",
+      "title": "Resident Evil",
+      "description": "PlayStation. Capcom",
+      "img": "cartas/275.svg",
+      "details": ""
+    },
+    {
+      "id": 276,
+      "year": "1996",
+      "yearShow": "1996",
+      "title": "Super Mario 64",
+      "description": "Nintendo 64. Nintendo",
+      "img": "cartas/276.svg",
+      "details": ""
+    },
+    {
+      "id": 277,
+      "year": "1996",
+      "yearShow": "1996",
+      "title": "Crash Bandicoot",
+      "description": "PlayStation. Naughty Dog",
+      "img": "cartas/277.svg",
+      "details": ""
+    },
+    {
+      "id": 278,
+      "year": "1996",
+      "yearShow": "1996",
+      "title": "Pokémon Rojo y Pokémon Verde",
+      "description": "Game Boy. Game Freak",
+      "img": "cartas/278.svg",
+      "details": ""
+    },
+    {
+      "id": 279,
+      "year": "1997",
+      "yearShow": "1997",
+      "title": "Age of Empires",
+      "description": "PC. Ensemble Studios",
+      "img": "cartas/279.svg",
+      "details": ""
+    },
+    {
+      "id": 280,
+      "year": "1997",
+      "yearShow": "1997",
+      "title": "Grand Theft Auto",
+      "description": "PC. DMA Design",
+      "img": "cartas/280.svg",
+      "details": ""
+    },
+    {
+      "id": 281,
+      "year": "1997",
+      "yearShow": "1997",
+      "title": "Gran Turismo",
+      "description": "PlayStation. Polyphony Digital",
+      "img": "cartas/281.svg",
+      "details": ""
+    },
+    {
+      "id": 282,
+      "year": "1998",
+      "yearShow": "1998",
+      "title": "Half-Life",
+      "description": "PC. Valve",
+      "img": "cartas/282.svg",
+      "details": ""
+    },
+    {
+      "id": 283,
+      "year": "1998",
+      "yearShow": "1998",
+      "title": "StarCraft",
+      "description": "PC. Blizzard",
+      "img": "cartas/283.svg",
+      "details": ""
+    },
+    {
+      "id": 284,
+      "year": "1998",
+      "yearShow": "1998",
+      "title": "Commandos: Tras las líneas enemigas",
+      "description": "PC. Pyro Studios",
+      "img": "cartas/284.svg",
+      "details": ""
+    },
+    {
+      "id": 285,
+      "year": "1999",
+      "yearShow": "1999",
+      "title": "Silent Hill",
+      "description": "PlayStation. Konami",
+      "img": "cartas/285.svg",
+      "details": ""
+    },
+    {
+      "id": 286,
+      "year": "1999",
+      "yearShow": "1999",
+      "title": "RollerCoaster Tycoon",
+      "description": "PC. Chris Sawyer",
+      "img": "cartas/286.svg",
+      "details": ""
+    },
+    {
+      "id": 287,
+      "year": "2000",
+      "yearShow": "2000",
+      "title": "Los Sims",
+      "description": "PC. Maxis",
+      "img": "cartas/287.svg",
+      "details": ""
+    },
+    {
+      "id": 288,
+      "year": "2001",
+      "yearShow": "2001",
+      "title": "Halo: Combat Evolved",
+      "description": "Xbox. Bungie",
+      "img": "cartas/288.svg",
+      "details": ""
+    },
+    {
+      "id": 289,
+      "year": "2004",
+      "yearShow": "2004",
+      "title": "World of Warcraft",
+      "description": "PC. Blizzard",
+      "img": "cartas/289.svg",
+      "details": ""
+    },
+    {
+      "id": 290,
+      "year": "2005",
+      "yearShow": "2005",
+      "title": "Guitar Hero",
+      "description": "PlayStation 2. Harmonix",
+      "img": "cartas/290.svg",
+      "details": ""
+    },
+    {
+      "id": 291,
+      "year": "2006",
+      "yearShow": "2006",
+      "title": "Wii Sports",
+      "description": "Wii. Nintendo",
+      "img": "cartas/291.svg",
+      "details": ""
+    },
+    {
+      "id": 292,
+      "year": "2007",
+      "yearShow": "2007",
+      "title": "Portal",
+      "description": "PC. Valve",
+      "img": "cartas/292.svg",
+      "details": ""
+    },
+    {
+      "id": 293,
+      "year": "2007",
+      "yearShow": "2007",
+      "title": "Assassin's Creed",
+      "description": "PlayStation 3 y Xbox 360. Ubisoft",
+      "img": "cartas/293.svg",
+      "details": ""
+    },
+    {
+      "id": 294,
+      "year": "2009",
+      "yearShow": "2009",
+      "title": "Angry Birds",
+      "description": "iPhone. Rovio",
+      "img": "cartas/294.svg",
+      "details": ""
+    },
+    {
+      "id": 295,
+      "year": "2009",
+      "yearShow": "2009",
+      "title": "Plantas contra Zombis",
+      "description": "PC. PopCap",
+      "img": "cartas/295.svg",
+      "details": ""
+    },
+    {
+      "id": 296,
+      "year": "2011",
+      "yearShow": "2011",
+      "title": "Minecraft",
+      "description": "PC. Mojang. Año de la versión completa",
+      "img": "cartas/296.svg",
+      "details": ""
+    },
+    {
+      "id": 297,
+      "year": "2013",
+      "yearShow": "2013",
+      "title": "The Last of Us",
+      "description": "PlayStation 3. Naughty Dog",
+      "img": "cartas/297.svg",
+      "details": ""
+    },
+    {
+      "id": 298,
+      "year": "2016",
+      "yearShow": "2016",
+      "title": "Pokémon GO",
+      "description": "Móviles. Niantic",
+      "img": "cartas/298.svg",
+      "details": ""
+    },
+    {
+      "id": 299,
+      "year": "2018",
+      "yearShow": "2018",
+      "title": "Among Us",
+      "description": "Móviles. Innersloth",
+      "img": "cartas/299.svg",
+      "details": ""
+    },
+    {
+      "id": 300,
+      "year": "2022",
+      "yearShow": "2022",
+      "title": "Elden Ring",
+      "description": "PlayStation, Xbox y PC. FromSoftware",
+      "img": "cartas/300.svg",
+      "details": ""
+    }
+  ]
+}

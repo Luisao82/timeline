@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import cartas from "../assets/cartas.json";
+import { TEMA_INICIAL, buscarTema } from "../temas";
 import usePlayersStore from "./players";
 
 /*
@@ -26,11 +26,12 @@ export const esPosicionValida = (mesa, index, year) => {
   return izquierda <= anio && anio <= derecha;
 };
 
-const copiaCartas = () => cartas.cartas.map((carta) => ({ ...carta }));
+const copiaCartas = (tema) => buscarTema(tema).cartas.map((carta) => ({ ...carta }));
 const esCartaVacia = (carta) => carta === undefined || carta === null;
 
 const usePartidaStore = create((set, get) => ({
 
+  tema: TEMA_INICIAL, /* id del tema elegido (ver src/temas) */
   mazo: [], /* 	Array con todos las cartas barajadas.	*/
   mesa: [], /*	Array que tendrá las cartas que estan en la mesa	*/
   cardSelected: {}, /*	Carta seleccionada por el jugador 	*/
@@ -53,10 +54,10 @@ const usePartidaStore = create((set, get) => ({
   setCardsSteal: (nCards) => set({ cardsSteals: Number(nCards) }),
 
   /*
-  Llena el mazo con las 57 cartas barajadas. Crea copias: no toca el JSON importado.
+  Llena el mazo con todas las cartas del tema, barajadas. Crea copias: no toca el JSON importado.
   Si se llama de nuevo, sustituye el mazo (no lo duplica).
   */
-  getCards: () => set({ mazo: barajar(copiaCartas()) }),
+  getCards: () => set({ mazo: barajar(copiaCartas(get().tema)) }),
 
   /*
   Barajar las cartas del mazo (nueva copia)
@@ -187,11 +188,13 @@ const usePartidaStore = create((set, get) => ({
   },
 
   /*
-  Prepara una partida nueva con los nicks dados (uno por jugador, ya validados):
+  Prepara una partida nueva con los nicks dados (uno por jugador, ya validados) y el tema indicado,
+  o el mismo de antes si no se indica:
   reinicia el estado, reparte nCartas a cada jugador y pone la primera carta en la mesa.
   */
-  iniciarPartida: (nicks) => {
+  iniciarPartida: (nicks, tema = get().tema) => {
     const nCartas = get().nCartas;
+    set({ tema: buscarTema(tema).id });
     get().reiniciarPartida();
     nicks.forEach((nick, indice) => {
       const cards = [];
@@ -209,7 +212,7 @@ const usePartidaStore = create((set, get) => ({
 
   /*
   Deja la partida como nueva: sin jugadores, mesa, ganador ni mensajes, y con el mazo completo
-  barajado. Conserva la configuracion (nCartas, cardsSteals).
+  barajado. Conserva la configuracion (nCartas, cardsSteals) y el tema.
   */
   reiniciarPartida: () => {
     usePlayersStore.setState({ players: [], nPlayers: 0 });

@@ -1,6 +1,7 @@
 import useArrastreStore from "../../store/arrastre"
 import usePartidaStore from "../../store/partida"
 import usePlayersStore from "../../store/players"
+import { buscarTema } from "../../temas";
 import Icono from "../ui/Iconos";
 
 const textoFallo = ({ carta, nick, robadas }) => {
@@ -10,10 +11,10 @@ const textoFallo = ({ carta, nick, robadas }) => {
   return `«${carta.title}» no va ahí. ${robo}`;
 };
 
-const textoAcierto = ({ carta, nick, sinCartas, gana }, terminada) => {
+const textoAcierto = ({ carta, nick, sinCartas, gana }, terminada, tema) => {
   if (gana) return `${nick} se queda sin cartas y gana.${terminada ? "" : " Los demás siguen jugando."}`;
   if (sinCartas) return `${nick} se queda sin cartas.`;
-  return `«${carta.title}» es de ${carta.yearShow.replace(/\.$/, "")}.`;
+  return `${tema.acierto(carta.title, carta.yearShow).replace(/\.$/, "")}.`;
 };
 
 const estilos = {
@@ -32,6 +33,7 @@ const Msn = ({ jugada = null }) => {
   const cardSelected = usePartidaStore((state) => state.cardSelected);
   const arrastrando = useArrastreStore((state) => state.arrastrando);
   const terminada = usePartidaStore((state) => state.partidaTerminada);
+  const tema = buscarTema(usePartidaStore((state) => state.tema));
   const turnoPlayer = usePartidaStore((state) => state.turnoPlayer);
   const nick = usePlayersStore((state) => state.players[turnoPlayer]?.nick);
 
@@ -45,7 +47,7 @@ const Msn = ({ jugada = null }) => {
     tipo = msn.type;
     titulo = msn.text;
     if (tipo !== 2) {
-      detalle = jugada ? (jugada.acierto ? textoAcierto(jugada, terminada) : textoFallo(jugada)) : "";
+      detalle = jugada ? (jugada.acierto ? textoAcierto(jugada, terminada, tema) : textoFallo(jugada)) : "";
     }
   }
   const estilo = estilos[tipo];

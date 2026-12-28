@@ -1,0 +1,517 @@
+{
+  "cartas": [
+    {
+      "id": 101,
+      "year": "1902",
+      "yearShow": "1902",
+      "title": "Viaje a la Luna",
+      "description": "Dirigida por Georges Méliès",
+      "img": "cartas/101.svg",
+      "details": ""
+    },
+    {
+      "id": 102,
+      "year": "1922",
+      "yearShow": "1922",
+      "title": "Nosferatu",
+      "description": "Dirigida por F. W. Murnau",
+      "img": "cartas/102.svg",
+      "details": ""
+    },
+    {
+      "id": 103,
+      "year": "1936",
+      "yearShow": "1936",
+      "title": "Tiempos modernos",
+      "description": "Dirigida por Charles Chaplin",
+      "img": "cartas/103.svg",
+      "details": ""
+    },
+    {
+      "id": 104,
+      "year": "1927",
+      "yearShow": "1927",
+      "title": "Metrópolis",
+      "description": "Dirigida por Fritz Lang",
+      "img": "cartas/104.svg",
+      "details": ""
+    },
+    {
+      "id": 105,
+      "year": "1933",
+      "yearShow": "1933",
+      "title": "King Kong",
+      "description": "Dirigida por Merian C. Cooper y Ernest B. Schoedsack",
+      "img": "cartas/105.svg",
+      "details": ""
+    },
+    {
+      "id": 106,
+      "year": "1937",
+      "yearShow": "1937",
+      "title": "Blancanieves y los siete enanitos",
+      "description": "Producida por Walt Disney",
+      "img": "cartas/106.svg",
+      "details": ""
+    },
+    {
+      "id": 107,
+      "year": "1939",
+      "yearShow": "1939",
+      "title": "El mago de Oz",
+      "description": "Dirigida por Victor Fleming",
+      "img": "cartas/107.svg",
+      "details": ""
+    },
+    {
+      "id": 108,
+      "year": "1939",
+      "yearShow": "1939",
+      "title": "Lo que el viento se llevó",
+      "description": "Dirigida por Victor Fleming",
+      "img": "cartas/108.svg",
+      "details": ""
+    },
+    {
+      "id": 109,
+      "year": "1941",
+      "yearShow": "1941",
+      "title": "Ciudadano Kane",
+      "description": "Dirigida por Orson Welles",
+      "img": "cartas/109.svg",
+      "details": ""
+    },
+    {
+      "id": 110,
+      "year": "1942",
+      "yearShow": "1942",
+      "title": "Casablanca",
+      "description": "Dirigida por Michael Curtiz",
+      "img": "cartas/110.svg",
+      "details": ""
+    },
+    {
+      "id": 111,
+      "year": "1952",
+      "yearShow": "1952",
+      "title": "Cantando bajo la lluvia",
+      "description": "Dirigida por Stanley Donen y Gene Kelly",
+      "img": "cartas/111.svg",
+      "details": ""
+    },
+    {
+      "id": 112,
+      "year": "1954",
+      "yearShow": "1954",
+      "title": "La ventana indiscreta",
+      "description": "Dirigida por Alfred Hitchcock",
+      "img": "cartas/112.svg",
+      "details": ""
+    },
+    {
+      "id": 113,
+      "year": "1954",
+      "yearShow": "1954",
+      "title": "Godzilla",
+      "description": "Dirigida por Ishirō Honda",
+      "img": "cartas/113.svg",
+      "details": ""
+    },
+    {
+      "id": 114,
+      "year": "1959",
+      "yearShow": "1959",
+      "title": "Con faldas y a lo loco",
+      "description": "Dirigida por Billy Wilder",
+      "img": "cartas/114.svg",
+      "details": ""
+    },
+    {
+      "id": 115,
+      "year": "1959",
+      "yearShow": "1959",
+      "title": "Ben-Hur",
+      "description": "Dirigida por William Wyler",
+      "img": "cartas/115.svg",
+      "details": ""
+    },
+    {
+      "id": 116,
+      "year": "1960",
+      "yearShow": "1960",
+      "title": "Psicosis",
+      "description": "Dirigida por Alfred Hitchcock",
+      "img": "cartas/116.svg",
+      "details": ""
+    },
+    {
+      "id": 117,
+      "year": "1961",
+      "yearShow": "1961",
+      "title": "Desayuno con diamantes",
+      "description": "Dirigida por Blake Edwards",
+      "img": "cartas/117.svg",
+      "details": ""
+    },
+    {
+      "id": 118,
+      "year": "1964",
+      "yearShow": "1964",
+      "title": "Mary Poppins",
+      "description": "Dirigida por Robert Stevenson",
+      "img": "cartas/118.svg",
+      "details": ""
+    },
+    {
+      "id": 119,
+      "year": "1965",
+      "yearShow": "1965",
+      "title": "Sonrisas y lágrimas",
+      "description": "Dirigida por Robert Wise",
+      "img": "cartas/119.svg",
+      "details": ""
+    },
+    {
+      "id": 120,
+      "year": "1966",
+      "yearShow": "1966",
+      "title": "El bueno, el feo y el malo",
+      "description": "Dirigida por Sergio Leone",
+      "img": "cartas/120.svg",
+      "details": ""
+    },
+    {
+      "id": 121,
+      "year": "1968",
+      "yearShow": "1968",
+      "title": "2001: Una odisea del espacio",
+      "description": "Dirigida por Stanley Kubrick",
+      "img": "cartas/121.svg",
+      "details": ""
+    },
+    {
+      "id": 122,
+      "year": "1972",
+      "yearShow": "1972",
+      "title": "El padrino",
+      "description": "Dirigida por Francis Ford Coppola",
+      "img": "cartas/122.svg",
+      "details": ""
+    },
+    {
+      "id": 123,
+      "year": "1973",
+      "yearShow": "1973",
+      "title": "El exorcista",
+      "description": "Dirigida por William Friedkin",
+      "img": "cartas/123.svg",
+      "details": ""
+    },
+    {
+      "id": 124,
+      "year": "1975",
+      "yearShow": "1975",
+      "title": "Tiburón",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/124.svg",
+      "details": ""
+    },
+    {
+      "id": 125,
+      "year": "1976",
+      "yearShow": "1976",
+      "title": "Rocky",
+      "description": "Dirigida por John G. Avildsen",
+      "img": "cartas/125.svg",
+      "details": ""
+    },
+    {
+      "id": 126,
+      "year": "1977",
+      "yearShow": "1977",
+      "title": "La guerra de las galaxias",
+      "description": "Dirigida por George Lucas",
+      "img": "cartas/126.svg",
+      "details": ""
+    },
+    {
+      "id": 127,
+      "year": "1978",
+      "yearShow": "1978",
+      "title": "Grease",
+      "description": "Dirigida por Randal Kleiser",
+      "img": "cartas/127.svg",
+      "details": ""
+    },
+    {
+      "id": 128,
+      "year": "1979",
+      "yearShow": "1979",
+      "title": "Alien, el octavo pasajero",
+      "description": "Dirigida por Ridley Scott",
+      "img": "cartas/128.svg",
+      "details": ""
+    },
+    {
+      "id": 129,
+      "year": "1980",
+      "yearShow": "1980",
+      "title": "El resplandor",
+      "description": "Dirigida por Stanley Kubrick",
+      "img": "cartas/129.svg",
+      "details": ""
+    },
+    {
+      "id": 130,
+      "year": "1981",
+      "yearShow": "1981",
+      "title": "En busca del arca perdida",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/130.svg",
+      "details": ""
+    },
+    {
+      "id": 131,
+      "year": "1982",
+      "yearShow": "1982",
+      "title": "E.T., el extraterrestre",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/131.svg",
+      "details": ""
+    },
+    {
+      "id": 132,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Los cazafantasmas",
+      "description": "Dirigida por Ivan Reitman",
+      "img": "cartas/132.svg",
+      "details": ""
+    },
+    {
+      "id": 133,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Terminator",
+      "description": "Dirigida por James Cameron",
+      "img": "cartas/133.svg",
+      "details": ""
+    },
+    {
+      "id": 134,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Regreso al futuro",
+      "description": "Dirigida por Robert Zemeckis",
+      "img": "cartas/134.svg",
+      "details": ""
+    },
+    {
+      "id": 135,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "Top Gun",
+      "description": "Dirigida por Tony Scott",
+      "img": "cartas/135.svg",
+      "details": ""
+    },
+    {
+      "id": 136,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "Dirty Dancing",
+      "description": "Dirigida por Emile Ardolino",
+      "img": "cartas/136.svg",
+      "details": ""
+    },
+    {
+      "id": 137,
+      "year": "1988",
+      "yearShow": "1988",
+      "title": "Cinema Paradiso",
+      "description": "Dirigida por Giuseppe Tornatore",
+      "img": "cartas/137.svg",
+      "details": ""
+    },
+    {
+      "id": 138,
+      "year": "1990",
+      "yearShow": "1990",
+      "title": "Solo en casa",
+      "description": "Dirigida por Chris Columbus",
+      "img": "cartas/138.svg",
+      "details": ""
+    },
+    {
+      "id": 139,
+      "year": "1991",
+      "yearShow": "1991",
+      "title": "El silencio de los corderos",
+      "description": "Dirigida por Jonathan Demme",
+      "img": "cartas/139.svg",
+      "details": ""
+    },
+    {
+      "id": 140,
+      "year": "1993",
+      "yearShow": "1993",
+      "title": "Parque Jurásico",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/140.svg",
+      "details": ""
+    },
+    {
+      "id": 141,
+      "year": "1994",
+      "yearShow": "1994",
+      "title": "Forrest Gump",
+      "description": "Dirigida por Robert Zemeckis",
+      "img": "cartas/141.svg",
+      "details": ""
+    },
+    {
+      "id": 142,
+      "year": "1994",
+      "yearShow": "1994",
+      "title": "El rey león",
+      "description": "Dirigida por Roger Allers y Rob Minkoff",
+      "img": "cartas/142.svg",
+      "details": ""
+    },
+    {
+      "id": 143,
+      "year": "1995",
+      "yearShow": "1995",
+      "title": "Toy Story",
+      "description": "Dirigida por John Lasseter",
+      "img": "cartas/143.svg",
+      "details": ""
+    },
+    {
+      "id": 144,
+      "year": "1997",
+      "yearShow": "1997",
+      "title": "Titanic",
+      "description": "Dirigida por James Cameron",
+      "img": "cartas/144.svg",
+      "details": ""
+    },
+    {
+      "id": 145,
+      "year": "1999",
+      "yearShow": "1999",
+      "title": "Matrix",
+      "description": "Dirigida por Lana y Lilly Wachowski",
+      "img": "cartas/145.svg",
+      "details": ""
+    },
+    {
+      "id": 146,
+      "year": "2000",
+      "yearShow": "2000",
+      "title": "Gladiator",
+      "description": "Dirigida por Ridley Scott",
+      "img": "cartas/146.svg",
+      "details": ""
+    },
+    {
+      "id": 147,
+      "year": "2001",
+      "yearShow": "2001",
+      "title": "El Señor de los Anillos",
+      "description": "La Comunidad del Anillo, dirigida por Peter Jackson",
+      "img": "cartas/147.svg",
+      "details": ""
+    },
+    {
+      "id": 148,
+      "year": "2001",
+      "yearShow": "2001",
+      "title": "Harry Potter y la piedra filosofal",
+      "description": "Dirigida por Chris Columbus",
+      "img": "cartas/148.svg",
+      "details": ""
+    },
+    {
+      "id": 149,
+      "year": "2003",
+      "yearShow": "2003",
+      "title": "Buscando a Nemo",
+      "description": "Dirigida por Andrew Stanton",
+      "img": "cartas/149.svg",
+      "details": ""
+    },
+    {
+      "id": 150,
+      "year": "2009",
+      "yearShow": "2009",
+      "title": "Avatar",
+      "description": "Dirigida por James Cameron",
+      "img": "cartas/150.svg",
+      "details": ""
+    },
+    {
+      "id": 151,
+      "year": "2010",
+      "yearShow": "2010",
+      "title": "Origen",
+      "description": "Dirigida por Christopher Nolan",
+      "img": "cartas/151.svg",
+      "details": ""
+    },
+    {
+      "id": 152,
+      "year": "2017",
+      "yearShow": "2017",
+      "title": "Coco",
+      "description": "Dirigida por Lee Unkrich",
+      "img": "cartas/152.svg",
+      "details": ""
+    },
+    {
+      "id": 153,
+      "year": "2019",
+      "yearShow": "2019",
+      "title": "Parásitos",
+      "description": "Dirigida por Bong Joon-ho",
+      "img": "cartas/153.svg",
+      "details": ""
+    },
+    {
+      "id": 154,
+      "year": "2006",
+      "yearShow": "2006",
+      "title": "El laberinto del fauno",
+      "description": "Dirigida por Guillermo del Toro",
+      "img": "cartas/154.svg",
+      "details": ""
+    },
+    {
+      "id": 155,
+      "year": "1953",
+      "yearShow": "1953",
+      "title": "Bienvenido, Míster Marshall",
+      "description": "Dirigida por Luis García Berlanga",
+      "img": "cartas/155.svg",
+      "details": ""
+    },
+    {
+      "id": 156,
+      "year": "2023",
+      "yearShow": "2023",
+      "title": "Oppenheimer",
+      "description": "Dirigida por Christopher Nolan",
+      "img": "cartas/156.svg",
+      "details": ""
+    },
+    {
+      "id": 157,
+      "year": "1997",
+      "yearShow": "1997",
+      "title": "La vida es bella",
+      "description": "Dirigida por Roberto Benigni",
+      "img": "cartas/157.svg",
+      "details": ""
+    }
+  ]
+}
