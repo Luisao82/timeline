@@ -1,4 +1,5 @@
-import { render, screen, fireEvent, cleanup, within } from '@testing-library/react';
+import { act, render, screen, fireEvent, cleanup, within } from '@testing-library/react';
+import { vi } from 'vitest';
 import userEvent from '@testing-library/user-event';
 import App from '../../App';
 import usePartidaStore from '../../store/partida';
@@ -23,6 +24,7 @@ const montar = (players, partida = {}) => {
 };
 const boton = (name) => screen.getByRole('button', { name });
 const enMano = (nick, id) => within(screen.getByRole('region', { name: `Mano de ${nick}` })).getByRole('button', { name: carta(id).title });
+const aviso = () => document.querySelector('[data-aviso]');
 const antes = () => screen.getByRole('button', { name: /^Colocar antes de/ });
 const despues = () => screen.getAllByRole('button', { name: /^Colocar / }).at(-1);
 
@@ -56,7 +58,7 @@ test('un acierto dice el ano de la carta, sin repetir el punto de "a.C."', () =>
   montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [11])]);
   fireEvent.click(enMano('Ana', 1));
   fireEvent.click(antes());
-  expect(screen.getByRole('status')).toHaveTextContent(/¡Correcto! «Rueda» es de 3500 a\.C\.$/);
+  expect(screen.getByRole('status')).toHaveTextContent(/¡Acierto! «Rueda» es de 3500 a\.C\.$/);
 });
 
 test('un fallo explica cuantas cartas se roban y pasa el turno', () => {
@@ -79,6 +81,9 @@ test('con ganador la partida sigue y al terminar se muestra el resultado; jugar 
 
   fireEvent.click(enMano('Luis', 11));
   fireEvent.click(despues());
+  // Primero se ve el aviso de la jugada y, al quitarlo, el resultado.
+  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  fireEvent.click(aviso());
   const fin = screen.getByRole('dialog', { name: 'Fin de la partida' });
   expect(fin).toHaveTextContent('¡Gana Ana!');
   expect(fin.contains(document.activeElement)).toBe(true);
@@ -167,9 +172,43 @@ test('en el tema Cine un acierto habla del estreno; al acabar se puede cambiar d
   fireEvent.click(despues());
   fireEvent.click(screen.getByRole('button', { name: 'Matrix' }));
   fireEvent.click(despues());
+  fireEvent.click(aviso());
   fireEvent.click(boton('Cambiar tema'));
   expect(window.location.pathname).toBe('/');
   fireEvent.click(screen.getByRole('button', { name: /^Inventos/ }));
   expect(usePlayersStore.getState().players.map((j) => [j.nick, j.cards.length])).toEqual([['Ana', 5], ['Luis', 5]]);
   expect(usePartidaStore.getState().tema).toBe('inventos');
+});
+
+test('un acierto sale en grande con confeti y se quita solo a los tres segundos', () => {
+  vi.useFakeTimers();
+  try {
+    montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [11])]);
+    fireEvent.click(enMano('Ana', 1));
+    fireEvent.click(antes());
+    expect(aviso()).toHaveTextContent('¡¡¡Acierto!!!«Rueda» es de 3500 a.C.');
+    expect(aviso().querySelectorAll('[data-confeti] span').length).toBeGreaterThan(0);
+    act(() => vi.advanceTimersByTime(2900));
+    expect(aviso()).not.toBeNull();
+    act(() => vi.advanceTimersByTime(200));
+    expect(aviso()).toBeNull();
+  } finally {
+    vi.useRealTimers();
+  }
+});
+
+test('un fallo sale en grande, sin confeti, y se quita al tocar o con una tecla', () => {
+  montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [11])]);
+  fireEvent.click(enMano('Ana', 1));
+  fireEvent.click(despues());
+  expect(aviso()).toHaveTextContent('¡¡¡Fallo!!!«Rueda» no va ahí. Ana roba 2 cartas.');
+  expect(aviso().querySelector('[data-confeti]')).toBeNull();
+  fireEvent.click(aviso());
+  expect(aviso()).toBeNull();
+
+  fireEvent.click(enMano('Luis', 11));
+  fireEvent.click(antes());
+  expect(aviso()).not.toBeNull();
+  fireEvent.keyDown(document.body, { key: 'Tab' });
+  expect(aviso()).toBeNull();
 });

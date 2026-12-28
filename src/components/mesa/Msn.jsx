@@ -3,19 +3,7 @@ import usePartidaStore from "../../store/partida"
 import usePlayersStore from "../../store/players"
 import { buscarTema } from "../../temas";
 import Icono from "../ui/Iconos";
-
-const textoFallo = ({ carta, nick, robadas }) => {
-  const robo = robadas > 0
-    ? `${nick} roba ${robadas} ${robadas === 1 ? "carta" : "cartas"}.`
-    : "No quedaban cartas para robar.";
-  return `«${carta.title}» no va ahí. ${robo}`;
-};
-
-const textoAcierto = ({ carta, nick, sinCartas, gana }, terminada, tema) => {
-  if (gana) return `${nick} se queda sin cartas y gana.${terminada ? "" : " Los demás siguen jugando."}`;
-  if (sinCartas) return `${nick} se queda sin cartas.`;
-  return `${tema.acierto(carta.title, carta.yearShow).replace(/\.$/, "")}.`;
-};
+import { textoJugada } from "./textosJugada";
 
 const estilos = {
   guia: { icono: "mano", caja: "border-amber-600 bg-stone-950/70 text-amber-50", titulo: "text-amber-300" },
@@ -47,7 +35,7 @@ const Msn = ({ jugada = null }) => {
     tipo = msn.type;
     titulo = msn.text;
     if (tipo !== 2) {
-      detalle = jugada ? (jugada.acierto ? textoAcierto(jugada, terminada, tema) : textoFallo(jugada)) : "";
+      detalle = jugada ? textoJugada(jugada, terminada, tema) : "";
     }
   }
   const estilo = estilos[tipo];

@@ -24,9 +24,23 @@ module.exports = {
           from: { opacity: '0', transform: 'scale(0.94)' },
           to: { opacity: '1', transform: 'none' },
         },
+        aviso: {
+          from: { opacity: '0', transform: 'scale(0.6)' },
+          '60%': { opacity: '1', transform: 'scale(1.06)' },
+          to: { opacity: '1', transform: 'none' },
+        },
+        // Cada pieza lleva su destino en --x, --y y --giro (ver Confeti)
+        confeti: {
+          from: { opacity: '1', transform: 'translate(0, 0) scale(0.4)', animationTimingFunction: 'cubic-bezier(0.1, 0.8, 0.3, 1)' },
+          '30%': { opacity: '1', transform: 'translate(var(--x), var(--y)) rotate(calc(var(--giro) / 2))', animationTimingFunction: 'ease-in' },
+          '80%': { opacity: '1' },
+          to: { opacity: '0', transform: 'translate(var(--x), calc(var(--y) + 80vh)) rotate(var(--giro))' },
+        },
       },
       animation: {
         aparecer: 'aparecer 200ms ease-out',
+        aviso: 'aviso 320ms ease-out',
+        confeti: 'confeti 2.6s both',
       },
     },
   },

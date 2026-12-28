@@ -3,6 +3,14 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.5.1] - 2026-12-28
+
+### Añadido
+- El acierto y el fallo salen en grande en el centro de la pantalla, con confeti al acertar. Se quitan solos a los pocos segundos o al tocar.
+
+### Corregido
+- La sombra de los lados de la línea de tiempo y de la mano ya no se sale por las esquinas redondeadas.
+
 ## [0.5.0] - 2026-12-28
 
 ### Añadido

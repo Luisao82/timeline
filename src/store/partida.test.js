@@ -159,7 +159,7 @@ describe('jugarCarta', () => {
     usePartidaStore.setState({ mesa: [carta(9)], mazo: [carta(3)], turnoPlayer: 0, cardSelected: carta(10) });
     usePartidaStore.getState().jugarCarta(0);
     expect(usePartidaStore.getState().mesa.map((c) => c.id)).toEqual([9, 10]);
-    expect(usePartidaStore.getState().msn.text).toBe('¡Correcto!');
+    expect(usePartidaStore.getState().msn.text).toBe('¡Acierto!');
   });
 
   test('una partida terminada no acepta jugadas', () => {

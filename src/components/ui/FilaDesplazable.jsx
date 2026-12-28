@@ -65,8 +65,8 @@ const FilaDesplazable = ({ titulo, nombre, idVisible = null, claveInicio, classN
         <div ref={fila} onScroll={medir} data-fila data-desborda={hay.antes || hay.despues || undefined} className="fila relative w-full overflow-x-auto overscroll-x-contain">
           <div className="mx-auto flex w-max items-stretch px-2 pb-2 pt-3 bajo:pb-1.5 bajo:pt-2.5 apaisado:pb-1.5 apaisado:pt-2">{children}</div>
         </div>
-        {hay.antes && <div className="pointer-events-none absolute inset-y-0 left-0 w-5 bg-gradient-to-r from-black/70 to-transparent" />}
-        {hay.despues && <div className="pointer-events-none absolute inset-y-0 right-0 w-5 bg-gradient-to-l from-black/70 to-transparent" />}
+        {hay.antes && <div className="pointer-events-none absolute inset-y-0 left-0 w-5 rounded-l-[0.875rem] bg-gradient-to-r from-black/70 to-transparent" />}
+        {hay.despues && <div className="pointer-events-none absolute inset-y-0 right-0 w-5 rounded-r-[0.875rem] bg-gradient-to-l from-black/70 to-transparent" />}
       </div>
     </section>
   );

@@ -156,7 +156,7 @@ const usePartidaStore = create((set, get) => ({
 
     if (esPosicionValida(mesa, index, cardSelected.year)) {
       get().addCardMesa(cardSelected);
-      get().setMsn("¡Correcto!", 1);
+      get().setMsn("¡Acierto!", 1);
     } else {
       get().setMsn("¡Fallo!", 0);
       for (let i = 1; i <= cardsSteals; i++) {
