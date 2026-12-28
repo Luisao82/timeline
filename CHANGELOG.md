@@ -3,7 +3,7 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [Sin publicar]
+## [0.3.0] - 2026-12-28
 
 ### Cambiado
 - Las cartas se colocan arrastrándolas desde la mano hasta un hueco de la línea de tiempo, con ratón o con el dedo. Si se sueltan fuera de un destino, vuelven a la mano sin perder el turno. Con teclado se siguen eligiendo carta y hueco.
