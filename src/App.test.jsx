@@ -5,6 +5,7 @@ import App from './App';
 import usePartidaStore from './store/partida';
 import usePlayersStore from './store/players';
 import cine from './assets/cine.json';
+import videojuegos from './assets/videojuegos.json';
 
 const INICIAL_PARTIDA = usePartidaStore.getState();
 const INICIAL_PLAYERS = usePlayersStore.getState();
@@ -161,4 +162,18 @@ test('volver atras desde el tema conserva los nombres', () => {
   pulsarSeguir();
   fireEvent.click(screen.getByRole('button', { name: 'Atrás' }));
   expect(screen.getAllByRole('textbox').map((c) => c.value)).toEqual(['Ana', 'Luis']);
+});
+
+test('el tema Videojuegos reparte solo juegos y explica que cuenta la primera version', () => {
+  render(<App />);
+  elegirJugadores(1);
+  escribirNick(1, 'Ana');
+  pulsarSeguir();
+  elegirTema(/^Videojuegos/);
+  const s = usePartidaStore.getState();
+  const cartas = [...s.mazo, ...s.mesa, ...usePlayersStore.getState().players.flatMap((j) => j.cards)];
+  expect(cartas.map((c) => c.id).sort((a, b) => a - b)).toEqual(videojuegos.cartas.map((c) => c.id));
+  expect(screen.getByRole('heading', { name: /Año del primer lanzamiento/ })).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Menú' }));
+  expect(screen.getByRole('dialog')).toHaveTextContent('primera versión que salió');
 });

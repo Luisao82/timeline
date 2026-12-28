@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#1f5f5b" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#7fb5a5" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><pattern id="c273-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#78350f"/></pattern></defs>
+<defs>
+<clipPath id="c273-p1">
+<path d="M64 200a136 136 0 1 0 272 0a136 136 0 1 0 -272 0Z"/>
+</clipPath>
+</defs>
+<path fill="#d97706" d="M64 200a136 136 0 1 0 272 0a136 136 0 1 0 -272 0Z"/>
+<g clip-path="url(#c273-p1)">
+<path fill="#78350f" d="M34 200a166 166 0 1 0 332 0a166 166 0 1 0 -332 0ZM47.69999999999999 191.8a136 136 0 1 0 272 0a136 136 0 1 0 -272 0Z" fill-rule="evenodd"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M64 200a136 136 0 1 0 272 0a136 136 0 1 0 -272 0Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#fdf0cf" stroke-width="8" d="M78 176C83 146 96 122 116 104"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path fill="#1f5f5b" d="M94 200a106 106 0 1 0 212 0a106 106 0 1 0 -212 0Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#7fb5a5" stroke-width="13" d="M200 200L200.6,198.2L202.4,197.1L204.9,197.2L207.4,198.7L209.3,201.6L209.8,205.6L208.5,210.1L205.1,214.1L200,216.9L193.6,217.7L186.7,215.8L180.5,211.3L175.9,204.2L174.1,195.4L175.6,185.9L180.7,177L189.1,170L200,166.2L212.2,166.4L224.2,171.2L234.2,180.3L240.7,192.8L242.6,207.5L239.1,222.6L230.2,236L216.7,245.9L200,250.8L182,249.5L165,241.8L151.2,228.2L142.6,210.1L140.8,189.6L146.3,169L158.9,151L177.5,138.2L200,132.3L223.8,134.6L245.9,145.3L263.5,163.3L274.1,186.9L275.9,213.4L268.4,239.5L252,261.9L228.3,277.7L200,284.6L170.4,281.3L143.2,267.7L121.8,245.1"/>
+</g>
+<path fill="#2b1608" d="M195 79a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM255.5 95.2a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM299.8 139.5a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM316 200a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM299.8 260.5a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM255.5 304.8a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM195 321a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM134.5 304.8a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM90.2 260.5a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM74 200a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM90.2 139.5a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM134.5 95.2a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" stroke="none"/>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M200 66L252 246"/>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#2b1608" stroke-width="22" d="M200 72L246 232"/>
+<path stroke="#fcd34d" stroke-width="6" d="M200 72L246 232"/>
+</g>
+<defs>
+<clipPath id="c273-p2">
+<path d="M215 256a38 38 0 1 0 76 0a38 38 0 1 0 -76 0Z"/>
+</clipPath>
+</defs>
+<path fill="#fcd34d" d="M215 256a38 38 0 1 0 76 0a38 38 0 1 0 -76 0Z"/>
+<g clip-path="url(#c273-p2)">
+<path fill="#d97706" d="M185 256a68 68 0 1 0 136 0a68 68 0 1 0 -136 0ZM201.7 249.3a38 38 0 1 0 76 0a38 38 0 1 0 -76 0Z" fill-rule="evenodd"/>
+<path fill="url(#c273-trama)" d="M256 215h40v80h-40Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M215 256a38 38 0 1 0 76 0a38 38 0 1 0 -76 0Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#fdf0cf" stroke-width="6" d="M232 250C234 242 239 237 246 235"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path fill="#b5402a" d="M186 72a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z"/>
+</g>
+</svg>

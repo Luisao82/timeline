@@ -1,9 +1,10 @@
 import inventos from "../assets/cartas.json";
 import cine from "../assets/cine.json";
+import videojuegos from "../assets/videojuegos.json";
 
 /*
 Temas del juego. Para añadir uno: crea su JSON en src/assets con el mismo formato, con ids que no
-use ningún otro tema (los inventos llegan al 71 y el cine va del 101 al 157), y añade aquí su ficha.
+use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 300), y añade aquí su ficha.
 Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder robar.
   fecha: qué significa el año de las cartas.
   regla: aclaración sobre ese año, si hace falta.
@@ -29,6 +30,16 @@ const TEMAS = [
     acierto: (titulo, anio) => `«${titulo}» se estrenó en ${anio}`,
     portada: "cartas/137.svg",
     cartas: cine.cartas,
+  },
+  {
+    id: "videojuegos",
+    nombre: "Videojuegos",
+    descripcion: "De las recreativas y el Spectrum a hoy.",
+    fecha: "Año del primer lanzamiento",
+    regla: "Cuenta la primera versión que salió, en cualquier país y máquina. A otras consolas u ordenadores, o a España, pudo llegar más tarde.",
+    acierto: (titulo, anio) => `«${titulo}» salió en ${anio}`,
+    portada: "cartas/204.svg",
+    cartas: videojuegos.cartas,
   },
 ];
 

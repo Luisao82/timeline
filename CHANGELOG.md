@@ -8,6 +8,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 ### Añadido
 - Temas: después de escribir los nombres se elige a qué jugar.
 - Tema Cine: 57 películas con su año de estreno original en cualquier país, cada una con su ilustración.
+- Tema Videojuegos: 100 juegos de recreativas, Atari, Spectrum, Amstrad, consolas y PC, con el año de su primer lanzamiento y su ilustración.
 - «Cambiar tema» al terminar la partida, con los mismos jugadores.
 - La línea de tiempo y las reglas indican qué significa el año en cada tema.
 
