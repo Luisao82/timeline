@@ -23,11 +23,12 @@ const MenuPartida = ({ onCerrar, onSalir }) => {
   return (
     <Modal key="menu" titulo="Cómo se juega" onCerrar={onCerrar}>
       <ol className="list-decimal space-y-2 pl-5">
-        <li>Toca una carta de tu mano para elegirla.</li>
-        <li>Toca el hueco <strong>+</strong> de la línea de tiempo donde creas que va.</li>
+        <li>Arrastra una carta de tu mano hasta la línea de tiempo.</li>
+        <li>Suéltala en el hueco <strong>+</strong> donde creas que va. Si la sueltas fuera, vuelve a tu mano y no pierdes el turno.</li>
         <li>Si aciertas, se queda en la mesa. Si fallas, vuelve al mazo y robas {cardsSteals} {cardsSteals === 1 ? "carta" : "cartas"}.</li>
       </ol>
       <p className="mt-3">Gana quien antes se quede sin cartas. Los demás siguen hasta terminar las suyas.</p>
+      <p className="mt-3 text-sm">Con teclado: elige la carta con Intro y después el hueco.</p>
       <div className="mt-5 flex flex-col gap-3">
         <Boton onClick={onCerrar}>Volver a la partida</Boton>
         <Boton variante="secundario" onClick={() => (terminada ? onSalir() : setConfirmando(true))}>Salir de la partida</Boton>

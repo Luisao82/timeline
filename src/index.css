@@ -47,6 +47,23 @@
       url('./assets/fondo.jpg') center / cover;
   }
 
+  /* El arrastre de la carta es nuestro. Si la mano no cabe entera, el gesto horizontal la desplaza. */
+  .carta-mano {
+    touch-action: none;
+    cursor: grab;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  .carta-mano:active {
+    cursor: grabbing;
+  }
+
+  [data-desborda] .carta-mano {
+    touch-action: pan-x;
+  }
+
   .fila {
     scrollbar-width: thin;
     scrollbar-color: #d97706 transparent;

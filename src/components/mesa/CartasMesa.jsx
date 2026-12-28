@@ -1,9 +1,10 @@
 import { Fragment } from "react";
 import usePartidaStore from "../../store/partida";
-import usePlayersStore from "../../store/players";
+import useArrastreStore from "../../store/arrastre";
 import FilaDesplazable from "../ui/FilaDesplazable";
 import Icono from "../ui/Iconos";
 import { CartaMesa } from "./Card";
+import jugarEnHueco from "./jugarEnHueco";
 
 const nombreHueco = (mesa, index) => {
 	const izquierda = mesa[index];
@@ -13,15 +14,18 @@ const nombreHueco = (mesa, index) => {
 	return `Colocar entre ${izquierda.title}, ${izquierda.yearShow}, y ${derecha.title}, ${derecha.yearShow}`;
 };
 
-const Hueco = ({ nombre, activo, onClick }) => (
+// destino: la carta que se arrastra caería aquí al soltarla.
+const Hueco = ({ nombre, activo, destino, onClick }) => (
 	<button
 		type="button"
 		data-hueco
+		data-destino={destino || undefined}
 		aria-label={nombre}
 		onClick={onClick}
-		className={`mx-0.5 flex w-12 shrink-0 items-center justify-center rounded-xl border-2 border-dashed transition alto:w-14 ${activo
-			? "border-amber-950 bg-amber-300 text-amber-950 shadow-lg shadow-amber-400/40 hover:bg-amber-200"
-			: "border-amber-200/60 bg-black/20 text-amber-100/80"}`}
+		className={`mx-0.5 flex w-12 shrink-0 items-center justify-center rounded-xl border-2 transition alto:w-14 ${destino
+			? "border-solid border-amber-950 bg-white text-amber-950 ring-4 ring-amber-400"
+			: activo ? "border-dashed border-amber-950 bg-amber-300 text-amber-950 shadow-lg shadow-amber-400/40 hover:bg-amber-200"
+			: "border-dashed border-amber-200/60 bg-black/20 text-amber-100/80"}`}
 	>
 		<Icono nombre="mas" className={activo ? "h-8 w-8 motion-safe:animate-pulse" : "h-5 w-5"} />
 	</button>
@@ -29,33 +33,12 @@ const Hueco = ({ nombre, activo, onClick }) => (
 
 /*
 jugada: datos de la última jugada, para señalar la carta recién colocada.
-onJugada: recibe lo que ha pasado al jugar { acierto, carta, nick, robadas, sinCartas, gana }.
+onJugada: recibe lo que ha pasado al jugar (ver jugarEnHueco).
 */
 const CartasMesa = ({ jugada = null, onJugada }) => {
 	const mesa = usePartidaStore((state) => state.mesa);
 	const haySeleccion = usePartidaStore((state) => state.cardSelected.id !== undefined);
-
-	// index es el hueco: -1 antes de la primera carta, y k despues de mesa[k]
-	const handleClickPosition = (index) => {
-		const { jugarCarta, cardSelected, turnoPlayer, ganador, partidaTerminada } = usePartidaStore.getState();
-		const antes = usePlayersStore.getState().players[turnoPlayer];
-		jugarCarta(index);
-
-		if (partidaTerminada || cardSelected.id === undefined) {
-			return;
-		}
-		// El store no dice cuantas cartas se han robado: se deduce comparando la mano.
-		const despues = usePlayersStore.getState().players[turnoPlayer];
-		const acierto = usePartidaStore.getState().msn.type === 1;
-		onJugada?.({
-			acierto,
-			carta: cardSelected,
-			nick: antes.nick,
-			robadas: despues.cards.length - antes.cards.length + 1,
-			sinCartas: despues.cards.length === 0,
-			gana: ganador === null && usePartidaStore.getState().ganador !== null,
-		});
-	}
+	const destino = useArrastreStore((state) => state.destino);
 
 	const idNueva = jugada?.acierto ? jugada.carta.id : null;
 
@@ -68,9 +51,9 @@ const CartasMesa = ({ jugada = null, onJugada }) => {
 		>
 			{mesa.map((carta, index) => (
 				<Fragment key={carta.id}>
-					{index === 0 && <Hueco nombre={nombreHueco(mesa, -1)} activo={haySeleccion} onClick={() => handleClickPosition(-1)} />}
+					{index === 0 && <Hueco nombre={nombreHueco(mesa, -1)} activo={haySeleccion} destino={destino === -1} onClick={() => jugarEnHueco(-1, onJugada)} />}
 					<CartaMesa carta={carta} nueva={carta.id === idNueva} />
-					<Hueco nombre={nombreHueco(mesa, index)} activo={haySeleccion} onClick={() => handleClickPosition(index)} />
+					<Hueco nombre={nombreHueco(mesa, index)} activo={haySeleccion} destino={destino === index} onClick={() => jugarEnHueco(index, onJugada)} />
 				</Fragment>
 			))}
 		</FilaDesplazable>

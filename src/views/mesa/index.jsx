@@ -52,7 +52,7 @@ const Mesa = () => {
             <Boton onClick={repetir}>Jugar otra vez</Boton>
             <Boton variante="secundario" onClick={() => setFinVisto(false)}>Ver resultado</Boton>
           </div>
-        ) : <Player />}
+        ) : <Player onJugada={setJugada} />}
       </main>
 
       <aside aria-label="Jugadores" className="hidden w-72 shrink-0 lg:block">

@@ -1,3 +1,4 @@
+import { forwardRef } from "react";
 import Icono from "../ui/Iconos";
 
 const base = "relative flex flex-col items-center overflow-hidden rounded-xl border-2 border-yellow-800 bg-amber-200 bg-card bg-cover text-center text-stone-950 shadow-md shadow-black/50";
@@ -35,19 +36,31 @@ export const CartaTitulo = ({ carta }) => (
   </div>
 );
 
-// Carta de la mano: es un botón que se marca y se desmarca.
-export const CartaMano = ({ carta, seleccionada, onSeleccionar }) => (
+// Carta de la mano: se arrastra hasta la línea de tiempo. Con teclado se marca y se desmarca.
+export const CartaMano = ({ carta, seleccionada, enAire, onPointerDown, onClick }) => (
   <button
     type="button"
     aria-pressed={seleccionada}
-    onClick={onSeleccionar}
-    className={`${base} ${medidasTitulo.mano} mx-1 shrink-0 transition ${seleccionada ? "-translate-y-1.5 ring-4 apaisado:-translate-y-0.5 ring-amber-300" : "hover:-translate-y-1"}`}
+    onPointerDown={onPointerDown}
+    onClick={onClick}
+    className={`carta-mano ${base} ${medidasTitulo.mano} mx-1 shrink-0 ${enAire
+      ? "opacity-30"
+      : `transition ${seleccionada ? "-translate-y-1.5 ring-4 ring-amber-300 apaisado:-translate-y-0.5" : "hover:-translate-y-1"}`}`}
   >
     <Contenido titulo={carta.title} />
-    {seleccionada && (
+    {seleccionada && !enAire && (
       <span className="absolute bottom-1 right-1 flex h-6 w-6 items-center justify-center rounded-full bg-amber-300 text-amber-950">
         <Icono nombre="bien" className="h-4 w-4" />
       </span>
     )}
   </button>
 );
+
+// Copia de la carta que sigue al puntero. caja es el sitio que ocupa en la mano.
+export const CartaFlotante = forwardRef(({ carta, caja }, ref) => (
+  <div ref={ref} aria-hidden="true" data-flotante className="pointer-events-none fixed z-50" style={{ left: caja.left, top: caja.top }}>
+    <div className={`${base} p-1.5 ring-4 ring-amber-300 alto:p-2`} style={{ width: caja.width, height: caja.height }}>
+      <Contenido titulo={carta.title} />
+    </div>
+  </div>
+));
