@@ -3,6 +3,20 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.4.0] - 2026-12-28
+
+### Añadido
+- Ilustración retro propia para cada una de las 57 cartas, visible en la mano, el mazo y la línea de tiempo.
+- Agente `ilustrador-cartas`, con la guía de estilo para dibujar cartas nuevas.
+
+### Cambiado
+- Las cartas repetidas o muy parecidas son ahora inventos distintos: Mecanismo de Anticitera, Válvula Triodo, Cine Sonoro, Disco de Nipkow, Radiactividad, Teatro Óptico y Cadena de Montaje.
+- Vidrio, Moneda y Gafas sustituyen a tres cartas de fecha dudosa.
+- La Declaración de Independencia pasa a titularse «Independencia de EE. UU.».
+
+### Corregido
+- Fechas, descripciones y erratas de las cartas.
+
 ## [0.3.0] - 2026-12-28
 
 ### Cambiado

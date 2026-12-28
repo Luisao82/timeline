@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs>
+<pattern id="c49-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<circle cx="4.5" cy="4.5" r="2.7" fill="#78350f"/>
+</pattern>
+</defs>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M88 322C116 300 134 306 138 320S166 334 182 320S222 306 232 320S262 330 282 318"/>
+</g>
+<g transform="translate(208 190) rotate(45)">
+<defs>
+<clipPath id="c49-p1">
+<path d="M-36-150H36V88L0 172L-36 88Z"/>
+</clipPath>
+</defs>
+<path fill="#fdf0cf" d="M-36-150H36V88L0 172L-36 88Z"/>
+<g clip-path="url(#c49-p1)">
+<path fill="#fcd34d" d="M12 80H40L0 180Z"/>
+<path fill="#fcd34d" d="M-40-160H-13V88Q-24 106-40 88Z"/>
+<path fill="#d97706" d="M-13-160H13V88Q0 108-13 88Z"/>
+<path fill="#78350f" d="M13-160H40V88Q26 106 13 88Z"/>
+<path fill="url(#c49-trama)" d="M-13-160H13V88Q0 108-13 88Z"/>
+<path fill="#2b1608" d="M-20 134H20V180H-20Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-36-150H36V88L0 172L-36 88Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-13-140V88M13-140V88M-36 88Q-24 106-13 88Q0 108 13 88Q24 106 36 88" stroke-width="5"/>
+<path stroke="#fdf0cf" stroke-width="8" d="M-25-104V-30"/>
+<path fill="#fdf0cf" d="M-36-150A36 14 0 0 1 36-150A36 14 0 0 1-36-150Z"/>
+<path fill="#2b1608" d="M-13-150A13 5 0 0 1 13-150A13 5 0 0 1-13-150Z" stroke="none"/>
+</g>
+</g>
+</svg>

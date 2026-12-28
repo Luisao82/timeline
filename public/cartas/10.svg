@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs>
+<pattern id="c10-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<circle cx="4.5" cy="4.5" r="2.7" fill="#d97706"/>
+</pattern>
+</defs>
+<g transform="translate(24 8)">
+<g transform="rotate(15 180 200)">
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path fill="#1f5f5b" d="M98 78h164v234h-164Z"/>
+</g>
+</g>
+<g transform="rotate(6 180 200)">
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path fill="#7fb5a5" d="M98 78h164v234h-164Z"/>
+</g>
+</g>
+<g transform="rotate(-5 180 200)">
+<defs>
+<clipPath id="c10-p1">
+<path d="M98 78H262V230L186 312H98Z"/>
+</clipPath>
+</defs>
+<path fill="#fdf0cf" d="M98 78H262V230L186 312H98Z"/>
+<g clip-path="url(#c10-p1)">
+<path fill="#fcd34d" d="M236 70H270V260H236Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M98 78H262V230L186 312H98Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M126 112C134 104 142 112 152 106M184 158C192 166 200 158 210 164M130 208C138 200 146 210 156 204" stroke="#fcd34d" stroke-width="6"/>
+</g>
+<defs>
+<clipPath id="c10-p2">
+<path d="M262 230C236 220 210 220 190 228C198 252 196 284 186 312Z"/>
+</clipPath>
+</defs>
+<path fill="#fcd34d" d="M262 230C236 220 210 220 190 228C198 252 196 284 186 312Z"/>
+<g clip-path="url(#c10-p2)">
+<path fill="url(#c10-trama)" d="M222 210h50v100h-50Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M262 230C236 220 210 220 190 228C198 252 196 284 186 312Z"/>
+</g>
+</g>
+</g>
+</svg>

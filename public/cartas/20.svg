@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#d97706" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#fcd34d" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><pattern id="c20-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#d97706"/></pattern></defs>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="#fcd34d" d="M88 90H250V312H88Z"/></g>
+<path fill="url(#c20-trama)" d="M210 94H246V308H210Z"/>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="#d97706" d="M82 64H256A16 16 0 0 1 256 96H82A16 16 0 0 1 82 64ZM82 304H256A16 16 0 0 1 256 336H82A16 16 0 0 1 82 304Z"/></g>
+<path fill="#78350f" d="M226 68H256A12 12 0 0 1 256 92H226ZM226 308H256A12 12 0 0 1 256 332H226Z"/>
+<g stroke="#78350f" stroke-width="7" stroke-linecap="round" fill="none"><path d="M136 122H202M110 148H226M110 172H212M110 196H200M110 220H186"/></g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="#b5402a" stroke-width="5" d="M108 264a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z"/>
+<path stroke-width="5" stroke="#fdf0cf" d="M118 260C120 254 124 251 129 250"/>
+<path fill="#fdf0cf" d="M212 236C206 190 226 112 322 68C340 128 306 206 226 232Z"/></g>
+<path fill="#7fb5a5" d="M322 75C333 128 302 200 226 227L218 230C256 190 296 140 322 75Z"/>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M212 236C206 190 226 112 322 68C340 128 306 206 226 232Z"/><path d="M192 268C216 220 252 168 292 118"/>
+<path stroke-width="5" d="M262 206L252 180M292 176L280 146"/>
+<path fill="#1f5f5b" d="M268 284H318V296C334 304 338 316 338 336H248C248 316 252 304 268 296Z"/><path d="M262 282H324"/>
+<path stroke="#7fb5a5" d="M264 322C264 316 266 312 270 309"/></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#1f5f5b" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#7fb5a5" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><pattern id="c42-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#d97706"/></pattern><clipPath id="c42-p1"><path d="M104 214H200A6 6 0 0 1 206 220V248A6 6 0 0 1 200 254H104A6 6 0 0 1 98 248V220A6 6 0 0 1 104 214Z"/></clipPath><clipPath id="c42-p2"><path d="M0 -9C80 -14 124 -34 152 -92V92C124 34 80 14 0 9Z"/></clipPath><clipPath id="c42-p3"><path d="M152 -92A28 92 0 0 1 152 92A28 92 0 0 1 152 -92Z"/></clipPath><clipPath id="c42-p4"><path d="M88 254H294A6 6 0 0 1 300 260V276A6 6 0 0 1 294 282H88A6 6 0 0 1 82 276V260A6 6 0 0 1 88 254Z"/></clipPath><clipPath id="c42-p5"><path d="M98 282H284A4 4 0 0 1 288 286V332A4 4 0 0 1 284 336H98A4 4 0 0 1 94 332V286A4 4 0 0 1 98 282Z"/></clipPath></defs>
+<path fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M290 296H326V322"/>
+<path fill="#b5402a" d="M316 322a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"/>
+<path fill="none" stroke="#2b1608" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M316 322a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"/>
+<path fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M108 262V236M196 262V236"/>
+<g clip-path="url(#c42-p1)"><path fill="#7fb5a5" d="M104 214H200A6 6 0 0 1 206 220V248A6 6 0 0 1 200 254H104A6 6 0 0 1 98 248V220A6 6 0 0 1 104 214Z"/><path fill="#1f5f5b" fill-rule="evenodd" d="M0 238H400V300H0Z"/></g>
+<path fill="none" stroke="#2b1608" stroke-width="8" stroke-linejoin="round" d="M104 214H200A6 6 0 0 1 206 220V248A6 6 0 0 1 200 254H104A6 6 0 0 1 98 248V220A6 6 0 0 1 104 214Z"/>
+<path fill="none" stroke="#2b1608" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M124 218V250M146 218V250"/>
+<g transform="translate(126 208) rotate(-30)"><g clip-path="url(#c42-p2)"><path fill="#fcd34d" d="M0 -9C80 -14 124 -34 152 -92V92C124 34 80 14 0 9Z"/><path fill="#d97706" fill-rule="evenodd" d="M0 14C80 14 120 30 160 60V200H0Z"/></g>
+<path fill="none" stroke="#2b1608" stroke-width="8" stroke-linejoin="round" d="M0 -9C80 -14 124 -34 152 -92V92C124 34 80 14 0 9Z"/>
+<path fill="none" stroke="#2b1608" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M4 0H150M40 -7C90 -14 124 -24 150 -48M40 7C90 14 124 24 150 48"/>
+<g clip-path="url(#c42-p3)"><path fill="#b5402a" d="M152 -92A28 92 0 0 1 152 92A28 92 0 0 1 152 -92Z"/><path fill="#78350f" fill-rule="evenodd" d="M-200-200H600V600H-200ZM26 -20a74 74 0 1 0 148 0a74 74 0 1 0 -148 0Z"/></g>
+<path fill="none" stroke="#2b1608" stroke-width="8" stroke-linejoin="round" d="M152 -92A28 92 0 0 1 152 92A28 92 0 0 1 152 -92Z"/>
+</g><g clip-path="url(#c42-p4)"><path fill="#b5402a" d="M88 254H294A6 6 0 0 1 300 260V276A6 6 0 0 1 294 282H88A6 6 0 0 1 82 276V260A6 6 0 0 1 88 254Z"/><path fill="#78350f" fill-rule="evenodd" d="M246 0H500V400H246Z"/></g>
+<path fill="none" stroke="#2b1608" stroke-width="8" stroke-linejoin="round" d="M88 254H294A6 6 0 0 1 300 260V276A6 6 0 0 1 294 282H88A6 6 0 0 1 82 276V260A6 6 0 0 1 88 254Z"/>
+<g clip-path="url(#c42-p5)"><path fill="#fcd34d" d="M98 282H284A4 4 0 0 1 288 286V332A4 4 0 0 1 284 336H98A4 4 0 0 1 94 332V286A4 4 0 0 1 98 282Z"/><path fill="url(#c42-trama)" d="M204 280H248V340H204Z"/>
+<path fill="#d97706" fill-rule="evenodd" d="M246 0H500V400H246Z"/></g>
+<path fill="none" stroke="#2b1608" stroke-width="8" stroke-linejoin="round" d="M98 282H284A4 4 0 0 1 288 286V332A4 4 0 0 1 284 336H98A4 4 0 0 1 94 332V286A4 4 0 0 1 98 282Z"/>
+</svg>

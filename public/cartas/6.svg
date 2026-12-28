@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#1f5f5b" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#7fb5a5" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><clipPath id="c6-ojo"><path d="M64 164C96 104 146 84 190 84S284 104 316 164C284 224 234 240 190 240S96 224 64 164Z"/></clipPath><clipPath id="c6-iris"><circle cx="190" cy="160" r="58"/></clipPath><pattern id="c6-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#1f5f5b"/></pattern></defs>
+<g clip-path="url(#c6-ojo)"><path fill="#fdf0cf" d="M0 0H400V400H0Z"/><path fill="#fcd34d" fill-rule="evenodd" d="M0 0H400V400H0ZM40 180C80 118 140 106 180 106S260 124 292 180C260 260 40 260 40 180Z"/></g>
+<g clip-path="url(#c6-iris)"><path fill="#7fb5a5" d="M0 0H400V400H0Z"/><path fill="#1f5f5b" fill-rule="evenodd" d="M0 0H400V400H0ZM118 152a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z"/></g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="190" cy="160" r="58"/>
+<path d="M64 164C96 104 146 84 190 84S284 104 316 164C284 224 234 240 190 240S96 224 64 164Z"/>
+<path d="M190 84V64M132 94L122 74M248 94L258 74M86 128L70 112M294 128L310 112"/></g>
+<circle cx="190" cy="160" r="25" fill="#2b1608"/><circle cx="172" cy="140" r="11" fill="#fdf0cf"/>
+<g transform="rotate(-32 254 262)">
+<path fill="#7fb5a5" d="M182 250C184 300 216 326 254 326S324 300 326 250Z"/><path fill="url(#c6-trama)" d="M286 250C292 284 280 306 256 326C294 326 324 300 326 250Z"/>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M182 250C184 300 216 326 254 326S324 300 326 250"/><ellipse cx="254" cy="250" rx="72" ry="21" fill="#fdf0cf"/>
+<path stroke="#fdf0cf" d="M204 288C209 297 216 303 224 307"/></g></g>
+</svg>

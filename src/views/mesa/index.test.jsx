@@ -52,7 +52,7 @@ test('un acierto dice el ano de la carta, sin repetir el punto de "a.C."', () =>
   montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [11])]);
   fireEvent.click(enMano('Ana', 1));
   fireEvent.click(antes());
-  expect(screen.getByRole('status')).toHaveTextContent(/¡Correcto! «Rueda» es de 3000 a\.C\.$/);
+  expect(screen.getByRole('status')).toHaveTextContent(/¡Correcto! «Rueda» es de 3500 a\.C\.$/);
 });
 
 test('un fallo explica cuantas cartas se roban y pasa el turno', () => {
