@@ -3,7 +3,7 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [Sin publicar]
+## [0.4.0] - 2026-12-28
 
 ### Añadido
 - Ilustración retro propia para cada una de las 57 cartas, visible en la mano, el mazo y la línea de tiempo.
