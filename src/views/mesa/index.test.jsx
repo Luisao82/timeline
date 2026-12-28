@@ -17,6 +17,9 @@ const montar = (players, partida = {}) => {
   usePartidaStore.setState({ mesa: [carta(9)], turnoPlayer: 0, ...partida });
   window.history.pushState({}, '', '/Partida');
   render(<App />);
+  // App llena el mazo al montarse: se quitan las cartas ya repartidas, que en una partida real no estan en el.
+  const repartidas = [...usePartidaStore.getState().mesa, ...players.flatMap((j) => j.cards)].map((c) => c.id);
+  usePartidaStore.setState((e) => ({ mazo: e.mazo.filter((c) => !repartidas.includes(c.id)) }));
 };
 const boton = (name) => screen.getByRole('button', { name });
 const enMano = (nick, id) => within(screen.getByRole('region', { name: `Mano de ${nick}` })).getByRole('button', { name: carta(id).title });
