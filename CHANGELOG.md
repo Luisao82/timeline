@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [Sin publicar]
+
+### Añadido
+- 100 juegos más en el tema Videojuegos, que pasa a tener 200, cada uno con su ilustración: más recreativas, juegos españoles y títulos de PC, consola y móvil hasta hoy.
+
 ## [0.5.2] - 2026-12-28
 
 ### Cambiado
