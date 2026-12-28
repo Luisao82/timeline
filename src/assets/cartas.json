@@ -38,10 +38,10 @@
     },
     {
       "id": 5,
-      "year": "-1700",
-      "yearShow": "1700 a.C.",
-      "title": "Jarras de Barro Selladas",
-      "description": "Las jarras de barro selladas se inventaron en Mesopotamia",
+      "year": "-2500",
+      "yearShow": "2500 a.C.",
+      "title": "Vidrio",
+      "description": "Las primeras cuentas de vidrio se fabricaron en Mesopotamia",
       "img": "",
       "details": ""
     },
@@ -56,10 +56,10 @@
     },
     {
       "id": 7,
-      "year": "-1200",
-      "yearShow": "1200 a.C.",
-      "title": "Lámpara de Aceite",
-      "description": "La lámpara de aceite se inventó en Mesopotamia",
+      "year": "-600",
+      "yearShow": "600 a.C.",
+      "title": "Moneda",
+      "description": "Las primeras monedas se acuñaron en Lidia, en la actual Turquía",
       "img": "",
       "details": ""
     },
@@ -110,10 +110,10 @@
     },
     {
       "id": 13,
-      "year": "1200",
-      "yearShow": "1200",
-      "title": "Lente Convexa",
-      "description": "La lente convexa se inventó en Asia",
+      "year": "1286",
+      "yearShow": "1286",
+      "title": "Gafas",
+      "description": "Las primeras gafas se fabricaron en Italia",
       "img": "",
       "details": ""
     },
@@ -175,8 +175,8 @@
       "id": 20,
       "year": "1776",
       "yearShow": "1776",
-      "title": "Declaración de Independencia de Estados Unidos",
-      "description": "La Declaración de Independencia de Estados Unidos se redactó y firmó en Filadelfia",
+      "title": "Independencia de EE. UU.",
+      "description": "La Declaración de Independencia se aprobó en Filadelfia",
       "img": "",
       "details": ""
     },
@@ -186,7 +186,7 @@
       "yearShow": "1783",
       "title": "Globo Aerostático",
       "description": "El globo aerostático se inventó en Francia",
-      "img": "",
+      "img": "cartas/21.svg",
       "details": ""
     },
     {

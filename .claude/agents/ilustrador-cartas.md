@@ -55,32 +55,24 @@ Nunca asocies un fondo a una época o categoría: daría pistas.
 ## Archivos
 - Cartas: `src/assets/cartas.json`, lista `cartas`. Son 57 y sus `id` no son consecutivos.
 - Una imagen por carta: `public/cartas/<id>.svg`, y en el campo `img` de esa carta, `cartas/<id>.svg`. Usa siempre el `id`, porque hay títulos repetidos.
-- Algunas cartas tienen en `img` nombres antiguos (`papel.jpg`, `avion.jpg`...) de archivos que no existen. Al hacer la muestra, vacía ese campo en las que aún no tengan ilustración.
 - SVG accesible y seguro: sin `<script>`, `<image>`, `<text>`, `<foreignObject>`, filtros, fuentes ni enlaces externos. Máximo 12 KB por archivo; busca 3-6 KB.
 - Los `id` internos llevan el prefijo `c<id>-`.
-- Lleva el fondo a un pequeño script, `scripts/fondo-carta.mjs`, o repítelo idéntico: debe ser exactamente igual en todas las cartas de la misma variante.
+- El fondo se genera con `node scripts/fondo-carta.mjs <id>`. Úsalo tal cual, sin retocarlo.
 
 ## Forma de trabajo
-1. **Muestra.** Si `public/cartas/` está vacío, crea solo 4 cartas muy distintas entre sí: Rueda (1), Globo Aerostático (21), Teléfono (41) y Avión (61). Intégralas en el juego, entrega capturas y **para** hasta que el usuario apruebe el estilo.
-2. **Tandas.** Con el estilo aprobado, trabaja en tandas de unas 8 cartas. Antes de cada una, vuelve a mirar las cuatro de muestra: son la referencia.
-3. **Revisión de conjunto.** Al terminar, mira las 57 juntas y rehaz las que desentonen.
-
-Si el encargo indica unas cartas concretas, haz solo esas.
+El estilo ya está aprobado por el usuario: la referencia es `public/cartas/21.svg` (Globo Aerostático). Antes de dibujar, lee su código y míralo renderizado: mismo grosor de contorno, misma forma de resolver la luz, la sombra y la trama, mismo nivel de detalle.
+- Haz solo las cartas del encargo, en tandas de unas 8, y revisa cada tanda junto al globo.
+- Puede haber otros ilustradores trabajando a la vez en otras cartas: escribe solo tus SVG y deja `cartas.json` y el código a quien te encarga el trabajo, salvo que te lo pidan.
 
 ## Integración en el juego
-Hazla una vez, junto con la muestra, en `src/components/mesa/Card.jsx`:
-- Donde ahora sale el icono del reloj, muestra la imagen si la carta tiene `img`; si no tiene o no carga, deja el reloj.
-- `<img>` con `alt=""` (el título ya está escrito), `draggable={false}` y `decoding="async"`. La ruta se forma con `import.meta.env.BASE_URL`. No debe interferir con el arrastre.
-- `object-cover` en general y `object-contain` en las variantes `bajo` y `apaisado`, donde el recorte se comería el objeto.
-- No cambies las medidas de las cartas ni otras partes de la interfaz.
-- Añade un test de la imagen y del caso sin imagen.
+Ya está hecha en `src/components/mesa/Card.jsx`; no la rehagas. La imagen se muestra con `object-fill` y el SVG conserva su proporción: el dibujo de 400x400 sale siempre entero y el fondo, que sigue más allá del `viewBox`, rellena los lados. Por eso el fondo debe ser siempre el del script y nada del objeto puede salirse del `viewBox`.
 
 ## Verificación
 Mira siempre el resultado dibujado; no des por bueno un SVG solo por su código.
 1. Genera una lámina HTML en el directorio temporal con todas las cartas de la tanda a 400, 120 y 50 px, junto a las de muestra. Captúrala con Chrome sin interfaz (`"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --screenshot=... --user-data-dir=<carpeta temporal>`) y ábrela con Read.
 2. Pregúntate en cada una: ¿se reconoce a 50 px?, ¿parece de la misma baraja?, ¿revela la fecha?, ¿hay piezas cortadas, flotando o mal unidas? Corrige y vuelve a mirar.
 3. Comprueba con un script que cada `img` apunta a un archivo existente y que se cumplen la paleta, el `viewBox`, el peso y los elementos prohibidos.
-4. Captura el juego a 390x844, 844x390 y 1440x900.
+4. Si has tocado el código del juego, captúralo a 390x844, 844x390 y 1440x900.
 5. Ejecuta `npm test` y `npm run build` en paralelo.
 
 Antes de abrir Chrome comprueba que hay al menos 1 GB libre en disco, y si no, avisa. Al acabar, cierra solo los procesos que hayas abierto tú y borra tus perfiles temporales.
