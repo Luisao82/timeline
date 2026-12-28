@@ -34,8 +34,8 @@
 <path stroke="#78350f" stroke-width="7" d="M80 182C140 178 198 190 250 230"/>
 </g>
 <g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
-<path fill="#b5402a" d="M300 92L338 114L328 132L290 110Z"/>
-<path fill="#b5402a" d="M66 156H84V198H66Z"/>
+<path fill="#fcd34d" d="M300 92L338 114L328 132L290 110Z"/>
+<path fill="#fcd34d" d="M66 156H84V198H66Z"/>
 <path stroke="#fdf0cf" stroke-width="6" d="M104 172C124 172 142 174 158 178"/>
 </g>
 <defs>
