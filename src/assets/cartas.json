@@ -6,7 +6,7 @@
       "yearShow": "3500 a.C.",
       "title": "Rueda",
       "description": "La rueda se inventó en Mesopotamia",
-      "img": "",
+      "img": "cartas/1.svg",
       "details": ""
     },
     {
@@ -15,7 +15,7 @@
       "yearShow": "3200 a.C.",
       "title": "Escritura Cuneiforme",
       "description": "La escritura cuneiforme se inventó en Mesopotamia",
-      "img": "",
+      "img": "cartas/2.svg",
       "details": ""
     },
     {
@@ -24,7 +24,7 @@
       "yearShow": "2600 a.C.",
       "title": "Calendario Egipcio",
       "description": "El calendario de 365 días se creó en Egipto",
-      "img": "",
+      "img": "cartas/3.svg",
       "details": ""
     },
     {
@@ -33,7 +33,7 @@
       "yearShow": "4000 a.C.",
       "title": "Arado",
       "description": "El arado se inventó en Mesopotamia",
-      "img": "",
+      "img": "cartas/4.svg",
       "details": ""
     },
     {
@@ -42,7 +42,7 @@
       "yearShow": "2500 a.C.",
       "title": "Vidrio",
       "description": "Las primeras cuentas de vidrio se fabricaron en Mesopotamia",
-      "img": "",
+      "img": "cartas/5.svg",
       "details": ""
     },
     {
@@ -51,7 +51,7 @@
       "yearShow": "1888",
       "title": "Lentes de Contacto",
       "description": "Adolf Gaston Eugen Fick creó las primeras lentes de contacto en Suiza",
-      "img": "",
+      "img": "cartas/6.svg",
       "details": ""
     },
     {
@@ -60,7 +60,7 @@
       "yearShow": "600 a.C.",
       "title": "Moneda",
       "description": "Las primeras monedas se acuñaron en Lidia, en la actual Turquía",
-      "img": "",
+      "img": "cartas/7.svg",
       "details": ""
     },
     {
@@ -69,7 +69,7 @@
       "yearShow": "1400 a.C.",
       "title": "Reloj de Agua",
       "description": "El reloj de agua se inventó en Egipto",
-      "img": "",
+      "img": "cartas/8.svg",
       "details": ""
     },
     {
@@ -78,7 +78,7 @@
       "yearShow": "100 a.C.",
       "title": "Mecanismo de Anticitera",
       "description": "Calculadora astronómica de engranajes, creada en Grecia",
-      "img": "",
+      "img": "cartas/9.svg",
       "details": ""
     },
     {
@@ -87,7 +87,7 @@
       "yearShow": "100 a.C.",
       "title": "Papel",
       "description": "El papel se inventó en China",
-      "img": "",
+      "img": "cartas/10.svg",
       "details": ""
     },
     {
@@ -96,7 +96,7 @@
       "yearShow": "1000",
       "title": "Brújula",
       "description": "La brújula se inventó en China",
-      "img": "",
+      "img": "cartas/11.svg",
       "details": ""
     },
     {
@@ -105,7 +105,7 @@
       "yearShow": "1040",
       "title": "Imprenta",
       "description": "Bi Sheng inventó en China la imprenta de tipos móviles",
-      "img": "",
+      "img": "cartas/12.svg",
       "details": ""
     },
     {
@@ -114,7 +114,7 @@
       "yearShow": "1286",
       "title": "Gafas",
       "description": "Las primeras gafas se fabricaron en Italia",
-      "img": "",
+      "img": "cartas/13.svg",
       "details": ""
     },
     {
@@ -123,7 +123,7 @@
       "yearShow": "1300",
       "title": "Arma de Fuego",
       "description": "El arma de fuego se inventó en China",
-      "img": "",
+      "img": "cartas/14.svg",
       "details": ""
     },
     {
@@ -132,7 +132,7 @@
       "yearShow": "1300",
       "title": "Reloj Mecánico",
       "description": "El reloj mecánico se inventó en Europa",
-      "img": "",
+      "img": "cartas/15.svg",
       "details": ""
     },
     {
@@ -141,7 +141,7 @@
       "yearShow": "1608",
       "title": "Telescopio",
       "description": "Hans Lippershey presentó el telescopio en Holanda",
-      "img": "",
+      "img": "cartas/16.svg",
       "details": ""
     },
     {
@@ -150,7 +150,7 @@
       "yearShow": "1590",
       "title": "Microscopio",
       "description": "El microscopio se inventó en Holanda",
-      "img": "",
+      "img": "cartas/17.svg",
       "details": ""
     },
     {
@@ -159,7 +159,7 @@
       "yearShow": "1712",
       "title": "Máquina de Vapor",
       "description": "Thomas Newcomen construyó su máquina de vapor en Inglaterra",
-      "img": "",
+      "img": "cartas/18.svg",
       "details": ""
     },
     {
@@ -168,7 +168,7 @@
       "yearShow": "1764",
       "title": "Máquina Textil",
       "description": "James Hargreaves inventó la hiladora Jenny en Inglaterra",
-      "img": "",
+      "img": "cartas/19.svg",
       "details": ""
     },
     {
@@ -177,7 +177,7 @@
       "yearShow": "1776",
       "title": "Independencia de EE. UU.",
       "description": "La Declaración de Independencia se aprobó en Filadelfia",
-      "img": "",
+      "img": "cartas/20.svg",
       "details": ""
     },
     {
@@ -195,7 +195,7 @@
       "yearShow": "1868",
       "title": "Máquina de Escribir",
       "description": "Christopher Sholes patentó su máquina de escribir en Estados Unidos",
-      "img": "",
+      "img": "cartas/22.svg",
       "details": ""
     },
     {
@@ -204,7 +204,7 @@
       "yearShow": "1837",
       "title": "Máquina Analítica de Babbage",
       "description": "Charles Babbage diseñó la máquina analítica en Inglaterra",
-      "img": "",
+      "img": "cartas/23.svg",
       "details": ""
     },
     {
@@ -213,7 +213,7 @@
       "yearShow": "1804",
       "title": "Locomotora",
       "description": "Richard Trevithick hizo rodar la primera locomotora de vapor en Gales",
-      "img": "",
+      "img": "cartas/24.svg",
       "details": ""
     },
     {
@@ -222,7 +222,7 @@
       "yearShow": "1800",
       "title": "Batería Eléctrica",
       "description": "Alessandro Volta inventó la pila eléctrica en Italia",
-      "img": "",
+      "img": "cartas/25.svg",
       "details": ""
     },
     {
@@ -231,7 +231,7 @@
       "yearShow": "1837",
       "title": "Telégrafo",
       "description": "Samuel Morse presentó su telégrafo en Estados Unidos",
-      "img": "",
+      "img": "cartas/26.svg",
       "details": ""
     },
     {
@@ -240,7 +240,7 @@
       "yearShow": "1834",
       "title": "Refrigeración",
       "description": "Jacob Perkins patentó en Londres la refrigeración por compresión",
-      "img": "",
+      "img": "cartas/27.svg",
       "details": ""
     },
     {
@@ -249,7 +249,7 @@
       "yearShow": "1830",
       "title": "Máquina de Coser",
       "description": "Barthélemy Thimonnier patentó su máquina de coser en Francia",
-      "img": "",
+      "img": "cartas/28.svg",
       "details": ""
     },
     {
@@ -258,7 +258,7 @@
       "yearShow": "1876",
       "title": "Teléfono",
       "description": "El teléfono se inventó en Estados Unidos",
-      "img": "",
+      "img": "cartas/41.svg",
       "details": ""
     },
     {
@@ -267,7 +267,7 @@
       "yearShow": "1877",
       "title": "Fonógrafo",
       "description": "El fonógrafo se inventó en Estados Unidos",
-      "img": "",
+      "img": "cartas/42.svg",
       "details": ""
     },
     {
@@ -276,7 +276,7 @@
       "yearShow": "1899",
       "title": "Linterna Eléctrica",
       "description": "La linterna eléctrica se inventó en Estados Unidos",
-      "img": "",
+      "img": "cartas/43.svg",
       "details": ""
     },
     {
@@ -285,7 +285,7 @@
       "yearShow": "1882",
       "title": "Central Eléctrica",
       "description": "La central eléctrica se inventó en Estados Unidos",
-      "img": "",
+      "img": "cartas/44.svg",
       "details": ""
     },
     {
@@ -294,7 +294,7 @@
       "yearShow": "1885",
       "title": "Automóvil",
       "description": "El automóvil se inventó en Alemania",
-      "img": "",
+      "img": "cartas/45.svg",
       "details": ""
     },
     {
@@ -303,7 +303,7 @@
       "yearShow": "1888",
       "title": "Cámara de Rollo",
       "description": "George Eastman lanzó la cámara Kodak en Estados Unidos",
-      "img": "",
+      "img": "cartas/46.svg",
       "details": ""
     },
     {
@@ -312,7 +312,7 @@
       "yearShow": "1888",
       "title": "Teatro Óptico",
       "description": "Émile Reynaud patentó en Francia este proyector de dibujos animados",
-      "img": "",
+      "img": "cartas/47.svg",
       "details": ""
     },
     {
@@ -321,7 +321,7 @@
       "yearShow": "1869",
       "title": "Tarjeta Postal",
       "description": "La tarjeta postal nació en Austria-Hungría",
-      "img": "",
+      "img": "cartas/48.svg",
       "details": ""
     },
     {
@@ -330,7 +330,7 @@
       "yearShow": "1795",
       "title": "Lápiz Mejorado",
       "description": "Nicolas-Jacques Conté mezcló grafito y arcilla en Francia",
-      "img": "",
+      "img": "cartas/49.svg",
       "details": ""
     },
     {
@@ -339,7 +339,7 @@
       "yearShow": "1901",
       "title": "Aspiradora",
       "description": "Hubert Cecil Booth patentó la aspiradora en Inglaterra",
-      "img": "",
+      "img": "cartas/51.svg",
       "details": ""
     },
     {
@@ -348,7 +348,7 @@
       "yearShow": "1907",
       "title": "Helicóptero",
       "description": "Paul Cornu voló su helicóptero en Francia",
-      "img": "",
+      "img": "cartas/52.svg",
       "details": ""
     },
     {
@@ -357,7 +357,7 @@
       "yearShow": "1893",
       "title": "Máquina de Escribir Mejorada",
       "description": "Franz X. Wagner ideó la máquina que dejaba ver lo escrito, en Estados Unidos",
-      "img": "",
+      "img": "cartas/53.svg",
       "details": ""
     },
     {
@@ -366,7 +366,7 @@
       "yearShow": "1895",
       "title": "Radio",
       "description": "La radio se inventó en Italia",
-      "img": "",
+      "img": "cartas/54.svg",
       "details": ""
     },
     {
@@ -375,7 +375,7 @@
       "yearShow": "1896",
       "title": "Radiactividad",
       "description": "Henri Becquerel descubrió la radiactividad en Francia",
-      "img": "",
+      "img": "cartas/55.svg",
       "details": ""
     },
     {
@@ -384,7 +384,7 @@
       "yearShow": "1937",
       "title": "Lavadora Automática",
       "description": "Bendix lanzó la lavadora automática en Estados Unidos",
-      "img": "",
+      "img": "cartas/57.svg",
       "details": ""
     },
     {
@@ -393,7 +393,7 @@
       "yearShow": "1884",
       "title": "Disco de Nipkow",
       "description": "Paul Nipkow patentó en Alemania este disco, base de la primera televisión",
-      "img": "",
+      "img": "cartas/58.svg",
       "details": ""
     },
     {
@@ -402,7 +402,7 @@
       "yearShow": "1841",
       "title": "Reloj Eléctrico",
       "description": "Alexander Bain patentó el reloj eléctrico en el Reino Unido",
-      "img": "",
+      "img": "cartas/59.svg",
       "details": ""
     },
     {
@@ -411,7 +411,7 @@
       "yearShow": "1895",
       "title": "Cinematógrafo",
       "description": "Inventado por los hermanos Lumière",
-      "img": "",
+      "img": "cartas/60.svg",
       "details": ""
     },
     {
@@ -420,7 +420,7 @@
       "yearShow": "1903",
       "title": "Avión",
       "description": "Inventado por los hermanos Wright",
-      "img": "",
+      "img": "cartas/61.svg",
       "details": ""
     },
     {
@@ -429,7 +429,7 @@
       "yearShow": "1906",
       "title": "Válvula Triodo",
       "description": "Inventado por Lee De Forest",
-      "img": "",
+      "img": "cartas/62.svg",
       "details": ""
     },
     {
@@ -438,7 +438,7 @@
       "yearShow": "1908",
       "title": "Automóvil Model T",
       "description": "Inventado por Henry Ford",
-      "img": "",
+      "img": "cartas/63.svg",
       "details": ""
     },
     {
@@ -447,7 +447,7 @@
       "yearShow": "1913",
       "title": "Cadena de Montaje",
       "description": "Puesta en marcha por Henry Ford",
-      "img": "",
+      "img": "cartas/64.svg",
       "details": ""
     },
     {
@@ -456,7 +456,7 @@
       "yearShow": "1973",
       "title": "Teléfono móvil",
       "description": "Martin Cooper hizo la primera llamada, en Nueva York",
-      "img": "",
+      "img": "cartas/65.svg",
       "details": ""
     },
     {
@@ -465,7 +465,7 @@
       "yearShow": "1913",
       "title": "Refrigerador",
       "description": "Inventado por Fred W. Wolf",
-      "img": "",
+      "img": "cartas/66.svg",
       "details": ""
     },
     {
@@ -474,7 +474,7 @@
       "yearShow": "1887",
       "title": "Ondas Hertzianas",
       "description": "Descubiertas por Heinrich Hertz en Alemania",
-      "img": "",
+      "img": "cartas/67.svg",
       "details": ""
     },
     {
@@ -483,7 +483,7 @@
       "yearShow": "1926",
       "title": "Televisión",
       "description": "John Logie Baird la presentó en público en Londres",
-      "img": "",
+      "img": "cartas/68.svg",
       "details": ""
     },
     {
@@ -492,7 +492,7 @@
       "yearShow": "1923",
       "title": "Cine Sonoro",
       "description": "Lee De Forest estrenó sus películas sonoras en Nueva York",
-      "img": "",
+      "img": "cartas/69.svg",
       "details": ""
     },
     {
@@ -501,7 +501,7 @@
       "yearShow": "1882",
       "title": "Ventilador Eléctrico",
       "description": "Inventado por Schuyler Skaats Wheeler",
-      "img": "",
+      "img": "cartas/70.svg",
       "details": ""
     },
     {
@@ -510,7 +510,7 @@
       "yearShow": "1910",
       "title": "Lavadora Eléctrica",
       "description": "Patentada por Alva J. Fisher",
-      "img": "",
+      "img": "cartas/71.svg",
       "details": ""
     }
   ]

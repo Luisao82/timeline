@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><clipPath id="c61-morro"><circle cx="200" cy="198" r="44"/></clipPath><pattern id="c61-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#78350f"/></pattern></defs>
+<g transform="rotate(-8 200 200)">
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="#1f5f5b" d="M200 68C186 74 182 96 180 124H220C218 96 214 74 200 68Z"/>
+<path d="M176 236L158 300M224 236L242 300M158 300H242"/>
+<path fill="#78350f" d="M148 280H168V322H148ZM232 280H252V322H232Z"/>
+<path d="M104 146V232M146 146V232M254 146V232M296 146V232"/>
+<path fill="#b5402a" d="M88 228H312A12 12 0 0 1 312 252H88A12 12 0 0 1 88 228Z"/></g>
+<path fill="#78350f" d="M252 232H312A8 8 0 0 1 312 248H252Z"/>
+<g clip-path="url(#c61-morro)"><path fill="#fcd34d" d="M0 0H400V400H0Z"/><path fill="#d97706" fill-rule="evenodd" d="M0 0H400V400H0ZM142 190a44 44 0 1 0 88 0a44 44 0 1 0 -88 0Z"/></g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="200" cy="198" r="44"/>
+<path fill="#b5402a" d="M78 120H322A13 13 0 0 1 322 146H78A13 13 0 0 1 78 120Z"/></g>
+<path fill="#78350f" d="M252 124H322A9 9 0 0 1 322 142H252Z"/>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path stroke="#fdf0cf" stroke-width="5" d="M84 130H128"/>
+<path fill="#78350f" d="M200 198C170 190 146 172 140 150C164 150 190 170 200 198C230 206 254 224 260 246C236 246 210 226 200 198Z"/>
+<circle cx="200" cy="198" r="13" fill="#b5402a"/></g>
+</g>
+</svg>
