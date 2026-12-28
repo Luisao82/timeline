@@ -3,10 +3,13 @@ import usePlayersStore from "../../store/players";
 import Boton from "../ui/Boton";
 import Pantalla from "../ui/Pantalla";
 
-/* onJugar recibe la lista de nombres ya limpios, uno por jugador */
-const RegJugadores = ({ onJugar, onVolver }) => {
+/*
+nicks: nombres ya escritos, si se vuelve del paso siguiente.
+onSeguir recibe la lista de nombres ya limpios, uno por jugador.
+*/
+const RegJugadores = ({ nicks = [], onSeguir, onVolver }) => {
   const nPlayers = usePlayersStore((state) => state.nPlayers);
-  const [nombres, setNombres] = useState(() => Array(nPlayers).fill(""));
+  const [nombres, setNombres] = useState(() => Array.from({ length: nPlayers }, (_, i) => nicks[i] ?? ""));
   const [revisado, setRevisado] = useState(false);
   const campos = useRef([]);
 
@@ -23,7 +26,7 @@ const RegJugadores = ({ onJugar, onVolver }) => {
       campos.current[faltan[0] - 1].focus();
       return;
     }
-    onJugar(nombres.map((n) => n.trim()));
+    onSeguir(nombres.map((n) => n.trim()));
   };
 
   return (
@@ -59,7 +62,7 @@ const RegJugadores = ({ onJugar, onVolver }) => {
         </div>
         <div className="flex gap-3">
           <Boton variante="secundario" onClick={onVolver}>Atrás</Boton>
-          <Boton type="submit" tamano="text-2xl" className="flex-1">Jugar</Boton>
+          <Boton type="submit" tamano="text-2xl" className="flex-1">Elegir tema</Boton>
         </div>
       </form>
     </Pantalla>

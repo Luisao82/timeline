@@ -53,7 +53,8 @@ Nunca asocies un fondo a una época o categoría: daría pistas.
 - No cambies títulos, años ni descripciones. Si ves un dato erróneo, anótalo en el informe.
 
 ## Archivos
-- Cartas: `src/assets/cartas.json`, lista `cartas`. Son 57 y sus `id` no son consecutivos.
+- Cartas: un JSON por tema en `src/assets`, lista `cartas`: `cartas.json` (inventos, ids 1 a 71 no consecutivos) y `cine.json` (películas, ids 101 a 157). Los temas se registran en `src/temas/index.js` y ningún `id` se repite entre ellos.
+- Películas y otras obras con derechos: dibuja un objeto o motivo propio que las evoque. No copies carteles, logotipos, tipografías, diseños de personajes ni rostros de actores.
 - Una imagen por carta: `public/cartas/<id>.svg`, y en el campo `img` de esa carta, `cartas/<id>.svg`. Usa siempre el `id`, porque hay títulos repetidos.
 - SVG accesible y seguro: sin `<script>`, `<image>`, `<text>`, `<foreignObject>`, filtros, fuentes ni enlaces externos. Máximo 12 KB por archivo; busca 3-6 KB.
 - Los `id` internos llevan el prefijo `c<id>-`.
@@ -62,7 +63,7 @@ Nunca asocies un fondo a una época o categoría: daría pistas.
 ## Forma de trabajo
 El estilo ya está aprobado por el usuario: la referencia es `public/cartas/21.svg` (Globo Aerostático). Antes de dibujar, lee su código y míralo renderizado: mismo grosor de contorno, misma forma de resolver la luz, la sombra y la trama, mismo nivel de detalle.
 - Haz solo las cartas del encargo, en tandas de unas 8, y revisa cada tanda junto al globo.
-- Puede haber otros ilustradores trabajando a la vez en otras cartas: escribe solo tus SVG y deja `cartas.json` y el código a quien te encarga el trabajo, salvo que te lo pidan.
+- Puede haber otros ilustradores trabajando a la vez en otras cartas: escribe solo tus SVG y deja los JSON de cartas y el código a quien te encarga el trabajo, salvo que te lo pidan.
 
 ## Integración en el juego
 Ya está hecha en `src/components/mesa/Card.jsx`; no la rehagas. La imagen se muestra con `object-fill` y el SVG conserva su proporción: el dibujo de 400x400 sale siempre entero y el fondo, que sigue más allá del `viewBox`, rellena los lados. Por eso el fondo debe ser siempre el del script y nada del objeto puede salirse del `viewBox`.

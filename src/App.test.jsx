@@ -4,6 +4,7 @@ import { vi } from 'vitest';
 import App from './App';
 import usePartidaStore from './store/partida';
 import usePlayersStore from './store/players';
+import cine from './assets/cine.json';
 
 const INICIAL_PARTIDA = usePartidaStore.getState();
 const INICIAL_PLAYERS = usePlayersStore.getState();
@@ -11,7 +12,12 @@ const INICIAL_PLAYERS = usePlayersStore.getState();
 const irA = (ruta) => window.history.pushState({}, '', ruta);
 const elegirJugadores = (n) => fireEvent.click(screen.getByRole('button', { name: n === 1 ? '1 jugador' : `${n} jugadores` }));
 const escribirNick = (i, texto) => fireEvent.change(screen.getAllByRole('textbox')[i - 1], { target: { value: texto } });
-const pulsarJugar = () => fireEvent.click(screen.getByRole('button', { name: 'Jugar' }));
+const pulsarSeguir = () => fireEvent.click(screen.getByRole('button', { name: 'Elegir tema' }));
+const elegirTema = (nombre = /^Inventos/) => fireEvent.click(screen.getByRole('button', { name: nombre }));
+const pulsarJugar = () => {
+  pulsarSeguir();
+  elegirTema();
+};
 
 // Comprueba que mazo + mesa + manos son las 57 cartas de id unico.
 const comprobarTodasLasCartas = () => {
@@ -96,7 +102,7 @@ test('no se inicia con un nick vacio o solo con espacios, y dice cual falta', ()
   elegirJugadores(2);
   escribirNick(1, 'Ana');
   escribirNick(2, '   ');
-  pulsarJugar();
+  pulsarSeguir();
   expect(window.location.pathname).toBe('/');
   expect(usePlayersStore.getState().players).toHaveLength(0);
   expect(screen.getByRole('alert')).toHaveTextContent('Faltan nombres: jugador 2.');
@@ -116,7 +122,7 @@ test('no se inicia sin escribir ningun nick', () => {
   const alerta = vi.spyOn(window, 'alert').mockImplementation(() => {});
   render(<App />);
   elegirJugadores(1);
-  pulsarJugar();
+  pulsarSeguir();
   expect(screen.getByText('Falta el nombre del jugador 1.')).toBeInTheDocument();
   expect(window.location.pathname).toBe('/');
   expect(alerta).not.toHaveBeenCalled();
@@ -127,4 +133,32 @@ test('Atrás vuelve a elegir el numero de jugadores', () => {
   elegirJugadores(3);
   fireEvent.click(screen.getByRole('button', { name: 'Atrás' }));
   expect(screen.getByRole('heading', { name: '¿Cuántos jugadores?' })).toBeInTheDocument();
+});
+
+test('se puede jugar al tema Cine: solo reparte peliculas y explica que cuenta el estreno original', () => {
+  render(<App />);
+  elegirJugadores(2);
+  escribirNick(1, 'Ana');
+  escribirNick(2, 'Luis');
+  pulsarSeguir();
+  expect(screen.getByRole('heading', { name: '¿A qué jugamos?' })).toBeInTheDocument();
+  elegirTema(/^Cine/);
+
+  expect(window.location.pathname).toBe('/Partida');
+  const s = usePartidaStore.getState();
+  const cartas = [...s.mazo, ...s.mesa, ...usePlayersStore.getState().players.flatMap((j) => j.cards)];
+  expect(cartas.map((c) => c.id).sort((a, b) => a - b)).toEqual(cine.cartas.map((c) => c.id));
+  expect(screen.getByRole('heading', { name: /Año de estreno original/ })).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Menú' }));
+  expect(screen.getByRole('dialog')).toHaveTextContent('primer estreno de la película en cualquier país');
+});
+
+test('volver atras desde el tema conserva los nombres', () => {
+  render(<App />);
+  elegirJugadores(2);
+  escribirNick(1, 'Ana');
+  escribirNick(2, 'Luis');
+  pulsarSeguir();
+  fireEvent.click(screen.getByRole('button', { name: 'Atrás' }));
+  expect(screen.getAllByRole('textbox').map((c) => c.value)).toEqual(['Ana', 'Luis']);
 });

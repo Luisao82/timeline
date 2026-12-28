@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import usePartidaStore from "../../store/partida";
 import useArrastreStore from "../../store/arrastre";
+import { buscarTema } from "../../temas";
 import FilaDesplazable from "../ui/FilaDesplazable";
 import Icono from "../ui/Iconos";
 import { CartaMesa } from "./Card";
@@ -37,6 +38,7 @@ onJugada: recibe lo que ha pasado al jugar (ver jugarEnHueco).
 */
 const CartasMesa = ({ jugada = null, onJugada }) => {
 	const mesa = usePartidaStore((state) => state.mesa);
+	const tema = buscarTema(usePartidaStore((state) => state.tema));
 	const haySeleccion = usePartidaStore((state) => state.cardSelected.id !== undefined);
 	const destino = useArrastreStore((state) => state.destino);
 
@@ -45,7 +47,7 @@ const CartasMesa = ({ jugada = null, onJugada }) => {
 	return (
 		<FilaDesplazable
 			nombre="Línea de tiempo"
-			titulo={`Línea de tiempo · ${mesa.length}`}
+			titulo={<>Línea de tiempo · {mesa.length} <span className="ml-1 text-xs text-amber-100 alto:text-base">{tema.fecha}</span></>}
 			idVisible={idNueva}
 			className={`flex-1 rounded-2xl border-2 bg-gradient-to-b from-amber-900/90 to-amber-950/90 transition-colors ${haySeleccion ? "border-amber-300" : "border-amber-700"}`}
 		>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#1f5f5b" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#7fb5a5" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs>
+<pattern id="c144-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<circle cx="4.5" cy="4.5" r="2.7" fill="#1f5f5b"/>
+</pattern>
+</defs>
+<defs>
+<clipPath id="c144-p1">
+<path d="M210 300L226 176L252 138L268 92L296 118L312 168L326 206L340 300Z"/>
+</clipPath>
+</defs>
+<path fill="#fdf0cf" d="M210 300L226 176L252 138L268 92L296 118L312 168L326 206L340 300Z"/>
+<g clip-path="url(#c144-p1)">
+<path fill="#7fb5a5" d="M268 80L280 150L262 206L284 310H350V80Z"/>
+<path fill="url(#c144-trama)" d="M296 118L302 180L290 220L310 310H350V100Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M210 300L226 176L252 138L268 92L296 118L312 168L326 206L340 300Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M268 92L280 150L262 206" stroke-width="5"/>
+</g>
+<g transform="translate(88 0) skewX(0)">
+<defs>
+<clipPath id="c144-p2">
+<path d="M4 108L36 104L30 184H-2Z"/>
+</clipPath>
+</defs>
+<path fill="#fcd34d" d="M4 108L36 104L30 184H-2Z"/>
+<g clip-path="url(#c144-p2)">
+<path fill="#d97706" d="M22 100H40V190H16Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 108L36 104L30 184H-2Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path fill="#2b1608" d="M4 108L36 104L34 126L2 128Z" stroke-width="5"/>
+</g>
+</g>
+<g transform="translate(132 0) skewX(0)">
+<defs>
+<clipPath id="c144-p3">
+<path d="M4 108L36 104L30 184H-2Z"/>
+</clipPath>
+</defs>
+<path fill="#fcd34d" d="M4 108L36 104L30 184H-2Z"/>
+<g clip-path="url(#c144-p3)">
+<path fill="#d97706" d="M22 100H40V190H16Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 108L36 104L30 184H-2Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path fill="#2b1608" d="M4 108L36 104L34 126L2 128Z" stroke-width="5"/>
+</g>
+</g>
+<g transform="translate(176 0) skewX(0)">
+<defs>
+<clipPath id="c144-p4">
+<path d="M4 108L36 104L30 184H-2Z"/>
+</clipPath>
+</defs>
+<path fill="#fcd34d" d="M4 108L36 104L30 184H-2Z"/>
+<g clip-path="url(#c144-p4)">
+<path fill="#d97706" d="M22 100H40V190H16Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 108L36 104L30 184H-2Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path fill="#2b1608" d="M4 108L36 104L34 126L2 128Z" stroke-width="5"/>
+</g>
+</g>
+<defs>
+<clipPath id="c144-p5">
+<path d="M84 180H232V208H84Z"/>
+</clipPath>
+</defs>
+<path fill="#fdf0cf" d="M84 180H232V208H84Z"/>
+<g clip-path="url(#c144-p5)">
+<path fill="#fcd34d" d="M200 170h40v40h-40Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M84 180H232V208H84Z"/>
+</g>
+<path fill="#2b1608" d="M97 195a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM121 195a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM145 195a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM169 195a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM193 195a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/>
+<defs>
+<clipPath id="c144-p6">
+<path d="M58 206H274C268 244 254 276 240 306H86C70 280 60 246 58 206Z"/>
+</clipPath>
+</defs>
+<path fill="#b5402a" d="M58 206H274C268 244 254 276 240 306H86C70 280 60 246 58 206Z"/>
+<g clip-path="url(#c144-p6)">
+<path fill="#78350f" d="M58 252H280V310H58Z"/>
+<path fill="#78350f" d="M232 200H280V310H210Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M58 206H274C268 244 254 276 240 306H86C70 280 60 246 58 206Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#fdf0cf" stroke-width="8" d="M76 222H118"/>
+<path d="M62 250H262" stroke="#fcd34d" stroke-width="6"/>
+</g>
+<defs>
+<clipPath id="c144-p7">
+<path d="M60 300C76 282 92 282 106 296C122 282 138 282 154 296C170 282 186 282 200 296C216 282 232 282 248 296C264 282 280 282 294 296C310 282 326 284 340 300V334H60Z"/>
+</clipPath>
+</defs>
+<path fill="#1f5f5b" d="M60 300C76 282 92 282 106 296C122 282 138 282 154 296C170 282 186 282 200 296C216 282 232 282 248 296C264 282 280 282 294 296C310 282 326 284 340 300V334H60Z"/>
+<g clip-path="url(#c144-p7)">
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M60 300C76 282 92 282 106 296C122 282 138 282 154 296C170 282 186 282 200 296C216 282 232 282 248 296C264 282 280 282 294 296C310 282 326 284 340 300V334H60Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#7fb5a5" stroke-width="6" d="M84 314H122M180 318H214"/>
+</g>
+</svg>

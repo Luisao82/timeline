@@ -4,6 +4,7 @@ import App from '../../App';
 import usePartidaStore from '../../store/partida';
 import usePlayersStore from '../../store/players';
 import datos from '../../assets/cartas.json';
+import cine from '../../assets/cine.json';
 
 const INICIAL_PARTIDA = usePartidaStore.getState();
 const INICIAL_PLAYERS = usePlayersStore.getState();
@@ -145,4 +146,27 @@ test('con el mazo vacio lo indica en vez de mostrar una carta', () => {
   fireEvent.click(enMano('Ana', 1));
   usePartidaStore.setState({ mazo: [] });
   return screen.findByText('No quedan cartas');
+});
+
+test('en el tema Cine un acierto habla del estreno; al acabar se puede cambiar de tema con los mismos jugadores', () => {
+  const peli = (id) => ({ ...cine.cartas.find((c) => c.id === id) });
+  montar([{ id: 1, nick: 'Ana', cards: [peli(124)] }, { id: 2, nick: 'Luis', cards: [peli(144)] }], { tema: 'cine', mesa: [peli(116)] });
+  fireEvent.click(screen.getByRole('button', { name: 'Tiburón' }));
+  fireEvent.click(antes());
+  expect(screen.getByRole('status')).toHaveTextContent('¡Fallo!');
+  cleanup();
+
+  montar([{ id: 1, nick: 'Ana', cards: [peli(124), peli(145)] }, { id: 2, nick: 'Luis', cards: [peli(144)] }], { tema: 'cine', mesa: [peli(116)], msn: {} });
+  fireEvent.click(screen.getByRole('button', { name: 'Tiburón' }));
+  fireEvent.click(despues());
+  expect(screen.getByRole('status')).toHaveTextContent('«Tiburón» se estrenó en 1975.');
+  fireEvent.click(screen.getByRole('button', { name: 'Titanic' }));
+  fireEvent.click(despues());
+  fireEvent.click(screen.getByRole('button', { name: 'Matrix' }));
+  fireEvent.click(despues());
+  fireEvent.click(boton('Cambiar tema'));
+  expect(window.location.pathname).toBe('/');
+  fireEvent.click(screen.getByRole('button', { name: /^Inventos/ }));
+  expect(usePlayersStore.getState().players.map((j) => [j.nick, j.cards.length])).toEqual([['Ana', 5], ['Luis', 5]]);
+  expect(usePartidaStore.getState().tema).toBe('inventos');
 });
