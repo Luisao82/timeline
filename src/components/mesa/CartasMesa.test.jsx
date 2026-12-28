@@ -28,7 +28,7 @@ test('acepta una carta del mismo ano junto a su igual (9 y 10, ambas -100)', () 
   render(<CartasMesa />);
   expect(huecos()).toHaveLength(2);
   fireEvent.click(huecos()[1]); // hueco justo despues de la carta 9
-  expect(usePartidaStore.getState().msn.text).toBe('¡Correcto!');
+  expect(usePartidaStore.getState().msn.text).toBe('¡Acierto!');
   expect(usePartidaStore.getState().mesa.map((c) => c.id)).toEqual([9, 10]);
 });
 

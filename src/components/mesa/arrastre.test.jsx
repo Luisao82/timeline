@@ -68,7 +68,7 @@ test('soltar en el hueco correcto coloca la carta y pasa el turno', () => {
   expect(screen.getByRole('button', { name: /^Colocar antes de/ })).toHaveAttribute('data-destino');
   puntero('pointerup', window, 20, 100);
   expect(ids()).toEqual({ mesa: [1, 9], mano: [2], turno: 1 });
-  expect(screen.getByRole('status')).toHaveTextContent('¡Correcto!');
+  expect(screen.getByRole('status')).toHaveTextContent('¡Acierto!');
   expect(document.querySelector('[data-flotante]')).toBeNull();
   expect(useArrastreStore.getState()).toEqual({ arrastrando: false, destino: null });
 });
