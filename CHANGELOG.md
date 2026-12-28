@@ -3,7 +3,7 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [Sin publicar]
+## [0.5.0] - 2026-12-28
 
 ### Añadido
 - Temas: después de escribir los nombres se elige a qué jugar.
