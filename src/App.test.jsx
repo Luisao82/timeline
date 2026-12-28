@@ -9,9 +9,9 @@ const INICIAL_PARTIDA = usePartidaStore.getState();
 const INICIAL_PLAYERS = usePlayersStore.getState();
 
 const irA = (ruta) => window.history.pushState({}, '', ruta);
-const elegirJugadores = (n) => fireEvent.click(screen.getByRole('button', { name: String(n) }));
+const elegirJugadores = (n) => fireEvent.click(screen.getByRole('button', { name: n === 1 ? '1 jugador' : `${n} jugadores` }));
 const escribirNick = (i, texto) => fireEvent.change(screen.getAllByRole('textbox')[i - 1], { target: { value: texto } });
-const pulsarPlay = () => fireEvent.click(screen.getByRole('button', { name: 'Play' }));
+const pulsarJugar = () => fireEvent.click(screen.getByRole('button', { name: 'Jugar' }));
 
 // Comprueba que mazo + mesa + manos son las 57 cartas de id unico.
 const comprobarTodasLasCartas = () => {
@@ -36,7 +36,7 @@ test('entrar directamente en /Partida redirige a la pantalla de inicio', () => {
   irA('/Partida');
   render(<App />);
   expect(window.location.pathname).toBe('/');
-  expect(screen.getByText('Number of players')).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: '¿Cuántos jugadores?' })).toBeInTheDocument();
 });
 
 test('una partida se inicia desde la pantalla de inicio con nicks sin espacios', () => {
@@ -44,10 +44,10 @@ test('una partida se inicia desde la pantalla de inicio con nicks sin espacios',
   elegirJugadores(2);
   escribirNick(1, ' Ana ');
   escribirNick(2, 'Luis');
-  pulsarPlay();
+  pulsarJugar();
 
   expect(window.location.pathname).toBe('/Partida');
-  expect(screen.getByText('BOARD CARDS')).toBeInTheDocument();
+  expect(screen.getByRole('region', { name: 'Línea de tiempo' })).toBeInTheDocument();
   const jugadores = usePlayersStore.getState().players;
   expect(jugadores.map((j) => j.nick)).toEqual(['Ana', 'Luis']);
   expect(jugadores.map((j) => j.cards.length)).toEqual([5, 5]);
@@ -61,7 +61,7 @@ test('con StrictMode (efectos dobles) la partida no duplica el mazo ni queda a m
   elegirJugadores(2);
   escribirNick(1, 'Ana');
   escribirNick(2, 'Luis');
-  pulsarPlay();
+  pulsarJugar();
   expect(window.location.pathname).toBe('/Partida');
   expect(usePlayersStore.getState().players).toHaveLength(2);
   expect(usePartidaStore.getState().mesa).toHaveLength(1);
@@ -73,7 +73,7 @@ test('volver a / y empezar otra partida no acumula jugadores ni cartas', () => {
   elegirJugadores(2);
   escribirNick(1, 'Ana');
   escribirNick(2, 'Luis');
-  pulsarPlay();
+  pulsarJugar();
   expect(window.location.pathname).toBe('/Partida');
   unmount();
 
@@ -83,29 +83,48 @@ test('volver a / y empezar otra partida no acumula jugadores ni cartas', () => {
   escribirNick(1, 'Ana');
   escribirNick(2, 'Luis');
   escribirNick(3, 'Eva');
-  pulsarPlay();
+  pulsarJugar();
 
   expect(usePlayersStore.getState().players).toHaveLength(3);
   expect(usePlayersStore.getState().players.map((j) => j.cards.length)).toEqual([5, 5, 5]);
   comprobarTodasLasCartas();
 });
 
-test('no se inicia con un nick vacio o solo con espacios', () => {
+test('no se inicia con un nick vacio o solo con espacios, y dice cual falta', () => {
   const alerta = vi.spyOn(window, 'alert').mockImplementation(() => {});
   render(<App />);
   elegirJugadores(2);
   escribirNick(1, 'Ana');
   escribirNick(2, '   ');
-  pulsarPlay();
-  expect(alerta).toHaveBeenCalledTimes(1);
+  pulsarJugar();
   expect(window.location.pathname).toBe('/');
+  expect(usePlayersStore.getState().players).toHaveLength(0);
+  expect(screen.getByRole('alert')).toHaveTextContent('Faltan nombres: jugador 2.');
+  const campo = screen.getByLabelText('Jugador 2');
+  expect(campo).toHaveAccessibleDescription('Falta el nombre del jugador 2.');
+  expect(campo).toBeInvalid();
+  expect(campo).toHaveFocus();
+  expect(screen.getByLabelText('Jugador 1')).toBeValid();
+  expect(alerta).not.toHaveBeenCalled();
+
+  escribirNick(2, 'Luis');
+  pulsarJugar();
+  expect(window.location.pathname).toBe('/Partida');
 });
 
 test('no se inicia sin escribir ningun nick', () => {
   const alerta = vi.spyOn(window, 'alert').mockImplementation(() => {});
   render(<App />);
   elegirJugadores(1);
-  pulsarPlay();
-  expect(alerta).toHaveBeenCalledTimes(1);
+  pulsarJugar();
+  expect(screen.getByText('Falta el nombre del jugador 1.')).toBeInTheDocument();
   expect(window.location.pathname).toBe('/');
+  expect(alerta).not.toHaveBeenCalled();
+});
+
+test('Atrás vuelve a elegir el numero de jugadores', () => {
+  render(<App />);
+  elegirJugadores(3);
+  fireEvent.click(screen.getByRole('button', { name: 'Atrás' }));
+  expect(screen.getByRole('heading', { name: '¿Cuántos jugadores?' })).toBeInTheDocument();
 });

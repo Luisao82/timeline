@@ -1,63 +1,69 @@
+import { useRef, useState } from "react";
 import usePlayersStore from "../../store/players";
-import { useState } from "react";
-import logo from "../../assets/Logo.png"
+import Boton from "../ui/Boton";
+import Pantalla from "../ui/Pantalla";
 
-const RegJugadores = ({ onHandleClickJugar, setNick, nick }) => {
+/* onJugar recibe la lista de nombres ya limpios, uno por jugador */
+const RegJugadores = ({ onJugar, onVolver }) => {
+  const nPlayers = usePlayersStore((state) => state.nPlayers);
+  const [nombres, setNombres] = useState(() => Array(nPlayers).fill(""));
+  const [revisado, setRevisado] = useState(false);
+  const campos = useRef([]);
 
-  const { nPlayers } = usePlayersStore(state => ({
-    nPlayers: state.nPlayers,
-  }))
+  const falta = nombres.map((n) => n.trim() === "");
+  const faltan = falta.flatMap((f, i) => (f ? [i + 1] : []));
 
-  const [nickL, setNickL] = useState(["", "", "", "", ""])
+  const cambiar = (indice, valor) =>
+    setNombres((lista) => lista.map((n, i) => (i === indice ? valor : n)));
 
-  const handleChangeText = (e) => {
-
-    const nickAux = nickL.map((nick, index) => {
-      if (Number(index) === Number(e.target.dataset.index)) {
-        nick = e.target.value
-      }
-      return nick
-    })
-    setNickL(nickAux)
-    setNick(nickAux)
-  }
-
-  const containerReturn = (nPlayers) => {
-    var rows = [];
-    for (let i = 1; i <= nPlayers; i++) {
-      rows.push(
-        <div key={i} className="flex flex-row place-content-center m-2">
-          <label className="flex mx-2 text-2xl font-lilita text-white">Player {i}</label>
-          <input
-            type="text"
-            data-index={i}
-            onChange={handleChangeText}
-            value={nickL[i]}
-            className='flex w-32 h-8 p-3 rounded-lg border-2 bg-transparent text-white font-lilita '>
-          </input>
-        </div>
-      )
+  const enviar = (e) => {
+    e.preventDefault();
+    if (faltan.length > 0) {
+      setRevisado(true);
+      campos.current[faltan[0] - 1].focus();
+      return;
     }
-    return rows
-  }
+    onJugar(nombres.map((n) => n.trim()));
+  };
 
   return (
-    <div className="flex flex-col h-screen justify-center items-center">
-      <img src={logo} alt='Logo' className=" h-48 top-10 absolute" />
-      <div className=" font-lilita text-white text-6xl">
-        Enter the names
-      </div>
-      <div className="m-5">
-        {containerReturn(nPlayers)}
-      </div>
-      <button
-        type="button"
-        onClick={onHandleClickJugar}
-        className='w-32 h-16 place-content-center border-4 border-white rounded-3xl text-3xl text-white font-lilita hover:bg-yellow-400 transition-all hover:scale-110 hover:shadow-2xl shadow-black hover:text-white m-5'>
-        Play
-      </button>
-    </div>
-  )
-}
+    <Pantalla titulo={nPlayers === 1 ? "Escribe tu nombre" : "Escribid los nombres"}>
+      <form onSubmit={enviar} noValidate className="flex w-full flex-col gap-4 apaisado:gap-2">
+        <div className="grid gap-3 apaisado:grid-cols-2 apaisado:gap-x-4 apaisado:gap-y-2">
+          {nombres.map((nombre, i) => {
+            const error = revisado && falta[i];
+            return (
+              <div key={i}>
+                <label htmlFor={`jugador-${i}`} className="mb-1 block font-lilita text-lg leading-tight text-amber-200">
+                  Jugador {i + 1}
+                </label>
+                <input
+                  ref={(el) => { campos.current[i] = el; }}
+                  id={`jugador-${i}`}
+                  type="text"
+                  maxLength={20}
+                  autoComplete="off"
+                  value={nombre}
+                  onChange={(e) => cambiar(i, e.target.value)}
+                  aria-invalid={error}
+                  aria-describedby={error ? `error-${i}` : undefined}
+                  className={`h-12 w-full rounded-xl border-2 bg-stone-950/70 px-3 text-lg text-white ${error ? "border-red-400" : "border-amber-500"}`}
+                />
+                {error && <p id={`error-${i}`} className="mt-1 text-sm font-semibold text-red-200">Falta el nombre del jugador {i + 1}.</p>}
+              </div>
+            );
+          })}
+        </div>
+        <div role="alert" className="sr-only">
+          {revisado && faltan.length > 0 && `Faltan nombres: jugador ${faltan.join(", ")}.`}
+        </div>
+        <div className="flex gap-3">
+          <Boton variante="secundario" onClick={onVolver}>Atrás</Boton>
+          <Boton type="submit" tamano="text-2xl" className="flex-1">Jugar</Boton>
+        </div>
+      </form>
+    </Pantalla>
+  );
+};
 
-export default RegJugadores
+export default RegJugadores;

@@ -151,7 +151,7 @@ describe('jugarCarta', () => {
     usePartidaStore.setState({ mesa: [carta(9)], turnoPlayer: 0 });
     usePartidaStore.getState().jugarCarta(0);
     expect(usePartidaStore.getState().mesa).toHaveLength(1);
-    expect(usePartidaStore.getState().msn.text).toBe('SELECT A CARD');
+    expect(usePartidaStore.getState().msn.text).toBe('Elige primero una carta');
   });
 
   test('acierto con ano igual (9 y 10) añade la carta a la mesa', () => {
@@ -159,7 +159,7 @@ describe('jugarCarta', () => {
     usePartidaStore.setState({ mesa: [carta(9)], mazo: [carta(3)], turnoPlayer: 0, cardSelected: carta(10) });
     usePartidaStore.getState().jugarCarta(0);
     expect(usePartidaStore.getState().mesa.map((c) => c.id)).toEqual([9, 10]);
-    expect(usePartidaStore.getState().msn.text).toBe('¡¡ CORRECT !!');
+    expect(usePartidaStore.getState().msn.text).toBe('¡Correcto!');
   });
 
   test('una partida terminada no acepta jugadas', () => {

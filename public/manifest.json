@@ -1,6 +1,8 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "lang": "es",
+  "short_name": "Timeline",
+  "name": "Timeline · Juego de cartas cronológico",
+  "description": "Juego de cartas para 1 a 4 jugadores: coloca cada carta en su sitio de la línea de tiempo.",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +22,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#1c2e1a",
+  "background_color": "#1c2e1a"
 }

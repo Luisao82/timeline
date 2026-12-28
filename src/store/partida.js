@@ -149,15 +149,15 @@ const usePartidaStore = create((set, get) => ({
       return;
     }
     if (!cardSelected || Object.keys(cardSelected).length === 0) {
-      get().setMsn("SELECT A CARD", 2);
+      get().setMsn("Elige primero una carta", 2);
       return;
     }
 
     if (esPosicionValida(mesa, index, cardSelected.year)) {
       get().addCardMesa(cardSelected);
-      get().setMsn("¡¡ CORRECT !!", 1);
+      get().setMsn("¡Correcto!", 1);
     } else {
-      get().setMsn("ERROR :(", 0);
+      get().setMsn("¡Fallo!", 0);
       for (let i = 1; i <= cardsSteals; i++) {
         usePlayersStore.getState().stealCard(turnoPlayer, get().getCard());
       }

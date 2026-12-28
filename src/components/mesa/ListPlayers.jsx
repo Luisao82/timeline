@@ -1,50 +1,40 @@
-import { useEffect } from "react"
 import usePartidaStore from "../../store/partida"
 import usePlayersStore from "../../store/players"
+import Icono from "../ui/Iconos";
 
-const  ListPlayers = () => {
-
-  const { players } = usePlayersStore((state) => ({
-    players: state.players
-  }))
-
-  const { turnoPlayer } = usePartidaStore((state) => ({
-    turnoPlayer: state.turnoPlayer
-  }))
-  useEffect(() => { }, [turnoPlayer])
-
-  const containerReturn = (cards) => {
-    if (cards.length) {
-      return (
-        cards?.map((card, index) => {
-          return <div className="w-50 rounded-lg p-1 text-xs overflow-hidden bg-card bg-center bg-cover bg-yellow-500 m-1 text-center" key={index}> {card.title}</div>
-        })
-      )
-    } else {
-      return <div className=" text-yellow-400 text-2xl text-center font-lilita">Finished</div>
-
-    }
-  }
+const ListPlayers = () => {
+  const players = usePlayersStore((state) => state.players);
+  const turnoPlayer = usePartidaStore((state) => state.turnoPlayer);
+  const ganador = usePartidaStore((state) => state.ganador);
+  const terminada = usePartidaStore((state) => state.partidaTerminada);
 
   return (
-    <div className="w-full">
-      <div className=" font-lilita  text-center text-2xl text-amber-100 "> List Players</div>
-      {
-        players.map((player, index) => {
-          return (
-            <div key={index} className={`py-2 border-2  border-solid rounded-lg my-2 /*bg-amber-300*/ ${turnoPlayer === index ? ' border-red-600  shadow-xl' : 'border-white'} p-2`}>
-              <div className="text-bold flex font-lilita text-white " >
-                <p className="flex-1">Player: {player.nick}</p>
-                <p className="text-right">Cards: {player.cards.length}</p>
-              </div>
-              <div key={index} className="max-h-36 overflow-y-auto">
-                {containerReturn(player.cards)}
-              </div>
+    <ul className="flex flex-col gap-3">
+      {players.map((player, index) => {
+        const enTurno = turnoPlayer === index && !terminada;
+        return (
+          <li key={player.id} aria-current={enTurno || undefined} className={`rounded-2xl border-2 p-3 ${enTurno ? "border-amber-300 bg-amber-950" : "border-amber-800 bg-stone-950/50"}`}>
+            <div className="flex items-baseline gap-2 font-lilita text-lg leading-tight text-white">
+              <p className="min-w-0 flex-1 break-words">{player.nick}</p>
+              {enTurno && <span className="shrink-0 rounded-full bg-amber-300 px-2 text-sm text-amber-950">Turno</span>}
+              <p className="shrink-0 text-base text-amber-200">{player.cards.length} {player.cards.length === 1 ? "carta" : "cartas"}</p>
             </div>
-          )
-        })
-      }
-    </div>
+            {ganador?.id === player.id && (
+              <p className="mt-1 flex items-center gap-1 font-lilita text-amber-300"><Icono nombre="trofeo" className="h-5 w-5" /> Ganador</p>
+            )}
+            {player.cards.length > 0 ? (
+              <ul className="mt-2 flex flex-wrap gap-1">
+                {player.cards.map((card) => (
+                  <li key={card.id} className="rounded-md bg-amber-200 px-2 py-0.5 text-xs font-semibold text-stone-950">{card.title}</li>
+                ))}
+              </ul>
+            ) : (
+              <p className="mt-1 text-sm text-amber-100">Ha terminado: no le quedan cartas.</p>
+            )}
+          </li>
+        )
+      })}
+    </ul>
   )
 }
 

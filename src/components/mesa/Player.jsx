@@ -1,40 +1,35 @@
-import Card from "./Card";
 import usePlayersStore from "../../store/players";
 import usePartidaStore from "../../store/partida";
+import FilaDesplazable from "../ui/FilaDesplazable";
+import { CartaMano } from "./Card";
 
 const Player = () => {
-
-  const { players } = usePlayersStore(state => ({
-    players: state.players
-  }))
-
-  const { turnoPlayer } = usePartidaStore(state => ({
-    turnoPlayer: state.turnoPlayer
-  }))
+  const turnoPlayer = usePartidaStore((state) => state.turnoPlayer);
+  const cardSelected = usePartidaStore((state) => state.cardSelected);
+  const selectionCard = usePartidaStore((state) => state.selectionCard);
 
   // Jugador de turno, leido directamente del store para no mostrar datos anteriores
-  const player = players[turnoPlayer] ?? { nick: "", cards: [] };
-
+  const player = usePlayersStore((state) => state.players[turnoPlayer]) ?? { nick: "", cards: [] };
 
   return (
-    <div>
-      <div className="flex flex-col border-4 mx-10 p-10 rounded-lg border-white overflow-x-auto ">
-        <div className="flex flex-full flex-row place-content-center">
-          {
-            player.cards.map((carta, index) => {
-              return (
-                <div key={index}>
-                  <Card {...carta} index={index} selectable showImage />
-                </div>
-              )
-            })
-          }
-        </div>
-      </div>
-      <div className="flex place-content-center pb-4 ">
-        <p className="font-lilita text-amber-400 text-4xl"> CARDS OF {player.nick}</p>
-      </div>
-    </div>
+    <FilaDesplazable
+      nombre={`Mano de ${player.nick}`}
+      titulo={`Mano de ${player.nick} · ${player.cards.length}`}
+      claveInicio={turnoPlayer}
+      className="rounded-2xl border-2 border-amber-700/70 bg-stone-950/50"
+    >
+      {player.cards.map((carta) => {
+        const seleccionada = carta.id === cardSelected.id;
+        return (
+          <CartaMano
+            key={carta.id}
+            carta={carta}
+            seleccionada={seleccionada}
+            onSeleccionar={() => selectionCard(seleccionada ? {} : carta)}
+          />
+        );
+      })}
+    </FilaDesplazable>
   )
 }
 

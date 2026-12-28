@@ -1,18 +1,18 @@
-import Card from "./Card";
 import usePartidaStore from "../../store/partida";
+import { CartaTitulo } from "./Card";
 
-const SelectedCarddBoard = () => {
-
-  const { cardSelected } = usePartidaStore(state => ({
-    cardSelected: state.cardSelected,
-  }))
+// Solo en pantallas altas: en movil la carta elegida ya se ve marcada en la mano y en el aviso.
+const SelectedCardBoard = () => {
+  const cardSelected = usePartidaStore((state) => state.cardSelected);
 
   return (
-    <div className="flex flex-col border-4 -mx-10 px-10 py-5  rounded-lg border-white w-full h-full text-center">
-      <p className=" font-lilita text-xl text-white">SELECTED CARD</p>
-      {Object.entries(cardSelected).length !== 0 && <Card {...cardSelected} showImage />}
-    </div>
+    <section aria-label="Carta elegida" className="hidden w-44 shrink-0 flex-col items-center gap-2 alto:flex">
+      <p className="font-lilita text-xl text-amber-300">Carta elegida</p>
+      {cardSelected.id !== undefined
+        ? <CartaTitulo carta={cardSelected} />
+        : <div className="flex h-44 w-36 items-center justify-center rounded-xl border-2 border-dashed border-amber-200/60 text-sm text-amber-50">Ninguna</div>}
+    </section>
   )
 }
 
-export default SelectedCarddBoard
+export default SelectedCardBoard

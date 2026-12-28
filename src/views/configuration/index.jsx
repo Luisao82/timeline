@@ -1,58 +1,63 @@
-import usePartidaStore from "../../store/partida"
-import logo from "../../assets/Logo.png"
-import { useState } from "react"
 import { useNavigate } from "react-router-dom"
+import usePartidaStore from "../../store/partida"
+import Boton from "../../components/ui/Boton"
+import Pantalla from "../../components/ui/Pantalla"
+
+const Ajuste = ({ id, etiqueta, ayuda, min, max, valor, onCambio }) => (
+  <div>
+    <div className="flex items-baseline justify-between gap-3 font-lilita">
+      <label htmlFor={id} className="text-xl text-amber-200">{etiqueta}</label>
+      <output htmlFor={id} className="text-3xl leading-none text-white">{valor}</output>
+    </div>
+    <div className="flex items-center gap-3 text-base text-amber-100">
+      <span aria-hidden="true">{min}</span>
+      <input
+        id={id}
+        type="range"
+        min={min}
+        max={max}
+        value={valor}
+        aria-describedby={`${id}-ayuda`}
+        onChange={(e) => onCambio(Number(e.target.value))}
+        className="h-11 min-w-0 flex-1 cursor-pointer accent-amber-400"
+      />
+      <span aria-hidden="true">{max}</span>
+    </div>
+    <p id={`${id}-ayuda`} className="text-sm text-amber-50">{ayuda}</p>
+  </div>
+)
 
 const Configuration = () => {
-
-  const { nCartas, cardsSteals, setNCards, setCardsSteal } = usePartidaStore(state => ({
-    nCartas: state.nCartas,
-    setNCards: state.setNCards,
-    cardsSteals: state.cardsSteals,
-    setCardsSteal: state.setCardsSteal
-  }))
-
-  const [dificult, setDificult] = useState(cardsSteals)
-  const [cards, setCards] = useState(nCartas)
-
-  const handleChangeDificult = (e) => {    
-    setDificult(Number(e.target.value))
-    setCardsSteal(Number(e.target.value))
-  }
-
-  const handleChangeCards = (e) => {
-    setNCards(Number(e.target.value))
-    setCards(Number(e.target.value))
-  }
-
   const navigate = useNavigate();
-  const handleClickBack = () => navigate('/')
+  const nCartas = usePartidaStore((state) => state.nCartas);
+  const cardsSteals = usePartidaStore((state) => state.cardsSteals);
+  const setNCards = usePartidaStore((state) => state.setNCards);
+  const setCardsSteal = usePartidaStore((state) => state.setCardsSteal);
 
   return (
-    <div className=" bg-fondo bg-cover">
-      <div className="flex flex-col h-screen justify-center items-center">        
-        <img src={logo} alt ='Logo' className="h-64 top-10 absolute" />
-        <label className="flex place-content-center text-6xl font-lilita text-white">Configuration</label>
-        <div className="flex flex-col p-3">
-          <div className=" font-lilita text-3xl text-white">
-            <label>Dificult</label>
-            <input className=" bg-black" type='range' min='1' max='3' value={dificult} onChange={handleChangeDificult}/> {dificult}
-          </div>
-          <div className=" font-lilita text-lg text-white">
-            <label>Nº Cards</label>
-            <input type='range' min='5' max='8' value={cards} onChange={handleChangeCards}/> {cards}
-            </div>
-        </div>  
-        <div className="">          
-          <button
-            type="button"
-            onClick={handleClickBack}
-            className='w-32 h-16 border-4 border-white rounded-3xl text-3xl text-white font-lilita place-content-center hover:bg-yellow-400 transition-all hover:scale-110 hover:shadow-2xl shadow-black hover:text-white m-5'>
-            Volver
-          </button>
-      </div>     
+    <Pantalla titulo="Ajustes">
+      <div className="flex w-full flex-col gap-5 rounded-3xl border-2 border-amber-600 bg-stone-950/60 p-4 apaisado:gap-2 apaisado:p-3">
+        <Ajuste
+          id="cartas-robar"
+          etiqueta="Cartas por fallo"
+          ayuda="Las que robas del mazo al colocar mal una carta. Cuantas más, más difícil."
+          min={1}
+          max={3}
+          valor={cardsSteals}
+          onCambio={setCardsSteal}
+        />
+        <Ajuste
+          id="cartas-iniciales"
+          etiqueta="Cartas iniciales"
+          ayuda="Las que recibe cada jugador al empezar. Cuantas más, más larga es la partida."
+          min={5}
+          max={8}
+          valor={nCartas}
+          onCambio={setNCards}
+        />
       </div>
-    </div>
+      <Boton onClick={() => navigate('/')} tamano="text-xl" className="w-full sm:w-auto">Guardar y volver</Boton>
+    </Pantalla>
   )
 }
 
