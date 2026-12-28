@@ -1,0 +1,40 @@
+# Registro de cambios
+
+Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
+El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
+
+## [0.2.0] - 2026-12-28
+
+Puesta al día del juego: sin vulnerabilidades conocidas, sin los fallos detectados y adaptado al móvil.
+
+### Añadido
+- Final de partida con ganador y opción de jugar otra vez.
+- Menú con las reglas, panel de jugadores y confirmación al salir de la partida.
+- Tests del juego, incluidas partidas completas de 1 a 4 jugadores.
+- Comando `npm run start:movil` para probar el juego desde el móvil en la misma wifi.
+- Agentes de Claude Code para mantener el proyecto (`.claude/agents/`).
+- Este registro de cambios.
+
+### Cambiado
+- Diseño nuevo, adaptado a móvil (vertical y horizontal), tablet y escritorio.
+- Todos los textos de la interfaz están en español.
+- Vite y Vitest sustituyen a Create React App, que está abandonado.
+- `react-router-dom` pasa de la versión 6 a la 7.
+
+### Corregido
+- Entrar directamente o recargar en `/Partida` ya no rompe la app: lleva al inicio.
+- Una partida nueva ya no arrastra jugadores, mesa ni mensajes de la anterior.
+- Las cartas del mismo año se aceptan en cualquier orden entre ellas.
+- Quedarse sin cartas en el mazo ya no introduce cartas vacías.
+- Ya no se puede empezar con nombres de jugador vacíos.
+- El barajado es uniforme y no altera los datos de las cartas.
+
+### Eliminado
+- Dependencia `axios`, que no se usaba, y restos de la plantilla de Create React App.
+
+### Seguridad
+- De 74 vulnerabilidades en las dependencias (5 críticas y 38 altas) a ninguna, según `npm audit`.
+
+## [0.1.0]
+
+Primera versión del juego.

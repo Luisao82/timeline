@@ -1,0 +1,148 @@
+import { render, screen, fireEvent, cleanup, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import App from '../../App';
+import usePartidaStore from '../../store/partida';
+import usePlayersStore from '../../store/players';
+import datos from '../../assets/cartas.json';
+
+const INICIAL_PARTIDA = usePartidaStore.getState();
+const INICIAL_PLAYERS = usePlayersStore.getState();
+const carta = (id) => ({ ...datos.cartas.find((c) => c.id === id) });
+const jugador = (id, nick, ids) => ({ id, nick, cards: ids.map(carta) });
+
+// En la mesa esta la carta 9 (-100); 1 y 2 van antes y 11 va despues.
+const montar = (players, partida = {}) => {
+  usePlayersStore.setState({ players, nPlayers: players.length });
+  usePartidaStore.setState({ mesa: [carta(9)], turnoPlayer: 0, ...partida });
+  window.history.pushState({}, '', '/Partida');
+  render(<App />);
+};
+const boton = (name) => screen.getByRole('button', { name });
+const enMano = (nick, id) => within(screen.getByRole('region', { name: `Mano de ${nick}` })).getByRole('button', { name: carta(id).title });
+const antes = () => screen.getByRole('button', { name: /^Colocar antes de/ });
+const despues = () => screen.getAllByRole('button', { name: /^Colocar / }).at(-1);
+
+beforeEach(() => {
+  usePartidaStore.setState(INICIAL_PARTIDA, true);
+  usePlayersStore.setState(INICIAL_PLAYERS, true);
+});
+afterEach(cleanup);
+
+test('elegir una carta la marca, guia al hueco y se puede desmarcar', () => {
+  montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [11])]);
+  expect(screen.getByRole('heading', { name: 'Turno de Ana' })).toBeInTheDocument();
+  expect(screen.getByRole('status')).toHaveTextContent('Elige una carta');
+  fireEvent.click(enMano('Ana', 1));
+  expect(enMano('Ana', 1)).toHaveAttribute('aria-pressed', 'true');
+  expect(enMano('Ana', 2)).toHaveAttribute('aria-pressed', 'false');
+  expect(screen.getByRole('status')).toHaveTextContent(`colocar «${carta(1).title}»`);
+  fireEvent.click(enMano('Ana', 1));
+  expect(enMano('Ana', 1)).toHaveAttribute('aria-pressed', 'false');
+  expect(usePartidaStore.getState().cardSelected).toEqual({});
+});
+
+test('tocar un hueco sin carta elegida avisa y no pasa el turno', () => {
+  montar([jugador(1, 'Ana', [1]), jugador(2, 'Luis', [11])]);
+  fireEvent.click(antes());
+  expect(screen.getByRole('status')).toHaveTextContent('Elige primero una carta');
+  expect(screen.getByRole('heading', { name: 'Turno de Ana' })).toBeInTheDocument();
+});
+
+test('un acierto dice el ano de la carta, sin repetir el punto de "a.C."', () => {
+  montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [11])]);
+  fireEvent.click(enMano('Ana', 1));
+  fireEvent.click(antes());
+  expect(screen.getByRole('status')).toHaveTextContent(/¡Correcto! «Rueda» es de 3000 a\.C\.$/);
+});
+
+test('un fallo explica cuantas cartas se roban y pasa el turno', () => {
+  montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [11])]);
+  fireEvent.click(enMano('Ana', 1));
+  fireEvent.click(despues());
+  expect(screen.getByRole('status')).toHaveTextContent('¡Fallo!');
+  expect(screen.getByRole('status')).toHaveTextContent('Ana roba 2 cartas.');
+  expect(usePlayersStore.getState().players[0].cards).toHaveLength(3);
+  expect(screen.getByRole('heading', { name: 'Turno de Luis' })).toBeInTheDocument();
+});
+
+test('con ganador la partida sigue y al terminar se muestra el resultado; jugar otra vez empieza de nuevo', () => {
+  montar([jugador(1, 'Ana', [1]), jugador(2, 'Luis', [11])]);
+  fireEvent.click(enMano('Ana', 1));
+  fireEvent.click(antes());
+  expect(screen.getByText('Ganó Ana')).toBeInTheDocument();
+  expect(screen.getByRole('status')).toHaveTextContent('Los demás siguen jugando.');
+  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+
+  fireEvent.click(enMano('Luis', 11));
+  fireEvent.click(despues());
+  const fin = screen.getByRole('dialog', { name: 'Fin de la partida' });
+  expect(fin).toHaveTextContent('¡Gana Ana!');
+  expect(fin.contains(document.activeElement)).toBe(true);
+
+  // Se puede cerrar para ver la mesa y volver a abrir.
+  fireEvent.keyDown(document.activeElement, { key: 'Escape' });
+  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Partida terminada' })).toBeInTheDocument();
+  fireEvent.click(boton('Ver resultado'));
+
+  fireEvent.click(within(screen.getByRole('dialog')).getByRole('button', { name: 'Jugar otra vez' }));
+  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  expect(window.location.pathname).toBe('/Partida');
+  expect(usePlayersStore.getState().players.map((j) => [j.nick, j.cards.length])).toEqual([['Ana', 5], ['Luis', 5]]);
+  expect(usePartidaStore.getState()).toMatchObject({ partidaTerminada: false, ganador: null });
+  expect(usePartidaStore.getState().mesa).toHaveLength(1);
+  expect(screen.getByRole('status')).toHaveTextContent('Elige una carta');
+  expect(screen.queryByText('Ganó Ana')).not.toBeInTheDocument();
+});
+
+test('el panel de jugadores muestra las cartas, retiene el foco y lo devuelve con Escape', () => {
+  montar([jugador(1, 'Ana', [1, 2]), jugador(2, 'Luis', [])], { ganador: { id: 2, nick: 'Luis', cards: [] } });
+  const abrir = boton('Jugadores');
+  abrir.focus();
+  userEvent.click(abrir);
+  const panel = screen.getByRole('dialog', { name: 'Jugadores' });
+  expect(panel).toHaveTextContent(carta(1).title);
+  expect(panel).toHaveTextContent('Ganador');
+  expect(panel.contains(document.activeElement)).toBe(true);
+  // Unico control: Tab y Mayus+Tab se quedan en el.
+  const cerrar = within(panel).getByRole('button', { name: 'Cerrar' });
+  fireEvent.keyDown(document.activeElement, { key: 'Tab' });
+  if (document.activeElement !== cerrar) cerrar.focus();
+  fireEvent.keyDown(cerrar, { key: 'Tab' });
+  expect(cerrar).toHaveFocus();
+  fireEvent.keyDown(cerrar, { key: 'Tab', shiftKey: true });
+  expect(cerrar).toHaveFocus();
+  fireEvent.keyDown(cerrar, { key: 'Escape' });
+  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  expect(abrir).toHaveFocus();
+
+  userEvent.click(abrir);
+  userEvent.click(boton('Cerrar'));
+  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+});
+
+test('salir de la partida pide confirmacion', () => {
+  montar([jugador(1, 'Ana', [1]), jugador(2, 'Luis', [11])]);
+  fireEvent.click(boton('Menú'));
+  fireEvent.click(boton('Salir de la partida'));
+  expect(screen.getByRole('dialog', { name: '¿Salir de la partida?' })).toBeInTheDocument();
+  fireEvent.click(boton('Seguir jugando'));
+  expect(window.location.pathname).toBe('/Partida');
+  expect(usePlayersStore.getState().players).toHaveLength(2);
+
+  fireEvent.click(boton('Menú'));
+  fireEvent.click(boton('Salir de la partida'));
+  fireEvent.click(boton('Salir'));
+  expect(window.location.pathname).toBe('/');
+});
+
+test('con el mazo vacio lo indica en vez de mostrar una carta', () => {
+  montar([jugador(1, 'Ana', [1])]);
+  cleanup();
+  usePartidaStore.setState({ mazo: [] });
+  // App rellena el mazo al montar: se vacia despues.
+  render(<App />);
+  fireEvent.click(enMano('Ana', 1));
+  usePartidaStore.setState({ mazo: [] });
+  return screen.findByText('No quedan cartas');
+});
