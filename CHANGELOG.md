@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.10.2] - 2026-12-29
+
+### Cambiado
+- Icono de la aplicación: las cartas son ahora como las del juego, una con una rueda y otra con un cohete, y el reloj es más grande.
+
 ## [0.10.1] - 2026-12-29
 
 ### Cambiado
