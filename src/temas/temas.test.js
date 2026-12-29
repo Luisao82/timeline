@@ -31,3 +31,9 @@ test('en las batallas, el orden de la historia nunca contradice al año', () => 
   const enOrden = [...cartas].sort((a, b) => Number(a.year) - Number(b.year)).map((c) => Number(c.yearShow.slice(4)));
   expect(enOrden).toEqual([...enOrden].sort((a, b) => a - b));
 });
+
+test('las batallas solo comparten puesto cuando no hay un orden claro', () => {
+  const { cartas } = buscarTema('batallas');
+  const repetidas = cartas.filter((c) => cartas.some((o) => o !== c && o.year === c.year)).map((c) => c.id);
+  expect(repetidas).toEqual([447, 448]); // Metal Cooler y Broly
+});

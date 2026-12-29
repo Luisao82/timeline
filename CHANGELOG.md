@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.7.1] - 2026-12-29
+
+### Cambiado
+- Batallas de Dragon Ball: cuando dos rivales se enfrentan más de una vez, el título dice de qué combate se trata, como «Goku contra Vegeta, primer combate».
+
 ## [0.7.0] - 2026-12-29
 
 ### Añadido
