@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.12.0] - 2026-12-29
+
+### Cambiado
+- Los temas se eligen en cuadros grandes con su ilustración. En el móvil van de cuatro en cuatro y se pasan con el dedo o con las flechas; en pantallas grandes se ven todos.
+
 ## [0.11.0] - 2026-12-29
 
 ### Añadido

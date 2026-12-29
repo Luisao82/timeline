@@ -1,33 +1,89 @@
+import { useRef, useState } from "react";
 import TEMAS from "../../temas";
 import Boton from "../ui/Boton";
 import Pantalla from "../ui/Pantalla";
 
-/* onElegir recibe el id del tema y empieza la partida */
-const ElegirTema = ({ onElegir, onVolver }) => (
-  <Pantalla titulo="¿A qué jugamos?">
-    <ul className="flex w-full flex-col gap-3 apaisado:gap-2">
-      {TEMAS.map((tema) => (
-        <li key={tema.id}>
-          <button
-            type="button"
-            onClick={() => onElegir(tema.id)}
-            className="flex w-full items-center gap-3 rounded-2xl border-2 border-b-4 border-amber-700 bg-amber-400 p-2 text-left text-amber-950 shadow-md shadow-black/40 transition hover:bg-amber-300 active:translate-y-0.5"
-          >
-            <img
-              src={`${import.meta.env.BASE_URL}${tema.portada}`}
-              alt=""
-              className="h-20 w-20 shrink-0 rounded-xl border-2 border-amber-950 object-fill apaisado:h-14 apaisado:w-14 alto:h-28 alto:w-28"
-            />
-            <span className="min-w-0">
-              <span className="block font-lilita text-xl leading-tight alto:text-3xl">{tema.nombre}</span>{" "}
-              <span className="block text-sm leading-tight alto:mt-1 alto:text-lg">{tema.descripcion}</span>
-            </span>
-          </button>
-        </li>
-      ))}
-    </ul>
-    <Boton variante="secundario" onClick={onVolver}>Atrás</Boton>
-  </Pantalla>
+const POR_PAGINA = 4;
+const PAGINAS = Array.from({ length: Math.ceil(TEMAS.length / POR_PAGINA) }, (_, i) =>
+  TEMAS.slice(i * POR_PAGINA, (i + 1) * POR_PAGINA)
 );
+
+const Flecha = ({ sentido, ...props }) => (
+  <Boton className="w-12 !px-0" {...props}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-6 w-6">
+      <path d={sentido === "atras" ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"} />
+    </svg>
+  </Boton>
+);
+
+/* onElegir recibe el id del tema y empieza la partida.
+   En el móvil los temas van en páginas que se pasan con el dedo; en pantallas grandes se ven todos. */
+const ElegirTema = ({ onElegir, onVolver }) => {
+  const tira = useRef(null);
+  const [pagina, setPagina] = useState(0);
+
+  const alDesplazar = ({ currentTarget: t }) => {
+    if (t.clientWidth) setPagina(Math.round(t.scrollLeft / t.clientWidth));
+  };
+
+  const irA = (n) => {
+    const suave = !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    tira.current.scrollTo?.({ left: n * tira.current.clientWidth, behavior: suave ? "smooth" : "auto" });
+  };
+
+  return (
+    <Pantalla titulo="¿A qué jugamos?" amplia>
+      <div
+        ref={tira}
+        onScroll={alDesplazar}
+        className="sin-barra flex w-full snap-x snap-mandatory overflow-x-auto overscroll-x-contain md:flex-wrap md:overflow-visible apaisado:flex-nowrap apaisado:overflow-x-auto"
+      >
+        {PAGINAS.map((temas, i) => (
+          <ul
+            key={temas[0].id}
+            aria-label={`Temas, página ${i + 1} de ${PAGINAS.length}`}
+            className="grid w-full shrink-0 snap-center snap-always auto-rows-fr grid-cols-2 gap-3 p-1.5 bajo:gap-2 md:grid-cols-4 md:gap-4 md:p-2 apaisado:grid-cols-4 apaisado:gap-3 apaisado:p-1.5"
+          >
+            {temas.map((tema) => (
+              <li key={tema.id}>
+                <button
+                  type="button"
+                  onClick={() => onElegir(tema.id)}
+                  className="flex h-full w-full flex-col rounded-2xl border-2 border-b-4 border-amber-700 bg-amber-400 p-1.5 text-center text-amber-950 shadow-md shadow-black/40 transition hover:-translate-y-0.5 hover:bg-amber-300 active:translate-y-0.5"
+                >
+                  <img
+                    src={`${import.meta.env.BASE_URL}${tema.portada}`}
+                    alt=""
+                    width="400"
+                    height="400"
+                    className="h-auto w-full rounded-xl border-2 border-amber-950"
+                  />
+                  <span className="flex w-full grow flex-col items-center justify-center py-1">
+                    <span className="block font-lilita text-lg leading-tight bajo:text-base bajo:leading-none apaisado:text-base apaisado:leading-none alto:text-xl">{tema.nombre}</span>{" "}
+                    <span className="mt-0.5 block text-xs leading-tight bajo:hidden apaisado:hidden alto:text-sm alto:leading-tight">{tema.descripcion}</span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        ))}
+      </div>
+      <div className="flex w-full items-center justify-between gap-3 px-1.5 md:justify-center apaisado:justify-between">
+        <Boton variante="secundario" onClick={onVolver}>Atrás</Boton>
+        {PAGINAS.length > 1 && (
+          <div className="flex items-center gap-3 md:hidden apaisado:flex">
+            <Flecha sentido="atras" aria-label="Temas anteriores" disabled={pagina === 0} onClick={() => irA(pagina - 1)} />
+            <span role="img" aria-label={`Página ${pagina + 1} de ${PAGINAS.length}`} className="flex gap-2">
+              {PAGINAS.map((temas, i) => (
+                <span key={temas[0].id} className={`h-3 rounded-full transition-all ${i === pagina ? "w-7 bg-amber-400" : "w-3 bg-amber-100/50"}`} />
+              ))}
+            </span>
+            <Flecha sentido="siguiente" aria-label="Más temas" disabled={pagina === PAGINAS.length - 1} onClick={() => irA(pagina + 1)} />
+          </div>
+        )}
+      </div>
+    </Pantalla>
+  );
+};
 
 export default ElegirTema;
