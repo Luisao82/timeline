@@ -3,10 +3,11 @@ import cine from "../assets/cine.json";
 import videojuegos from "../assets/videojuegos.json";
 import batallas from "../assets/batallas.json";
 import clasicos from "../assets/clasicos.json";
+import cofradias from "../assets/cofradias.json";
 
 /*
 Temas del juego. Para añadir uno: crea su JSON en src/assets con el mismo formato, con ids que no
-use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600), y añade aquí su ficha.
+use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600 y las cofradías del 601 al 645), y añade aquí su ficha.
 Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder robar.
   fecha: qué significa el año de las cartas.
   regla: aclaración sobre ese año, si hace falta.
@@ -64,6 +65,16 @@ const TEMAS = [
     acierto: (titulo, anio) => `«${titulo}» se publicó en ${anio}`,
     portada: "cartas/547.svg",
     cartas: clasicos.cartas,
+  },
+  {
+    id: "cofradias",
+    nombre: "Cofradías de Sevilla",
+    descripcion: "Los nazarenos de cada hermandad, con sus colores.",
+    fecha: "Año de fundación",
+    regla: "Cuenta el año de fundación que da la propia hermandad, aunque después se refundara. Las que empezaron como grupo parroquial cuentan desde que son hermandad.",
+    acierto: (titulo, anio) => `«${titulo}» se fundó en ${anio}`,
+    portada: "cartas/617.svg",
+    cartas: cofradias.cartas,
   },
 ];
 

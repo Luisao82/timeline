@@ -1,0 +1,409 @@
+{
+ "cartas": [
+  {
+   "id": 601,
+   "year": "1340",
+   "yearShow": "1340",
+   "title": "El Silencio",
+   "description": "Madrugá. Su nombre oficial es Primitiva Hermandad de los Nazarenos de Sevilla",
+   "img": "cartas/601.svg",
+   "details": ""
+  },
+  {
+   "id": 602,
+   "year": "1412",
+   "yearShow": "1412",
+   "title": "La Hiniesta",
+   "description": "Domingo de Ramos. Nació como hermandad de gloria y se reorganizó en el siglo XIX",
+   "img": "cartas/602.svg",
+   "details": ""
+  },
+  {
+   "id": 603,
+   "year": "1418",
+   "yearShow": "1418",
+   "title": "Esperanza de Triana",
+   "description": "Madrugá. Nació en la parroquia de Santa Ana, ligada a los ceramistas",
+   "img": "cartas/603.svg",
+   "details": ""
+  },
+  {
+   "id": 604,
+   "year": "1431",
+   "yearShow": "1431",
+   "title": "El Gran Poder",
+   "description": "Madrugá. Nació en el convento de San Benito, según sus propias reglas",
+   "img": "cartas/604.svg",
+   "details": ""
+  },
+  {
+   "id": 605,
+   "year": "1448",
+   "yearShow": "1448",
+   "title": "La Vera Cruz",
+   "description": "Lunes Santo. Nació en el convento de San Francisco y se reorganizó en el siglo XX",
+   "img": "cartas/605.svg",
+   "details": ""
+  },
+  {
+   "id": 606,
+   "year": "1450",
+   "yearShow": "1450",
+   "title": "El Valle",
+   "description": "Jueves Santo. Nació como Hermandad de la Santa Faz y después se unió a la de la Coronación",
+   "img": "cartas/606.svg",
+   "details": ""
+  },
+  {
+   "id": 607,
+   "year": "1507",
+   "yearShow": "1507",
+   "title": "La Trinidad",
+   "description": "Sábado Santo. Su hábito recuerda al de los frailes trinitarios",
+   "img": "cartas/607.svg",
+   "details": ""
+  },
+  {
+   "id": 608,
+   "year": "1550",
+   "yearShow": "1550",
+   "title": "La Cena",
+   "description": "Domingo de Ramos. Nació en la parroquia de Omnium Sanctorum, en la calle Feria",
+   "img": "cartas/608.svg",
+   "details": ""
+  },
+  {
+   "id": 609,
+   "year": "1550",
+   "yearShow": "1550",
+   "title": "La Carretería",
+   "description": "Viernes Santo. Nació entre los toneleros del Arenal",
+   "img": "cartas/609.svg",
+   "details": ""
+  },
+  {
+   "id": 610,
+   "year": "1554",
+   "yearShow": "1554",
+   "title": "San Benito",
+   "description": "Martes Santo. Nació en Triana, en el convento de la Victoria",
+   "img": "cartas/610.svg",
+   "details": ""
+  },
+  {
+   "id": 611,
+   "year": "1557",
+   "yearShow": "1557",
+   "title": "La Soledad de San Lorenzo",
+   "description": "Sábado Santo. Su año es el de la aprobación de sus primeras reglas",
+   "img": "cartas/611.svg",
+   "details": ""
+  },
+  {
+   "id": 612,
+   "year": "1560",
+   "yearShow": "1560",
+   "title": "La Estrella",
+   "description": "Domingo de Ramos. Hermandad de Triana, conocida como La Valiente",
+   "img": "cartas/612.svg",
+   "details": ""
+  },
+  {
+   "id": 613,
+   "year": "1560",
+   "yearShow": "1560",
+   "title": "Monte-Sion",
+   "description": "Jueves Santo. Unió una hermandad del Rosario y otra de penitencia",
+   "img": "cartas/613.svg",
+   "details": ""
+  },
+  {
+   "id": 614,
+   "year": "1571",
+   "yearShow": "1571",
+   "title": "El Calvario",
+   "description": "Madrugá. Nació como hermandad de los mulatos y se reorganizó en el siglo XIX",
+   "img": "cartas/614.svg",
+   "details": ""
+  },
+  {
+   "id": 615,
+   "year": "1575",
+   "yearShow": "1575",
+   "title": "El Museo",
+   "description": "Lunes Santo. Su nombre viene de la plaza donde está su capilla",
+   "img": "cartas/615.svg",
+   "details": ""
+  },
+  {
+   "id": 616,
+   "year": "1590",
+   "yearShow": "1590",
+   "title": "El Buen Fin",
+   "description": "Miércoles Santo. La fundó el gremio de curtidores",
+   "img": "cartas/616.svg",
+   "details": ""
+  },
+  {
+   "id": 617,
+   "year": "1595",
+   "yearShow": "1595",
+   "title": "La Macarena",
+   "description": "Madrugá. Unos nazarenos llevan antifaz morado y otros verde",
+   "img": "cartas/617.svg",
+   "details": ""
+  },
+  {
+   "id": 618,
+   "year": "1601",
+   "yearShow": "1601",
+   "title": "Los Panaderos",
+   "description": "Miércoles Santo. Hermandad de la calle Orfila, unida al gremio que le da nombre",
+   "img": "cartas/618.svg",
+   "details": ""
+  },
+  {
+   "id": 619,
+   "year": "1601",
+   "yearShow": "1601",
+   "title": "Montserrat",
+   "description": "Viernes Santo. La fundaron catalanes que vivían en Sevilla",
+   "img": "cartas/619.svg",
+   "details": ""
+  },
+  {
+   "id": 620,
+   "year": "1656",
+   "yearShow": "1656",
+   "title": "San Buenaventura",
+   "description": "Viernes Santo. Reside en la iglesia del antiguo colegio franciscano que le da nombre",
+   "img": "cartas/620.svg",
+   "details": ""
+  },
+  {
+   "id": 621,
+   "year": "1693",
+   "yearShow": "1693",
+   "title": "El Baratillo",
+   "description": "Miércoles Santo. Nació como hermandad de gloria de la Santa Cruz",
+   "img": "cartas/621.svg",
+   "details": ""
+  },
+  {
+   "id": 622,
+   "year": "1696",
+   "yearShow": "1696",
+   "title": "La Amargura",
+   "description": "Domingo de Ramos. La llaman el Silencio Blanco",
+   "img": "cartas/622.svg",
+   "details": ""
+  },
+  {
+   "id": 623,
+   "year": "1750",
+   "yearShow": "1750",
+   "title": "Las Aguas",
+   "description": "Lunes Santo. Nació en Triana, en el convento de San Jacinto",
+   "img": "cartas/623.svg",
+   "details": ""
+  },
+  {
+   "id": 624,
+   "year": "1753",
+   "yearShow": "1753",
+   "title": "Los Gitanos",
+   "description": "Madrugá. La fundó un grupo de gitanos de Triana",
+   "img": "cartas/624.svg",
+   "details": ""
+  },
+  {
+   "id": 625,
+   "year": "1875",
+   "yearShow": "1875",
+   "title": "Las Penas",
+   "description": "Lunes Santo. Reside en San Vicente y se reorganizó en el siglo XX",
+   "img": "cartas/625.svg",
+   "details": ""
+  },
+  {
+   "id": 626,
+   "year": "1901",
+   "yearShow": "1901",
+   "title": "San Roque",
+   "description": "Domingo de Ramos. Hermandad de la parroquia de San Roque",
+   "img": "cartas/626.svg",
+   "details": ""
+  },
+  {
+   "id": 627,
+   "year": "1904",
+   "yearShow": "1904",
+   "title": "Santa Cruz",
+   "description": "Martes Santo. Hermandad de la parroquia del barrio de Santa Cruz",
+   "img": "cartas/627.svg",
+   "details": ""
+  },
+  {
+   "id": 628,
+   "year": "1921",
+   "yearShow": "1921",
+   "title": "La Candelaria",
+   "description": "Martes Santo. Nació en la iglesia de San Nicolás",
+   "img": "cartas/628.svg",
+   "details": ""
+  },
+  {
+   "id": 629,
+   "year": "1924",
+   "yearShow": "1924",
+   "title": "Los Estudiantes",
+   "description": "Martes Santo. La hermandad de la Universidad",
+   "img": "cartas/629.svg",
+   "details": ""
+  },
+  {
+   "id": 630,
+   "year": "1926",
+   "yearShow": "1926",
+   "title": "San Esteban",
+   "description": "Martes Santo. La fundaron treinta y dos personas en la parroquia de San Bartolomé",
+   "img": "cartas/630.svg",
+   "details": ""
+  },
+  {
+   "id": 631,
+   "year": "1932",
+   "yearShow": "1932",
+   "title": "El Sol",
+   "description": "Sábado Santo. Hermandad del barrio del Plantinar",
+   "img": "cartas/631.svg",
+   "details": ""
+  },
+  {
+   "id": 632,
+   "year": "1938",
+   "yearShow": "1938",
+   "title": "Jesús Despojado",
+   "description": "Domingo de Ramos. Nació en la parroquia de San Marcos",
+   "img": "cartas/632.svg",
+   "details": ""
+  },
+  {
+   "id": 633,
+   "year": "1939",
+   "yearShow": "1939",
+   "title": "La Paz",
+   "description": "Domingo de Ramos. Hermandad del barrio del Porvenir",
+   "img": "cartas/633.svg",
+   "details": ""
+  },
+  {
+   "id": 634,
+   "year": "1942",
+   "yearShow": "1942",
+   "title": "San Gonzalo",
+   "description": "Lunes Santo. Hermandad del Barrio León, en Triana",
+   "img": "cartas/634.svg",
+   "details": ""
+  },
+  {
+   "id": 635,
+   "year": "1948",
+   "yearShow": "1948",
+   "title": "Santa Marta",
+   "description": "Lunes Santo. La fundaron trabajadores de la hostelería",
+   "img": "cartas/635.svg",
+   "details": ""
+  },
+  {
+   "id": 636,
+   "year": "1949",
+   "yearShow": "1949",
+   "title": "La Misión",
+   "description": "Viernes de Dolores. Hermandad del barrio de Heliópolis",
+   "img": "cartas/636.svg",
+   "details": ""
+  },
+  {
+   "id": 637,
+   "year": "1955",
+   "yearShow": "1955",
+   "title": "La Redención",
+   "description": "Lunes Santo. Nació en la iglesia de Santa María la Blanca",
+   "img": "cartas/637.svg",
+   "details": ""
+  },
+  {
+   "id": 638,
+   "year": "1960",
+   "yearShow": "1960",
+   "title": "San José Obrero",
+   "description": "Sábado de Pasión. Nació a la vez que se construía la iglesia de su barrio",
+   "img": "cartas/638.svg",
+   "details": ""
+  },
+  {
+   "id": 639,
+   "year": "1969",
+   "yearShow": "1969",
+   "title": "La Sed",
+   "description": "Miércoles Santo. Hermandad del barrio de Nervión",
+   "img": "cartas/639.svg",
+   "details": ""
+  },
+  {
+   "id": 640,
+   "year": "1994",
+   "yearShow": "1994",
+   "title": "Los Dolores de Torreblanca",
+   "description": "Sábado de Pasión. Nació de la unión de dos grupos de vecinos del barrio",
+   "img": "cartas/640.svg",
+   "details": ""
+  },
+  {
+   "id": 641,
+   "year": "1995",
+   "yearShow": "1995",
+   "title": "El Carmen Doloroso",
+   "description": "Miércoles Santo. Empezó como grupo parroquial y reside en Omnium Sanctorum",
+   "img": "cartas/641.svg",
+   "details": ""
+  },
+  {
+   "id": 642,
+   "year": "2000",
+   "yearShow": "2000",
+   "title": "La Corona",
+   "description": "Viernes de Dolores. Hermandad del Sagrario, heredera de otra muy antigua",
+   "img": "cartas/642.svg",
+   "details": ""
+  },
+  {
+   "id": 643,
+   "year": "2005",
+   "yearShow": "2005",
+   "title": "San Pablo",
+   "description": "Lunes Santo. Hermandad del Polígono San Pablo, que empezó como grupo parroquial",
+   "img": "cartas/643.svg",
+   "details": ""
+  },
+  {
+   "id": 644,
+   "year": "2007",
+   "yearShow": "2007",
+   "title": "Pino Montano",
+   "description": "Viernes de Dolores. Hermandad del barrio de Pino Montano, que empezó como grupo parroquial",
+   "img": "cartas/644.svg",
+   "details": ""
+  },
+  {
+   "id": 645,
+   "year": "2015",
+   "yearShow": "2015",
+   "title": "La Milagrosa",
+   "description": "Sábado de Pasión. Hermandad de Ciudad Jardín, que empezó como grupo parroquial",
+   "img": "cartas/645.svg",
+   "details": ""
+  }
+ ]
+}

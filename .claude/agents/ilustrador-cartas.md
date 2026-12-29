@@ -53,8 +53,9 @@ Nunca asocies un fondo a una época o categoría: daría pistas.
 - No cambies títulos, años ni descripciones. Si ves un dato erróneo, anótalo en el informe.
 
 ## Archivos
-- Cartas: un JSON por tema en `src/assets`, lista `cartas`: `cartas.json` (inventos, ids 1 a 71 no consecutivos), `cine.json` (películas, ids 101 a 157), `videojuegos.json` (ids 201 a 400), `batallas.json` (ids 401 a 485) y `clasicos.json` (ids 501 a 600). Los temas se registran en `src/temas/index.js` y ningún `id` se repite entre ellos.
+- Cartas: un JSON por tema en `src/assets`, lista `cartas`: `cartas.json` (inventos, ids 1 a 71 no consecutivos), `cine.json` (películas, ids 101 a 157), `videojuegos.json` (ids 201 a 400), `batallas.json` (ids 401 a 485), `clasicos.json` (ids 501 a 600) y `cofradias.json` (ids 601 a 645). Los temas se registran en `src/temas/index.js` y ningún `id` se repite entre ellos.
 - Películas, videojuegos y otras obras con derechos: dibuja un objeto o motivo propio que las evoque. No copies carteles, logotipos, tipografías, diseños de personajes ni rostros de actores.
+- Cofradías: solo aquí se amplía la paleta con los colores reales de cada hábito (blanco, crema, negro, morado, verde, azul, celeste, burdeos y marrón). No dibujes escudos ni imágenes titulares.
 - Una imagen por carta: `public/cartas/<id>.svg`, y en el campo `img` de esa carta, `cartas/<id>.svg`. Usa siempre el `id`, porque hay títulos repetidos.
 - SVG accesible y seguro: sin `<script>`, `<image>`, `<text>`, `<foreignObject>`, filtros, fuentes ni enlaces externos. Máximo 12 KB por archivo; busca 3-6 KB.
 - Los `id` internos llevan el prefijo `c<id>-`.

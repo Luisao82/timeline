@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.9.0] - 2026-12-29
+
+### Añadido
+- Tema Cofradías de Sevilla: 45 hermandades, ordenadas por el año de fundación que da cada una, con sus nazarenos dibujados con los colores de su hábito.
+
 ## [0.8.0] - 2026-12-29
 
 ### Añadido
