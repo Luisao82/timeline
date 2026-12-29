@@ -1,0 +1,904 @@
+{
+ "cartas": [
+  {
+   "id": 701,
+   "year": "1981",
+   "yearShow": "1981",
+   "title": "Verano azul",
+   "description": "Serie española. Chanquete, la pandilla y las bicis en Nerja",
+   "img": "cartas/701.svg",
+   "details": ""
+  },
+  {
+   "id": 702,
+   "year": "1974",
+   "yearShow": "1974",
+   "title": "Heidi",
+   "description": "Dibujos animados japoneses. La cabaña del abuelo en los Alpes",
+   "img": "cartas/702.svg",
+   "details": ""
+  },
+  {
+   "id": 703,
+   "year": "1989",
+   "yearShow": "1989",
+   "title": "Los Simpson",
+   "description": "Dibujos animados de EE. UU. El dónut favorito de Homer",
+   "img": "cartas/703.svg",
+   "details": ""
+  },
+  {
+   "id": 704,
+   "year": "1994",
+   "yearShow": "1994",
+   "title": "Friends",
+   "description": "Serie de EE. UU. El sofá, la farola y el café",
+   "img": "cartas/704.svg",
+   "details": ""
+  },
+  {
+   "id": 705,
+   "year": "1982",
+   "yearShow": "1982",
+   "title": "El coche fantástico",
+   "description": "Serie de EE. UU. Michael Knight y su coche KITT",
+   "img": "cartas/705.svg",
+   "details": ""
+  },
+  {
+   "id": 706,
+   "year": "2008",
+   "yearShow": "2008",
+   "title": "Breaking Bad",
+   "description": "Serie de EE. UU. La caravana que sirve de laboratorio",
+   "img": "cartas/706.svg",
+   "details": ""
+  },
+  {
+   "id": 707,
+   "year": "2016",
+   "yearShow": "2016",
+   "title": "Stranger Things",
+   "description": "Serie de EE. UU. Las luces con las que se comunica Will",
+   "img": "cartas/707.svg",
+   "details": ""
+  },
+  {
+   "id": 708,
+   "year": "2011",
+   "yearShow": "2011",
+   "title": "Juego de Tronos",
+   "description": "Serie de EE. UU. La lucha por la corona, con el invierno al llegar",
+   "img": "cartas/708.svg",
+   "details": ""
+  },
+  {
+   "id": 709,
+   "year": "1976",
+   "yearShow": "1976",
+   "title": "Curro Jiménez",
+   "description": "Serie española. El bandolero de Sierra Morena",
+   "img": "cartas/709.svg",
+   "details": ""
+  },
+  {
+   "id": 710,
+   "year": "1995",
+   "yearShow": "1995",
+   "title": "Médico de familia",
+   "description": "Serie española. El doctor Nacho Martín y los suyos",
+   "img": "cartas/710.svg",
+   "details": ""
+  },
+  {
+   "id": 711,
+   "year": "2001",
+   "yearShow": "2001",
+   "title": "Cuéntame cómo pasó",
+   "description": "Serie española. La vida de los Alcántara",
+   "img": "cartas/711.svg",
+   "details": ""
+  },
+  {
+   "id": 712,
+   "year": "2009",
+   "yearShow": "2009",
+   "title": "Águila Roja",
+   "description": "Serie española. El héroe enmascarado del Siglo de Oro",
+   "img": "cartas/712.svg",
+   "details": ""
+  },
+  {
+   "id": 713,
+   "year": "2017",
+   "yearShow": "2017",
+   "title": "La casa de papel",
+   "description": "Serie española. El atraco a la Fábrica de Moneda y Timbre",
+   "img": "cartas/713.svg",
+   "details": ""
+  },
+  {
+   "id": 714,
+   "year": "1991",
+   "yearShow": "1991",
+   "title": "Farmacia de guardia",
+   "description": "Serie española. La farmacia de Lourdes Cano",
+   "img": "cartas/714.svg",
+   "details": ""
+  },
+  {
+   "id": 715,
+   "year": "2003",
+   "yearShow": "2003",
+   "title": "Aquí no hay quien viva",
+   "description": "Serie española. Los vecinos de Desengaño 21",
+   "img": "cartas/715.svg",
+   "details": ""
+  },
+  {
+   "id": 716,
+   "year": "2003",
+   "yearShow": "2003",
+   "title": "Los Serrano",
+   "description": "Serie española. La taberna y la familia de Santa Justa",
+   "img": "cartas/716.svg",
+   "details": ""
+  },
+  {
+   "id": 717,
+   "year": "2015",
+   "yearShow": "2015",
+   "title": "El Ministerio del Tiempo",
+   "description": "Serie española. Las puertas que llevan a otras épocas",
+   "img": "cartas/717.svg",
+   "details": ""
+  },
+  {
+   "id": 718,
+   "year": "2011",
+   "yearShow": "2011",
+   "title": "El barco",
+   "description": "Serie española. Un buque escuela tras el fin del mundo",
+   "img": "cartas/718.svg",
+   "details": ""
+  },
+  {
+   "id": 719,
+   "year": "1966",
+   "yearShow": "1966",
+   "title": "Historias para no dormir",
+   "description": "Serie española de terror de Chicho Ibáñez Serrador",
+   "img": "cartas/719.svg",
+   "details": ""
+  },
+  {
+   "id": 720,
+   "year": "2007",
+   "yearShow": "2007",
+   "title": "El internado",
+   "description": "Serie española. Los misterios de la Laguna Negra",
+   "img": "cartas/720.svg",
+   "details": ""
+  },
+  {
+   "id": 721,
+   "year": "2007",
+   "yearShow": "2007",
+   "title": "La que se avecina",
+   "description": "Serie española. El marisco de Antonio Recio",
+   "img": "cartas/721.svg",
+   "details": ""
+  },
+  {
+   "id": 722,
+   "year": "2015",
+   "yearShow": "2015",
+   "title": "Vis a vis",
+   "description": "Serie española. El uniforme amarillo de las presas",
+   "img": "cartas/722.svg",
+   "details": ""
+  },
+  {
+   "id": 723,
+   "year": "2011",
+   "yearShow": "2011",
+   "title": "Gran Hotel",
+   "description": "Serie española. Misterio entre señores y camareros",
+   "img": "cartas/723.svg",
+   "details": ""
+  },
+  {
+   "id": 724,
+   "year": "1957",
+   "yearShow": "1957",
+   "title": "El Zorro",
+   "description": "Serie de EE. UU. El espadachín enmascarado",
+   "img": "cartas/724.svg",
+   "details": ""
+  },
+  {
+   "id": 725,
+   "year": "2012",
+   "yearShow": "2012",
+   "title": "Isabel",
+   "description": "Serie española. La vida de Isabel la Católica",
+   "img": "cartas/725.svg",
+   "details": ""
+  },
+  {
+   "id": 726,
+   "year": "2017",
+   "yearShow": "2017",
+   "title": "Las chicas del cable",
+   "description": "Serie española. Las telefonistas de Madrid",
+   "img": "cartas/726.svg",
+   "details": ""
+  },
+  {
+   "id": 727,
+   "year": "1964",
+   "yearShow": "1964",
+   "title": "Flipper",
+   "description": "Serie de EE. UU. Las aventuras de un delfín",
+   "img": "cartas/727.svg",
+   "details": ""
+  },
+  {
+   "id": 728,
+   "year": "1960",
+   "yearShow": "1960",
+   "title": "Los Picapiedra",
+   "description": "Dibujos animados de EE. UU. El coche de piedra de Pedro",
+   "img": "cartas/728.svg",
+   "details": ""
+  },
+  {
+   "id": 729,
+   "year": "1962",
+   "yearShow": "1962",
+   "title": "Los Supersónicos",
+   "description": "Dibujos animados de EE. UU. Una familia del futuro",
+   "img": "cartas/729.svg",
+   "details": ""
+  },
+  {
+   "id": 730,
+   "year": "1969",
+   "yearShow": "1969",
+   "title": "Scooby-Doo",
+   "description": "Dibujos animados de EE. UU. Un perro miedoso entre fantasmas",
+   "img": "cartas/730.svg",
+   "details": ""
+  },
+  {
+   "id": 731,
+   "year": "1961",
+   "yearShow": "1961",
+   "title": "Don Gato y su pandilla",
+   "description": "Dibujos animados de EE. UU. Los gatos del callejón",
+   "img": "cartas/731.svg",
+   "details": ""
+  },
+  {
+   "id": 732,
+   "year": "1961",
+   "yearShow": "1961",
+   "title": "El oso Yogui",
+   "description": "Dibujos animados de EE. UU. El oso que roba cestas de merienda",
+   "img": "cartas/732.svg",
+   "details": ""
+  },
+  {
+   "id": 733,
+   "year": "1968",
+   "yearShow": "1968",
+   "title": "Los autos locos",
+   "description": "Dibujos animados de EE. UU. La carrera de Pierre Nodoyuna",
+   "img": "cartas/733.svg",
+   "details": ""
+  },
+  {
+   "id": 734,
+   "year": "1976",
+   "yearShow": "1976",
+   "title": "Marco",
+   "description": "Dibujos animados japoneses. Un niño viaja en busca de su madre",
+   "img": "cartas/734.svg",
+   "details": ""
+  },
+  {
+   "id": 735,
+   "year": "1974",
+   "yearShow": "1974",
+   "title": "Vickie el vikingo",
+   "description": "Dibujos animados de Alemania y Japón. El niño vikingo",
+   "img": "cartas/735.svg",
+   "details": ""
+  },
+  {
+   "id": 736,
+   "year": "1975",
+   "yearShow": "1975",
+   "title": "La abeja Maya",
+   "description": "Dibujos animados de Japón y Alemania. La abeja y sus amigos",
+   "img": "cartas/736.svg",
+   "details": ""
+  },
+  {
+   "id": 737,
+   "year": "1972",
+   "yearShow": "1972",
+   "title": "Mazinger Z",
+   "description": "Dibujos animados japoneses. El robot de los puños fuera",
+   "img": "cartas/737.svg",
+   "details": ""
+  },
+  {
+   "id": 738,
+   "year": "1981",
+   "yearShow": "1981",
+   "title": "Los Pitufos",
+   "description": "Dibujos animados de EE. UU. La aldea de las setas",
+   "img": "cartas/738.svg",
+   "details": ""
+  },
+  {
+   "id": 739,
+   "year": "1985",
+   "yearShow": "1985",
+   "title": "David el gnomo",
+   "description": "Dibujos animados españoles. El médico del bosque",
+   "img": "cartas/739.svg",
+   "details": ""
+  },
+  {
+   "id": 740,
+   "year": "1986",
+   "yearShow": "1986",
+   "title": "Dragon Ball",
+   "description": "Dibujos animados japoneses. La nube, el bastón y las bolas",
+   "img": "cartas/740.svg",
+   "details": ""
+  },
+  {
+   "id": 741,
+   "year": "1983",
+   "yearShow": "1983",
+   "title": "Campeones",
+   "description": "Dibujos animados japoneses. Oliver y Benji",
+   "img": "cartas/741.svg",
+   "details": ""
+  },
+  {
+   "id": 742,
+   "year": "1986",
+   "yearShow": "1986",
+   "title": "Los Caballeros del Zodiaco",
+   "description": "Dibujos animados japoneses. Seiya y las armaduras de las constelaciones",
+   "img": "cartas/742.svg",
+   "details": ""
+  },
+  {
+   "id": 743,
+   "year": "1997",
+   "yearShow": "1997",
+   "title": "Pokémon",
+   "description": "Dibujos animados japoneses. La gorra de Ash y el rayo de Pikachu",
+   "img": "cartas/743.svg",
+   "details": ""
+  },
+  {
+   "id": 744,
+   "year": "1992",
+   "yearShow": "1992",
+   "title": "Sailor Moon",
+   "description": "Dibujos animados japoneses. La guerrera de la Luna",
+   "img": "cartas/744.svg",
+   "details": ""
+  },
+  {
+   "id": 745,
+   "year": "1999",
+   "yearShow": "1999",
+   "title": "Bob Esponja",
+   "description": "Dibujos animados de EE. UU. La piña bajo el mar",
+   "img": "cartas/745.svg",
+   "details": ""
+  },
+  {
+   "id": 746,
+   "year": "2004",
+   "yearShow": "2004",
+   "title": "Peppa Pig",
+   "description": "Dibujos animados británicos. Saltar en los charcos de barro",
+   "img": "cartas/746.svg",
+   "details": ""
+  },
+  {
+   "id": 747,
+   "year": "1997",
+   "yearShow": "1997",
+   "title": "South Park",
+   "description": "Dibujos animados de EE. UU. Cuatro niños en un pueblo nevado",
+   "img": "cartas/747.svg",
+   "details": ""
+  },
+  {
+   "id": 748,
+   "year": "1999",
+   "yearShow": "1999",
+   "title": "Futurama",
+   "description": "Dibujos animados de EE. UU. Fry despierta en el año 3000",
+   "img": "cartas/748.svg",
+   "details": ""
+  },
+  {
+   "id": 749,
+   "year": "1987",
+   "yearShow": "1987",
+   "title": "Las Tortugas Ninja",
+   "description": "Dibujos animados de EE. UU. Alcantarillas y pizza",
+   "img": "cartas/749.svg",
+   "details": ""
+  },
+  {
+   "id": 750,
+   "year": "1996",
+   "yearShow": "1996",
+   "title": "Detective Conan",
+   "description": "Dibujos animados japoneses. Las gafas y la pajarita del detective",
+   "img": "cartas/750.svg",
+   "details": ""
+  },
+  {
+   "id": 751,
+   "year": "2002",
+   "yearShow": "2002",
+   "title": "Naruto",
+   "description": "Dibujos animados japoneses. El ninja que adora el ramen",
+   "img": "cartas/751.svg",
+   "details": ""
+  },
+  {
+   "id": 752,
+   "year": "1999",
+   "yearShow": "1999",
+   "title": "One Piece",
+   "description": "Dibujos animados japoneses. El sombrero de paja de Luffy",
+   "img": "cartas/752.svg",
+   "details": ""
+  },
+  {
+   "id": 753,
+   "year": "2013",
+   "yearShow": "2013",
+   "title": "Rick y Morty",
+   "description": "Dibujos animados de EE. UU. Los portales a otras dimensiones",
+   "img": "cartas/753.svg",
+   "details": ""
+  },
+  {
+   "id": 754,
+   "year": "2013",
+   "yearShow": "2013",
+   "title": "La patrulla canina",
+   "description": "Dibujos animados canadienses. Los cachorros al rescate",
+   "img": "cartas/754.svg",
+   "details": ""
+  },
+  {
+   "id": 755,
+   "year": "1978",
+   "yearShow": "1978",
+   "title": "Érase una vez... el hombre",
+   "description": "Dibujos animados franceses. La historia de la humanidad",
+   "img": "cartas/755.svg",
+   "details": ""
+  },
+  {
+   "id": 756,
+   "year": "1959",
+   "yearShow": "1959",
+   "title": "Bonanza",
+   "description": "Serie de EE. UU. El mapa en llamas del rancho La Ponderosa",
+   "img": "cartas/756.svg",
+   "details": ""
+  },
+  {
+   "id": 757,
+   "year": "1966",
+   "yearShow": "1966",
+   "title": "Star Trek",
+   "description": "Serie de EE. UU. El saludo vulcano de Spock",
+   "img": "cartas/757.svg",
+   "details": ""
+  },
+  {
+   "id": 758,
+   "year": "1964",
+   "yearShow": "1964",
+   "title": "La familia Addams",
+   "description": "Serie de EE. UU. Cosa, la mano que sale de la caja",
+   "img": "cartas/758.svg",
+   "details": ""
+  },
+  {
+   "id": 759,
+   "year": "1964",
+   "yearShow": "1964",
+   "title": "Embrujada",
+   "description": "Serie de EE. UU. La bruja Samantha",
+   "img": "cartas/759.svg",
+   "details": ""
+  },
+  {
+   "id": 760,
+   "year": "1966",
+   "yearShow": "1966",
+   "title": "Batman",
+   "description": "Serie de EE. UU. El teléfono rojo del comisario",
+   "img": "cartas/760.svg",
+   "details": ""
+  },
+  {
+   "id": 761,
+   "year": "1965",
+   "yearShow": "1965",
+   "title": "Superagente 86",
+   "description": "Serie de EE. UU. El zapatófono",
+   "img": "cartas/761.svg",
+   "details": ""
+  },
+  {
+   "id": 762,
+   "year": "1961",
+   "yearShow": "1961",
+   "title": "Los Vengadores",
+   "description": "Serie británica. El bombín y el paraguas de John Steed",
+   "img": "cartas/762.svg",
+   "details": ""
+  },
+  {
+   "id": 763,
+   "year": "1972",
+   "yearShow": "1972",
+   "title": "Kung Fu",
+   "description": "Serie de EE. UU. Un monje shaolín en el Oeste",
+   "img": "cartas/763.svg",
+   "details": ""
+  },
+  {
+   "id": 764,
+   "year": "1973",
+   "yearShow": "1973",
+   "title": "Kojak",
+   "description": "Serie de EE. UU. El policía de la piruleta",
+   "img": "cartas/764.svg",
+   "details": ""
+  },
+  {
+   "id": 765,
+   "year": "1976",
+   "yearShow": "1976",
+   "title": "Los ángeles de Charlie",
+   "description": "Serie de EE. UU. El altavoz por el que habla Charlie",
+   "img": "cartas/765.svg",
+   "details": ""
+  },
+  {
+   "id": 766,
+   "year": "1975",
+   "yearShow": "1975",
+   "title": "Starsky y Hutch",
+   "description": "Serie de EE. UU. El coche rojo de la franja blanca",
+   "img": "cartas/766.svg",
+   "details": ""
+  },
+  {
+   "id": 767,
+   "year": "1974",
+   "yearShow": "1974",
+   "title": "La casa de la pradera",
+   "description": "Serie de EE. UU. La familia Ingalls",
+   "img": "cartas/767.svg",
+   "details": ""
+  },
+  {
+   "id": 768,
+   "year": "1978",
+   "yearShow": "1978",
+   "title": "Dallas",
+   "description": "Serie de EE. UU. El petróleo de los Ewing",
+   "img": "cartas/768.svg",
+   "details": ""
+  },
+  {
+   "id": 769,
+   "year": "1983",
+   "yearShow": "1983",
+   "title": "El Equipo A",
+   "description": "Serie de EE. UU. La furgoneta de M. A.",
+   "img": "cartas/769.svg",
+   "details": ""
+  },
+  {
+   "id": 770,
+   "year": "1985",
+   "yearShow": "1985",
+   "title": "MacGyver",
+   "description": "Serie de EE. UU. Navaja, clip y cinta para salir de todo",
+   "img": "cartas/770.svg",
+   "details": ""
+  },
+  {
+   "id": 771,
+   "year": "1984",
+   "yearShow": "1984",
+   "title": "Corrupción en Miami",
+   "description": "Serie de EE. UU. Los policías Crockett y Tubbs",
+   "img": "cartas/771.svg",
+   "details": ""
+  },
+  {
+   "id": 772,
+   "year": "1989",
+   "yearShow": "1989",
+   "title": "Los vigilantes de la playa",
+   "description": "Serie de EE. UU. Los socorristas de California",
+   "img": "cartas/772.svg",
+   "details": ""
+  },
+  {
+   "id": 773,
+   "year": "1983",
+   "yearShow": "1983",
+   "title": "V",
+   "description": "Serie de EE. UU. Los visitantes llegan en naves gigantes",
+   "img": "cartas/773.svg",
+   "details": ""
+  },
+  {
+   "id": 774,
+   "year": "1966",
+   "yearShow": "1966",
+   "title": "Misión: Imposible",
+   "description": "Serie de EE. UU. La cinta que se autodestruye",
+   "img": "cartas/774.svg",
+   "details": ""
+  },
+  {
+   "id": 775,
+   "year": "1984",
+   "yearShow": "1984",
+   "title": "Se ha escrito un crimen",
+   "description": "Serie de EE. UU. La escritora Jessica Fletcher",
+   "img": "cartas/775.svg",
+   "details": ""
+  },
+  {
+   "id": 776,
+   "year": "1986",
+   "yearShow": "1986",
+   "title": "ALF",
+   "description": "Serie de EE. UU. El extraterrestre que come gatos",
+   "img": "cartas/776.svg",
+   "details": ""
+  },
+  {
+   "id": 777,
+   "year": "1982",
+   "yearShow": "1982",
+   "title": "Cheers",
+   "description": "Serie de EE. UU. El bar de Boston",
+   "img": "cartas/777.svg",
+   "details": ""
+  },
+  {
+   "id": 778,
+   "year": "1990",
+   "yearShow": "1990",
+   "title": "Twin Peaks",
+   "description": "Serie de EE. UU. Los búhos no son lo que parecen",
+   "img": "cartas/778.svg",
+   "details": ""
+  },
+  {
+   "id": 779,
+   "year": "1990",
+   "yearShow": "1990",
+   "title": "Doctor en Alaska",
+   "description": "Serie de EE. UU. El alce que pasea por Cicely",
+   "img": "cartas/779.svg",
+   "details": ""
+  },
+  {
+   "id": 780,
+   "year": "1990",
+   "yearShow": "1990",
+   "title": "El príncipe de Bel-Air",
+   "description": "Serie de EE. UU. La gorra de Will",
+   "img": "cartas/780.svg",
+   "details": ""
+  },
+  {
+   "id": 781,
+   "year": "1993",
+   "yearShow": "1993",
+   "title": "Expediente X",
+   "description": "Serie de EE. UU. Los casos de Mulder y Scully",
+   "img": "cartas/781.svg",
+   "details": ""
+  },
+  {
+   "id": 782,
+   "year": "1994",
+   "yearShow": "1994",
+   "title": "Urgencias",
+   "description": "Serie de EE. UU. Los médicos del County General",
+   "img": "cartas/782.svg",
+   "details": ""
+  },
+  {
+   "id": 783,
+   "year": "2004",
+   "yearShow": "2004",
+   "title": "House",
+   "description": "Serie de EE. UU. El bastón y las pastillas del doctor",
+   "img": "cartas/783.svg",
+   "details": ""
+  },
+  {
+   "id": 784,
+   "year": "1995",
+   "yearShow": "1995",
+   "title": "Xena",
+   "description": "Serie de EE. UU. El chakram de la guerrera",
+   "img": "cartas/784.svg",
+   "details": ""
+  },
+  {
+   "id": 785,
+   "year": "1997",
+   "yearShow": "1997",
+   "title": "Buffy, cazavampiros",
+   "description": "Serie de EE. UU. Estacas y ajo contra los vampiros",
+   "img": "cartas/785.svg",
+   "details": ""
+  },
+  {
+   "id": 786,
+   "year": "1998",
+   "yearShow": "1998",
+   "title": "Sexo en Nueva York",
+   "description": "Serie de EE. UU. Zapatos, cócteles y Carrie Bradshaw",
+   "img": "cartas/786.svg",
+   "details": ""
+  },
+  {
+   "id": 787,
+   "year": "2000",
+   "yearShow": "2000",
+   "title": "CSI: Las Vegas",
+   "description": "Serie de EE. UU. Las pruebas de la escena del crimen",
+   "img": "cartas/787.svg",
+   "details": ""
+  },
+  {
+   "id": 788,
+   "year": "2004",
+   "yearShow": "2004",
+   "title": "Perdidos",
+   "description": "Serie de EE. UU. Los supervivientes del vuelo 815",
+   "img": "cartas/788.svg",
+   "details": ""
+  },
+  {
+   "id": 789,
+   "year": "2004",
+   "yearShow": "2004",
+   "title": "Mujeres desesperadas",
+   "description": "Serie de EE. UU. Las vecinas de Wisteria Lane",
+   "img": "cartas/789.svg",
+   "details": ""
+  },
+  {
+   "id": 790,
+   "year": "2007",
+   "yearShow": "2007",
+   "title": "The Big Bang Theory",
+   "description": "Serie de EE. UU. Sheldon, Leonard y la física",
+   "img": "cartas/790.svg",
+   "details": ""
+  },
+  {
+   "id": 791,
+   "year": "2010",
+   "yearShow": "2010",
+   "title": "The Walking Dead",
+   "description": "Serie de EE. UU. Un mundo lleno de zombis",
+   "img": "cartas/791.svg",
+   "details": ""
+  },
+  {
+   "id": 792,
+   "year": "2013",
+   "yearShow": "2013",
+   "title": "Vikingos",
+   "description": "Serie de Canadá e Irlanda. Ragnar Lothbrok y los suyos",
+   "img": "cartas/792.svg",
+   "details": ""
+  },
+  {
+   "id": 793,
+   "year": "2013",
+   "yearShow": "2013",
+   "title": "Peaky Blinders",
+   "description": "Serie británica. La banda de las gorras con cuchillas",
+   "img": "cartas/793.svg",
+   "details": ""
+  },
+  {
+   "id": 794,
+   "year": "2017",
+   "yearShow": "2017",
+   "title": "El cuento de la criada",
+   "description": "Serie de EE. UU. La capa roja y la cofia blanca",
+   "img": "cartas/794.svg",
+   "details": ""
+  },
+  {
+   "id": 795,
+   "year": "2020",
+   "yearShow": "2020",
+   "title": "Gambito de dama",
+   "description": "Miniserie de EE. UU. Beth Harmon y el ajedrez",
+   "img": "cartas/795.svg",
+   "details": ""
+  },
+  {
+   "id": 796,
+   "year": "2021",
+   "yearShow": "2021",
+   "title": "El juego del calamar",
+   "description": "Serie surcoreana. La galleta con el paraguas",
+   "img": "cartas/796.svg",
+   "details": ""
+  },
+  {
+   "id": 797,
+   "year": "2022",
+   "yearShow": "2022",
+   "title": "Miércoles",
+   "description": "Serie de EE. UU. La hija de los Addams y su violonchelo",
+   "img": "cartas/797.svg",
+   "details": ""
+  },
+  {
+   "id": 798,
+   "year": "2005",
+   "yearShow": "2005",
+   "title": "Cómo conocí a vuestra madre",
+   "description": "Serie de EE. UU. El paraguas amarillo",
+   "img": "cartas/798.svg",
+   "details": ""
+  },
+  {
+   "id": 799,
+   "year": "1990",
+   "yearShow": "1990",
+   "title": "Mr. Bean",
+   "description": "Serie británica. Teddy, el oso de peluche",
+   "img": "cartas/799.svg",
+   "details": ""
+  },
+  {
+   "id": 800,
+   "year": "2010",
+   "yearShow": "2010",
+   "title": "Sherlock",
+   "description": "Serie británica. Holmes en el Londres de hoy",
+   "img": "cartas/800.svg",
+   "details": ""
+  }
+ ]
+}

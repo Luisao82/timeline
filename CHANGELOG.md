@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.10.0] - 2026-12-29
+
+### Añadido
+- Tema Series y dibujos: 100 series de televisión, de El Zorro y Bonanza a Miércoles, ordenadas por su estreno original y con una ilustración propia para cada una.
+
 ## [0.9.0] - 2026-12-29
 
 ### Añadido
