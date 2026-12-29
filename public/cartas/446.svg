@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#d97706" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#fcd34d" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><pattern id="c446-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#2b1608"/></pattern><clipPath id="c446-f1"><path d="M54 -13H98a8 8 0 0 1 8 8V5a8 8 0 0 1 -8 8H54a8 8 0 0 1 -8 -8V-5a8 8 0 0 1 8 -8Z"/></clipPath><clipPath id="c446-f2"><path d="M116 0L136 -30H176L160 0L176 30H136Z"/></clipPath></defs>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="18" d="M128 292L104 336M252 292L276 336"/>
+<circle cx="190" cy="190" r="126" fill="#b5402a"/>
+<circle cx="190" cy="190" r="100" fill="#fdf0cf" stroke-width="6"/>
+<circle cx="190" cy="190" r="74" fill="#1f5f5b" stroke-width="6"/>
+<circle cx="190" cy="190" r="48" fill="#fdf0cf" stroke-width="6"/>
+<circle cx="190" cy="190" r="23" fill="#fcd34d" stroke-width="6"/>
+<path stroke="none" fill="url(#c446-trama)" d="M262 94A126 126 0 0 1 262 286A200 200 0 0 0 262 94Z"/>
+<path stroke="#fdf0cf" stroke-width="8" d="M82 168C86 146 94 130 106 116"/>
+<g transform="translate(192 188) rotate(-42)"><path stroke="#2b1608" stroke-width="14" d="M4 0H50"/><path stroke="#7fb5a5" stroke-width="5" d="M10 0H50"/><g clip-path="url(#c446-f1)" stroke="none"><path fill="#d97706" d="M54 -13H98a8 8 0 0 1 8 8V5a8 8 0 0 1 -8 8H54a8 8 0 0 1 -8 -8V-5a8 8 0 0 1 8 -8Z"/><path fill="#78350f" d="M40 2H110V16H40Z"/></g><path stroke-width="7" d="M54 -13H98a8 8 0 0 1 8 8V5a8 8 0 0 1 -8 8H54a8 8 0 0 1 -8 -8V-5a8 8 0 0 1 8 -8Z"/><path stroke-width="5" d="M64 -12V12M84 -12V12"/><path d="M106 0H124"/><g clip-path="url(#c446-f2)" stroke="none"><path fill="#fcd34d" d="M116 0L136 -30H176L160 0L176 30H136Z"/><path fill="#d97706" d="M110 0H180V34H110Z"/></g><path d="M116 0L136 -30H176L160 0L176 30H136Z"/><path stroke-width="6" d="M116 0H158"/></g>
+</g>
+</svg>

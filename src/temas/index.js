@@ -1,13 +1,15 @@
 import inventos from "../assets/cartas.json";
 import cine from "../assets/cine.json";
 import videojuegos from "../assets/videojuegos.json";
+import batallas from "../assets/batallas.json";
 
 /*
 Temas del juego. Para añadir uno: crea su JSON en src/assets con el mismo formato, con ids que no
-use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400), y añade aquí su ficha.
+use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485), y añade aquí su ficha.
 Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder robar.
   fecha: qué significa el año de las cartas.
   regla: aclaración sobre ese año, si hace falta.
+  porOrden: true si year es el puesto en la historia y no un año; yearShow lleva entonces el año que se ve.
   acierto: frase al colocar bien una carta (el año llega ya escrito, por ejemplo "3500 a.C.").
 */
 const TEMAS = [
@@ -40,6 +42,17 @@ const TEMAS = [
     acierto: (titulo, anio) => `«${titulo}» salió en ${anio}`,
     portada: "cartas/204.svg",
     cartas: videojuegos.cartas,
+  },
+  {
+    id: "batallas",
+    nombre: "Batallas de Dragon Ball",
+    descripcion: "Los combates de todas las sagas, en orden.",
+    fecha: "Orden en la historia",
+    regla: "Cuenta el momento de la historia, no el estreno: dos batallas del mismo año también tienen su orden. Las películas van donde las sitúan las guías, con fecha aproximada.",
+    porOrden: true,
+    acierto: (titulo, anio) => `«${titulo}» es del ${anio.toLowerCase()}`,
+    portada: "cartas/406.svg",
+    cartas: batallas.cartas,
   },
 ];
 

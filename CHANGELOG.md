@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [Sin publicar]
+
+### Añadido
+- Tema Batallas de Dragon Ball: 85 combates de todas las sagas y varias películas, cada uno con un objeto ilustrado propio. Se ordenan por el momento de la historia y al colocarlos se ve el año y la saga.
+
 ## [0.6.0] - 2026-12-29
 
 ### Añadido
