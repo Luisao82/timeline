@@ -1,6 +1,6 @@
 {
   "name": "timeline",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",
