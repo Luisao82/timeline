@@ -1,0 +1,859 @@
+{
+  "cartas": [
+    {
+      "id": 501,
+      "year": "1605",
+      "yearShow": "1605",
+      "title": "Don Quijote de la Mancha",
+      "description": "Novela de Miguel de Cervantes",
+      "img": "cartas/501.svg",
+      "details": ""
+    },
+    {
+      "id": 502,
+      "year": "1697",
+      "yearShow": "1697",
+      "title": "Caperucita Roja",
+      "description": "Cuento de Charles Perrault",
+      "img": "cartas/502.svg",
+      "details": ""
+    },
+    {
+      "id": 503,
+      "year": "1697",
+      "yearShow": "1697",
+      "title": "El gato con botas",
+      "description": "Cuento de Charles Perrault",
+      "img": "cartas/503.svg",
+      "details": ""
+    },
+    {
+      "id": 504,
+      "year": "1697",
+      "yearShow": "1697",
+      "title": "Barba Azul",
+      "description": "Cuento de Charles Perrault",
+      "img": "cartas/504.svg",
+      "details": ""
+    },
+    {
+      "id": 505,
+      "year": "1719",
+      "yearShow": "1719",
+      "title": "Robinson Crusoe",
+      "description": "Novela de Daniel Defoe",
+      "img": "cartas/505.svg",
+      "details": ""
+    },
+    {
+      "id": 506,
+      "year": "1726",
+      "yearShow": "1726",
+      "title": "Los viajes de Gulliver",
+      "description": "Novela de Jonathan Swift",
+      "img": "cartas/506.svg",
+      "details": ""
+    },
+    {
+      "id": 507,
+      "year": "1740",
+      "yearShow": "1740",
+      "title": "La Bella y la Bestia",
+      "description": "Cuento de Madame de Villeneuve",
+      "img": "cartas/507.svg",
+      "details": ""
+    },
+    {
+      "id": 508,
+      "year": "1764",
+      "yearShow": "1764",
+      "title": "El castillo de Otranto",
+      "description": "Novela de Horace Walpole",
+      "img": "cartas/508.svg",
+      "details": ""
+    },
+    {
+      "id": 509,
+      "year": "1785",
+      "yearShow": "1785",
+      "title": "Las aventuras del barón Munchausen",
+      "description": "Relatos de Rudolf Erich Raspe",
+      "img": "cartas/509.svg",
+      "details": ""
+    },
+    {
+      "id": 510,
+      "year": "1796",
+      "yearShow": "1796",
+      "title": "El monje",
+      "description": "Novela de Matthew Lewis",
+      "img": "cartas/510.svg",
+      "details": ""
+    },
+    {
+      "id": 511,
+      "year": "1808",
+      "yearShow": "1808",
+      "title": "Fausto",
+      "description": "Obra de teatro de Goethe",
+      "img": "cartas/511.svg",
+      "details": ""
+    },
+    {
+      "id": 512,
+      "year": "1812",
+      "yearShow": "1812",
+      "title": "Blancanieves",
+      "description": "Cuento de los hermanos Grimm",
+      "img": "cartas/512.svg",
+      "details": ""
+    },
+    {
+      "id": 513,
+      "year": "1812",
+      "yearShow": "1812",
+      "title": "Hansel y Gretel",
+      "description": "Cuento de los hermanos Grimm",
+      "img": "cartas/513.svg",
+      "details": ""
+    },
+    {
+      "id": 514,
+      "year": "1812",
+      "yearShow": "1812",
+      "title": "Rapunzel",
+      "description": "Cuento de los hermanos Grimm",
+      "img": "cartas/514.svg",
+      "details": ""
+    },
+    {
+      "id": 515,
+      "year": "1816",
+      "yearShow": "1816",
+      "title": "El cascanueces y el rey de los ratones",
+      "description": "Cuento de E. T. A. Hoffmann",
+      "img": "cartas/515.svg",
+      "details": ""
+    },
+    {
+      "id": 516,
+      "year": "1818",
+      "yearShow": "1818",
+      "title": "Frankenstein",
+      "description": "Novela de Mary Shelley",
+      "img": "cartas/516.svg",
+      "details": ""
+    },
+    {
+      "id": 517,
+      "year": "1819",
+      "yearShow": "1819",
+      "title": "El vampiro",
+      "description": "Relato de John William Polidori",
+      "img": "cartas/517.svg",
+      "details": ""
+    },
+    {
+      "id": 518,
+      "year": "1819",
+      "yearShow": "1819",
+      "title": "Rip Van Winkle",
+      "description": "Relato de Washington Irving",
+      "img": "cartas/518.svg",
+      "details": ""
+    },
+    {
+      "id": 519,
+      "year": "1819",
+      "yearShow": "1819",
+      "title": "Ivanhoe",
+      "description": "Novela de Walter Scott",
+      "img": "cartas/519.svg",
+      "details": ""
+    },
+    {
+      "id": 520,
+      "year": "1820",
+      "yearShow": "1820",
+      "title": "La leyenda de Sleepy Hollow",
+      "description": "Relato de Washington Irving",
+      "img": "cartas/520.svg",
+      "details": ""
+    },
+    {
+      "id": 521,
+      "year": "1826",
+      "yearShow": "1826",
+      "title": "El último mohicano",
+      "description": "Novela de James Fenimore Cooper",
+      "img": "cartas/521.svg",
+      "details": ""
+    },
+    {
+      "id": 522,
+      "year": "1831",
+      "yearShow": "1831",
+      "title": "Nuestra Señora de París",
+      "description": "Novela de Victor Hugo",
+      "img": "cartas/522.svg",
+      "details": ""
+    },
+    {
+      "id": 523,
+      "year": "1836",
+      "yearShow": "1836",
+      "title": "La nariz",
+      "description": "Relato de Nikolái Gógol",
+      "img": "cartas/523.svg",
+      "details": ""
+    },
+    {
+      "id": 524,
+      "year": "1837",
+      "yearShow": "1837",
+      "title": "La sirenita",
+      "description": "Cuento de Hans Christian Andersen",
+      "img": "cartas/524.svg",
+      "details": ""
+    },
+    {
+      "id": 525,
+      "year": "1837",
+      "yearShow": "1837",
+      "title": "El traje nuevo del emperador",
+      "description": "Cuento de Hans Christian Andersen",
+      "img": "cartas/525.svg",
+      "details": ""
+    },
+    {
+      "id": 526,
+      "year": "1838",
+      "yearShow": "1838",
+      "title": "El soldadito de plomo",
+      "description": "Cuento de Hans Christian Andersen",
+      "img": "cartas/526.svg",
+      "details": ""
+    },
+    {
+      "id": 527,
+      "year": "1839",
+      "yearShow": "1839",
+      "title": "La caída de la casa Usher",
+      "description": "Relato de Edgar Allan Poe",
+      "img": "cartas/527.svg",
+      "details": ""
+    },
+    {
+      "id": 528,
+      "year": "1841",
+      "yearShow": "1841",
+      "title": "Los crímenes de la calle Morgue",
+      "description": "Relato de Edgar Allan Poe",
+      "img": "cartas/528.svg",
+      "details": ""
+    },
+    {
+      "id": 529,
+      "year": "1842",
+      "yearShow": "1842",
+      "title": "La máscara de la muerte roja",
+      "description": "Relato de Edgar Allan Poe",
+      "img": "cartas/529.svg",
+      "details": ""
+    },
+    {
+      "id": 530,
+      "year": "1842",
+      "yearShow": "1842",
+      "title": "El pozo y el péndulo",
+      "description": "Relato de Edgar Allan Poe",
+      "img": "cartas/530.svg",
+      "details": ""
+    },
+    {
+      "id": 531,
+      "year": "1843",
+      "yearShow": "1843",
+      "title": "El corazón delator",
+      "description": "Relato de Edgar Allan Poe",
+      "img": "cartas/531.svg",
+      "details": ""
+    },
+    {
+      "id": 532,
+      "year": "1843",
+      "yearShow": "1843",
+      "title": "El gato negro",
+      "description": "Relato de Edgar Allan Poe",
+      "img": "cartas/532.svg",
+      "details": ""
+    },
+    {
+      "id": 533,
+      "year": "1843",
+      "yearShow": "1843",
+      "title": "El escarabajo de oro",
+      "description": "Relato de Edgar Allan Poe",
+      "img": "cartas/533.svg",
+      "details": ""
+    },
+    {
+      "id": 534,
+      "year": "1843",
+      "yearShow": "1843",
+      "title": "Cuento de Navidad",
+      "description": "Novela corta de Charles Dickens",
+      "img": "cartas/534.svg",
+      "details": ""
+    },
+    {
+      "id": 535,
+      "year": "1843",
+      "yearShow": "1843",
+      "title": "El patito feo",
+      "description": "Cuento de Hans Christian Andersen",
+      "img": "cartas/535.svg",
+      "details": ""
+    },
+    {
+      "id": 536,
+      "year": "1844",
+      "yearShow": "1844",
+      "title": "Los tres mosqueteros",
+      "description": "Novela de Alexandre Dumas",
+      "img": "cartas/536.svg",
+      "details": ""
+    },
+    {
+      "id": 537,
+      "year": "1844",
+      "yearShow": "1844",
+      "title": "La reina de las nieves",
+      "description": "Cuento de Hans Christian Andersen",
+      "img": "cartas/537.svg",
+      "details": ""
+    },
+    {
+      "id": 538,
+      "year": "1844",
+      "yearShow": "1844",
+      "title": "Don Juan Tenorio",
+      "description": "Obra de teatro de José Zorrilla",
+      "img": "cartas/538.svg",
+      "details": ""
+    },
+    {
+      "id": 539,
+      "year": "1845",
+      "yearShow": "1845",
+      "title": "El cuervo",
+      "description": "Poema de Edgar Allan Poe",
+      "img": "cartas/539.svg",
+      "details": ""
+    },
+    {
+      "id": 540,
+      "year": "1846",
+      "yearShow": "1846",
+      "title": "El conde de Montecristo",
+      "description": "Novela de Alexandre Dumas",
+      "img": "cartas/540.svg",
+      "details": ""
+    },
+    {
+      "id": 541,
+      "year": "1851",
+      "yearShow": "1851",
+      "title": "Moby Dick",
+      "description": "Novela de Herman Melville",
+      "img": "cartas/541.svg",
+      "details": ""
+    },
+    {
+      "id": 542,
+      "year": "1861",
+      "yearShow": "1861",
+      "title": "El monte de las ánimas",
+      "description": "Leyenda de Gustavo Adolfo Bécquer",
+      "img": "cartas/542.svg",
+      "details": ""
+    },
+    {
+      "id": 543,
+      "year": "1862",
+      "yearShow": "1862",
+      "title": "Los miserables",
+      "description": "Novela de Victor Hugo",
+      "img": "cartas/543.svg",
+      "details": ""
+    },
+    {
+      "id": 544,
+      "year": "1863",
+      "yearShow": "1863",
+      "title": "Cinco semanas en globo",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/544.svg",
+      "details": ""
+    },
+    {
+      "id": 545,
+      "year": "1864",
+      "yearShow": "1864",
+      "title": "Viaje al centro de la Tierra",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/545.svg",
+      "details": ""
+    },
+    {
+      "id": 546,
+      "year": "1865",
+      "yearShow": "1865",
+      "title": "De la Tierra a la Luna",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/546.svg",
+      "details": ""
+    },
+    {
+      "id": 547,
+      "year": "1865",
+      "yearShow": "1865",
+      "title": "Alicia en el país de las maravillas",
+      "description": "Novela de Lewis Carroll",
+      "img": "cartas/547.svg",
+      "details": ""
+    },
+    {
+      "id": 548,
+      "year": "1870",
+      "yearShow": "1870",
+      "title": "Veinte mil leguas de viaje submarino",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/548.svg",
+      "details": ""
+    },
+    {
+      "id": 549,
+      "year": "1871",
+      "yearShow": "1871",
+      "title": "A través del espejo",
+      "description": "Novela de Lewis Carroll",
+      "img": "cartas/549.svg",
+      "details": ""
+    },
+    {
+      "id": 550,
+      "year": "1872",
+      "yearShow": "1872",
+      "title": "Carmilla",
+      "description": "Novela corta de Sheridan Le Fanu",
+      "img": "cartas/550.svg",
+      "details": ""
+    },
+    {
+      "id": 551,
+      "year": "1872",
+      "yearShow": "1872",
+      "title": "La vuelta al mundo en ochenta días",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/551.svg",
+      "details": ""
+    },
+    {
+      "id": 552,
+      "year": "1874",
+      "yearShow": "1874",
+      "title": "La isla misteriosa",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/552.svg",
+      "details": ""
+    },
+    {
+      "id": 553,
+      "year": "1876",
+      "yearShow": "1876",
+      "title": "Miguel Strogoff",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/553.svg",
+      "details": ""
+    },
+    {
+      "id": 554,
+      "year": "1876",
+      "yearShow": "1876",
+      "title": "Las aventuras de Tom Sawyer",
+      "description": "Novela de Mark Twain",
+      "img": "cartas/554.svg",
+      "details": ""
+    },
+    {
+      "id": 555,
+      "year": "1881",
+      "yearShow": "1881",
+      "title": "El príncipe y el mendigo",
+      "description": "Novela de Mark Twain",
+      "img": "cartas/555.svg",
+      "details": ""
+    },
+    {
+      "id": 556,
+      "year": "1883",
+      "yearShow": "1883",
+      "title": "La isla del tesoro",
+      "description": "Novela de Robert Louis Stevenson",
+      "img": "cartas/556.svg",
+      "details": ""
+    },
+    {
+      "id": 557,
+      "year": "1883",
+      "yearShow": "1883",
+      "title": "Las aventuras de Pinocho",
+      "description": "Novela de Carlo Collodi",
+      "img": "cartas/557.svg",
+      "details": ""
+    },
+    {
+      "id": 558,
+      "year": "1884",
+      "yearShow": "1884",
+      "title": "Las aventuras de Huckleberry Finn",
+      "description": "Novela de Mark Twain",
+      "img": "cartas/558.svg",
+      "details": ""
+    },
+    {
+      "id": 559,
+      "year": "1884",
+      "yearShow": "1884",
+      "title": "Planilandia",
+      "description": "Novela de Edwin A. Abbott",
+      "img": "cartas/559.svg",
+      "details": ""
+    },
+    {
+      "id": 560,
+      "year": "1885",
+      "yearShow": "1885",
+      "title": "Las minas del rey Salomón",
+      "description": "Novela de H. Rider Haggard",
+      "img": "cartas/560.svg",
+      "details": ""
+    },
+    {
+      "id": 561,
+      "year": "1886",
+      "yearShow": "1886",
+      "title": "El doctor Jekyll y el señor Hyde",
+      "description": "Novela de Robert Louis Stevenson",
+      "img": "cartas/561.svg",
+      "details": ""
+    },
+    {
+      "id": 562,
+      "year": "1886",
+      "yearShow": "1886",
+      "title": "Robur el Conquistador",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/562.svg",
+      "details": ""
+    },
+    {
+      "id": 563,
+      "year": "1887",
+      "yearShow": "1887",
+      "title": "El Horla",
+      "description": "Relato de Guy de Maupassant",
+      "img": "cartas/563.svg",
+      "details": ""
+    },
+    {
+      "id": 564,
+      "year": "1887",
+      "yearShow": "1887",
+      "title": "Estudio en escarlata",
+      "description": "Novela de Arthur Conan Doyle",
+      "img": "cartas/564.svg",
+      "details": ""
+    },
+    {
+      "id": 565,
+      "year": "1887",
+      "yearShow": "1887",
+      "title": "El fantasma de Canterville",
+      "description": "Relato de Oscar Wilde",
+      "img": "cartas/565.svg",
+      "details": ""
+    },
+    {
+      "id": 566,
+      "year": "1889",
+      "yearShow": "1889",
+      "title": "Un yanqui en la corte del rey Arturo",
+      "description": "Novela de Mark Twain",
+      "img": "cartas/566.svg",
+      "details": ""
+    },
+    {
+      "id": 567,
+      "year": "1890",
+      "yearShow": "1890",
+      "title": "El retrato de Dorian Gray",
+      "description": "Novela de Oscar Wilde",
+      "img": "cartas/567.svg",
+      "details": ""
+    },
+    {
+      "id": 568,
+      "year": "1890",
+      "yearShow": "1890",
+      "title": "El signo de los cuatro",
+      "description": "Novela de Arthur Conan Doyle",
+      "img": "cartas/568.svg",
+      "details": ""
+    },
+    {
+      "id": 569,
+      "year": "1893",
+      "yearShow": "1893",
+      "title": "El problema final",
+      "description": "Relato de Arthur Conan Doyle",
+      "img": "cartas/569.svg",
+      "details": ""
+    },
+    {
+      "id": 570,
+      "year": "1894",
+      "yearShow": "1894",
+      "title": "El libro de la selva",
+      "description": "Relatos de Rudyard Kipling",
+      "img": "cartas/570.svg",
+      "details": ""
+    },
+    {
+      "id": 571,
+      "year": "1894",
+      "yearShow": "1894",
+      "title": "El prisionero de Zenda",
+      "description": "Novela de Anthony Hope",
+      "img": "cartas/571.svg",
+      "details": ""
+    },
+    {
+      "id": 573,
+      "year": "1895",
+      "yearShow": "1895",
+      "title": "El rey de amarillo",
+      "description": "Relatos de Robert W. Chambers",
+      "img": "cartas/573.svg",
+      "details": ""
+    },
+    {
+      "id": 575,
+      "year": "1897",
+      "yearShow": "1897",
+      "title": "Drácula",
+      "description": "Novela de Bram Stoker",
+      "img": "cartas/575.svg",
+      "details": ""
+    },
+    {
+      "id": 577,
+      "year": "1897",
+      "yearShow": "1897",
+      "title": "Cyrano de Bergerac",
+      "description": "Obra de teatro de Edmond Rostand",
+      "img": "cartas/577.svg",
+      "details": ""
+    },
+    {
+      "id": 579,
+      "year": "1898",
+      "yearShow": "1898",
+      "title": "Otra vuelta de tuerca",
+      "description": "Novela corta de Henry James",
+      "img": "cartas/579.svg",
+      "details": ""
+    },
+    {
+      "id": 580,
+      "year": "1900",
+      "yearShow": "1900",
+      "title": "Los tigres de Mompracem",
+      "description": "Novela de Emilio Salgari",
+      "img": "cartas/580.svg",
+      "details": ""
+    },
+    {
+      "id": 581,
+      "year": "1900",
+      "yearShow": "1900",
+      "title": "El maravilloso mago de Oz",
+      "description": "Novela de L. Frank Baum",
+      "img": "cartas/581.svg",
+      "details": ""
+    },
+    {
+      "id": 583,
+      "year": "1902",
+      "yearShow": "1902",
+      "title": "El sabueso de los Baskerville",
+      "description": "Novela de Arthur Conan Doyle",
+      "img": "cartas/583.svg",
+      "details": ""
+    },
+    {
+      "id": 584,
+      "year": "1902",
+      "yearShow": "1902",
+      "title": "La pata de mono",
+      "description": "Relato de W. W. Jacobs",
+      "img": "cartas/584.svg",
+      "details": ""
+    },
+    {
+      "id": 585,
+      "year": "1903",
+      "yearShow": "1903",
+      "title": "La llamada de lo salvaje",
+      "description": "Novela de Jack London",
+      "img": "cartas/585.svg",
+      "details": ""
+    },
+    {
+      "id": 586,
+      "year": "1903",
+      "yearShow": "1903",
+      "title": "La joya de las siete estrellas",
+      "description": "Novela de Bram Stoker",
+      "img": "cartas/586.svg",
+      "details": ""
+    },
+    {
+      "id": 587,
+      "year": "1904",
+      "yearShow": "1904",
+      "title": "Peter Pan",
+      "description": "Obra de teatro de J. M. Barrie",
+      "img": "cartas/587.svg",
+      "details": ""
+    },
+    {
+      "id": 588,
+      "year": "1905",
+      "yearShow": "1905",
+      "title": "El faro del fin del mundo",
+      "description": "Novela de Julio Verne",
+      "img": "cartas/588.svg",
+      "details": ""
+    },
+    {
+      "id": 589,
+      "year": "1906",
+      "yearShow": "1906",
+      "title": "Colmillo Blanco",
+      "description": "Novela de Jack London",
+      "img": "cartas/589.svg",
+      "details": ""
+    },
+    {
+      "id": 590,
+      "year": "1907",
+      "yearShow": "1907",
+      "title": "Arsène Lupin, caballero ladrón",
+      "description": "Relatos de Maurice Leblanc",
+      "img": "cartas/590.svg",
+      "details": ""
+    },
+    {
+      "id": 591,
+      "year": "1908",
+      "yearShow": "1908",
+      "title": "El viento en los sauces",
+      "description": "Novela de Kenneth Grahame",
+      "img": "cartas/591.svg",
+      "details": ""
+    },
+    {
+      "id": 592,
+      "year": "1910",
+      "yearShow": "1910",
+      "title": "El fantasma de la ópera",
+      "description": "Novela de Gaston Leroux",
+      "img": "cartas/592.svg",
+      "details": ""
+    },
+    {
+      "id": 593,
+      "year": "1911",
+      "yearShow": "1911",
+      "title": "El jardín secreto",
+      "description": "Novela de Frances Hodgson Burnett",
+      "img": "cartas/593.svg",
+      "details": ""
+    },
+    {
+      "id": 594,
+      "year": "1912",
+      "yearShow": "1912",
+      "title": "El mundo perdido",
+      "description": "Novela de Arthur Conan Doyle",
+      "img": "cartas/594.svg",
+      "details": ""
+    },
+    {
+      "id": 595,
+      "year": "1915",
+      "yearShow": "1915",
+      "title": "La metamorfosis",
+      "description": "Relato de Franz Kafka",
+      "img": "cartas/595.svg",
+      "details": ""
+    },
+    {
+      "id": 596,
+      "year": "1915",
+      "yearShow": "1915",
+      "title": "El Golem",
+      "description": "Novela de Gustav Meyrink",
+      "img": "cartas/596.svg",
+      "details": ""
+    },
+    {
+      "id": 597,
+      "year": "1919",
+      "yearShow": "1919",
+      "title": "Dagón",
+      "description": "Relato de H. P. Lovecraft",
+      "img": "cartas/597.svg",
+      "details": ""
+    },
+    {
+      "id": 598,
+      "year": "1920",
+      "yearShow": "1920",
+      "title": "R.U.R.",
+      "description": "Obra de teatro de Karel Čapek",
+      "img": "cartas/598.svg",
+      "details": ""
+    },
+    {
+      "id": 599,
+      "year": "1928",
+      "yearShow": "1928",
+      "title": "La llamada de Cthulhu",
+      "description": "Relato de H. P. Lovecraft",
+      "img": "cartas/599.svg",
+      "details": ""
+    },
+    {
+      "id": 600,
+      "year": "1929",
+      "yearShow": "1929",
+      "title": "El horror de Dunwich",
+      "description": "Relato de H. P. Lovecraft",
+      "img": "cartas/600.svg",
+      "details": ""
+    }
+  ]
+}

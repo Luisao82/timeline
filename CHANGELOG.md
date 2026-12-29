@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.8.0] - 2026-12-29
+
+### Añadido
+- Tema Monstruos y aventuras: 95 clásicos de la literatura, de Don Quijote a Cthulhu, con una ilustración propia para cada uno.
+
 ## [0.7.1] - 2026-12-29
 
 ### Cambiado
