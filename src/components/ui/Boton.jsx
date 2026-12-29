@@ -7,7 +7,7 @@ const variantes = {
 const Boton = ({ variante = "principal", tamano = "text-lg", className = "", type = "button", ...props }) => (
   <button
     type={type}
-    className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-2 text-center font-lilita leading-tight shadow-md shadow-black/40 transition active:translate-y-0.5 ${tamano} ${variantes[variante]} ${className}`}
+    className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-2 text-center font-lilita leading-tight shadow-md shadow-black/40 transition active:translate-y-0.5 disabled:pointer-events-none disabled:opacity-40 ${tamano} ${variantes[variante]} ${className}`}
     {...props}
   />
 );
