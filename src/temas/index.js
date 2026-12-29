@@ -5,10 +5,11 @@ import batallas from "../assets/batallas.json";
 import clasicos from "../assets/clasicos.json";
 import cofradias from "../assets/cofradias.json";
 import series from "../assets/series.json";
+import juegos from "../assets/juegos.json";
 
 /*
 Temas del juego. Para añadir uno: crea su JSON en src/assets con el mismo formato, con ids que no
-use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600, las cofradías del 601 al 645 y las series del 701 al 800), y añade aquí su ficha.
+use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600, las cofradías del 601 al 645, las series del 701 al 800 y los juegos de mesa del 801 al 878), y añade aquí su ficha.
 Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder robar.
   fecha: qué significa el año de las cartas.
   regla: aclaración sobre ese año, si hace falta.
@@ -86,6 +87,16 @@ const TEMAS = [
     acierto: (titulo, anio) => `«${titulo}» se estrenó en ${anio}`,
     portada: "cartas/701.svg",
     cartas: series.cartas,
+  },
+  {
+    id: "juegos",
+    nombre: "Juegos de mesa",
+    descripcion: "Del antiguo Egipto a los juegos de hoy.",
+    fecha: "Año de la primera edición",
+    regla: "Cuenta la primera edición en cualquier país: a España pudo llegar más tarde. En los antiguos vale el testimonio más antiguo que se conoce, con fecha aproximada.",
+    acierto: (titulo, anio) => `«${titulo}» es de ${anio}`,
+    portada: "cartas/849.svg",
+    cartas: juegos.cartas,
   },
 ];
 

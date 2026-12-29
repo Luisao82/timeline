@@ -1,0 +1,706 @@
+{
+ "cartas": [
+  {
+   "id": 801,
+   "year": "-3100",
+   "yearShow": "3100 a.C.",
+   "title": "Senet",
+   "description": "Antiguo Egipto. Se han hallado tableros en tumbas de la primera dinastía",
+   "img": "cartas/801.svg",
+   "details": ""
+  },
+  {
+   "id": 802,
+   "year": "-2600",
+   "yearShow": "2600 a.C.",
+   "title": "Juego real de Ur",
+   "description": "Mesopotamia. Los tableros salieron de las tumbas reales de Ur",
+   "img": "cartas/802.svg",
+   "details": ""
+  },
+  {
+   "id": 803,
+   "year": "-548",
+   "yearShow": "548 a.C.",
+   "title": "Go",
+   "description": "China. Una crónica ya lo menciona al contar un suceso de ese año",
+   "img": "cartas/803.svg",
+   "details": ""
+  },
+  {
+   "id": 804,
+   "year": "600",
+   "yearShow": "600",
+   "title": "Ajedrez",
+   "description": "India. Nació como chaturanga, hacia el siglo VII",
+   "img": "cartas/804.svg",
+   "details": ""
+  },
+  {
+   "id": 805,
+   "year": "1200",
+   "yearShow": "1200",
+   "title": "Dominó",
+   "description": "China. Allí surgió entre los siglos XII y XIII",
+   "img": "cartas/805.svg",
+   "details": ""
+  },
+  {
+   "id": 806,
+   "year": "1371",
+   "yearShow": "1371",
+   "title": "La baraja",
+   "description": "Un diccionario catalán de rimas ya recoge la palabra naip",
+   "img": "cartas/806.svg",
+   "details": ""
+  },
+  {
+   "id": 807,
+   "year": "1480",
+   "yearShow": "1480",
+   "title": "La oca",
+   "description": "Italia. Un fraile la nombra en un libro de sermones",
+   "img": "cartas/807.svg",
+   "details": ""
+  },
+  {
+   "id": 808,
+   "year": "1530",
+   "yearShow": "1530",
+   "title": "Bingo",
+   "description": "Italia. Su origen es la lotería italiana",
+   "img": "cartas/808.svg",
+   "details": ""
+  },
+  {
+   "id": 809,
+   "year": "1745",
+   "yearShow": "1745",
+   "title": "Mus",
+   "description": "País Vasco. Larramendi lo cita en su diccionario",
+   "img": "cartas/809.svg",
+   "details": ""
+  },
+  {
+   "id": 810,
+   "year": "1760",
+   "yearShow": "1760",
+   "title": "Puzle",
+   "description": "Londres. John Spilsbury vendía mapas de madera cortados en piezas",
+   "img": "cartas/810.svg",
+   "details": ""
+  },
+  {
+   "id": 811,
+   "year": "1829",
+   "yearShow": "1829",
+   "title": "Póker",
+   "description": "EE. UU. Un actor inglés cuenta una partida en un barco de vapor",
+   "img": "cartas/811.svg",
+   "details": ""
+  },
+  {
+   "id": 812,
+   "year": "1870",
+   "yearShow": "1870",
+   "title": "Mahjong",
+   "description": "China. De esa época son los juegos de fichas más antiguos que se conservan",
+   "img": "cartas/812.svg",
+   "details": ""
+  },
+  {
+   "id": 813,
+   "year": "1883",
+   "yearShow": "1883",
+   "title": "Reversi",
+   "description": "Inglaterra. Fichas de dos colores que se dan la vuelta",
+   "img": "cartas/813.svg",
+   "details": ""
+  },
+  {
+   "id": 814,
+   "year": "1892",
+   "yearShow": "1892",
+   "title": "Damas chinas",
+   "description": "Alemania. Ni son damas ni son chinas",
+   "img": "cartas/814.svg",
+   "details": ""
+  },
+  {
+   "id": 815,
+   "year": "1931",
+   "yearShow": "1931",
+   "title": "Hundir la flota",
+   "description": "EE. UU. Al principio se jugaba con lápiz y papel",
+   "img": "cartas/815.svg",
+   "details": ""
+  },
+  {
+   "id": 816,
+   "year": "1935",
+   "yearShow": "1935",
+   "title": "Monopoly",
+   "description": "EE. UU. Comprar calles, casas y hoteles",
+   "img": "cartas/816.svg",
+   "details": ""
+  },
+  {
+   "id": 817,
+   "year": "1946",
+   "yearShow": "1946",
+   "title": "Stratego",
+   "description": "Países Bajos. Dos ejércitos y una bandera escondida",
+   "img": "cartas/817.svg",
+   "details": ""
+  },
+  {
+   "id": 818,
+   "year": "1948",
+   "yearShow": "1948",
+   "title": "Scrabble",
+   "description": "EE. UU. Formar palabras con letras",
+   "img": "cartas/818.svg",
+   "details": ""
+  },
+  {
+   "id": 819,
+   "year": "1949",
+   "yearShow": "1949",
+   "title": "Cluedo",
+   "description": "Reino Unido. Quién ha sido, dónde y con qué arma",
+   "img": "cartas/819.svg",
+   "details": ""
+  },
+  {
+   "id": 820,
+   "year": "1956",
+   "yearShow": "1956",
+   "title": "Yahtzee",
+   "description": "EE. UU. Cinco dados y un cubilete",
+   "img": "cartas/820.svg",
+   "details": ""
+  },
+  {
+   "id": 821,
+   "year": "1957",
+   "yearShow": "1957",
+   "title": "Risk",
+   "description": "Francia. Conquistar el mundo a golpe de dado",
+   "img": "cartas/821.svg",
+   "details": ""
+  },
+  {
+   "id": 822,
+   "year": "1959",
+   "yearShow": "1959",
+   "title": "Memory",
+   "description": "Alemania. Encontrar las parejas",
+   "img": "cartas/822.svg",
+   "details": ""
+  },
+  {
+   "id": 823,
+   "year": "1960",
+   "yearShow": "1960",
+   "title": "El juego de la vida",
+   "description": "EE. UU. Un coche, una carretera y toda una vida",
+   "img": "cartas/823.svg",
+   "details": ""
+  },
+  {
+   "id": 824,
+   "year": "1963",
+   "yearShow": "1963",
+   "title": "La ratonera",
+   "description": "EE. UU. Una trampa disparatada para cazar ratones",
+   "img": "cartas/824.svg",
+   "details": ""
+  },
+  {
+   "id": 825,
+   "year": "1965",
+   "yearShow": "1965",
+   "title": "Operación",
+   "description": "EE. UU. Pulso firme y que no suene la nariz",
+   "img": "cartas/825.svg",
+   "details": ""
+  },
+  {
+   "id": 826,
+   "year": "1971",
+   "yearShow": "1971",
+   "title": "UNO",
+   "description": "EE. UU. Quedarse sin cartas y avisar a tiempo",
+   "img": "cartas/826.svg",
+   "details": ""
+  },
+  {
+   "id": 827,
+   "year": "1973",
+   "yearShow": "1973",
+   "title": "La fuga de Colditz",
+   "description": "Reino Unido. Escapar de un castillo prisión",
+   "img": "cartas/827.svg",
+   "details": ""
+  },
+  {
+   "id": 828,
+   "year": "1974",
+   "yearShow": "1974",
+   "title": "Conecta 4",
+   "description": "EE. UU. Cuatro fichas en línea",
+   "img": "cartas/828.svg",
+   "details": ""
+  },
+  {
+   "id": 829,
+   "year": "1974",
+   "yearShow": "1974",
+   "title": "Dungeons & Dragons",
+   "description": "EE. UU. El primer gran juego de rol",
+   "img": "cartas/829.svg",
+   "details": ""
+  },
+  {
+   "id": 830,
+   "year": "1978",
+   "yearShow": "1978",
+   "title": "Simon",
+   "description": "EE. UU. Repetir la secuencia de luces y sonidos",
+   "img": "cartas/830.svg",
+   "details": ""
+  },
+  {
+   "id": 831,
+   "year": "1979",
+   "yearShow": "1979",
+   "title": "¿Quién es quién?",
+   "description": "Adivinar al personaje a base de preguntas",
+   "img": "cartas/831.svg",
+   "details": ""
+  },
+  {
+   "id": 832,
+   "year": "1981",
+   "yearShow": "1981",
+   "title": "Trivial Pursuit",
+   "description": "Canadá. Preguntas, respuestas y quesitos",
+   "img": "cartas/832.svg",
+   "details": ""
+  },
+  {
+   "id": 833,
+   "year": "1981",
+   "yearShow": "1981",
+   "title": "En busca del Imperio Cobra",
+   "description": "España. La gran aventura de Cefa",
+   "img": "cartas/833.svg",
+   "details": ""
+  },
+  {
+   "id": 834,
+   "year": "1983",
+   "yearShow": "1983",
+   "title": "Jenga",
+   "description": "Reino Unido. Sacar piezas sin que caiga la torre",
+   "img": "cartas/834.svg",
+   "details": ""
+  },
+  {
+   "id": 835,
+   "year": "1983",
+   "yearShow": "1983",
+   "title": "Scotland Yard",
+   "description": "Alemania. Atrapar a Mister X por las calles de Londres",
+   "img": "cartas/835.svg",
+   "details": ""
+  },
+  {
+   "id": 836,
+   "year": "1983",
+   "yearShow": "1983",
+   "title": "Warhammer",
+   "description": "Reino Unido. Batallas fantásticas con miniaturas",
+   "img": "cartas/836.svg",
+   "details": ""
+  },
+  {
+   "id": 837,
+   "year": "1985",
+   "yearShow": "1985",
+   "title": "Pictionary",
+   "description": "EE. UU. Adivinar lo que dibuja tu compañero",
+   "img": "cartas/837.svg",
+   "details": ""
+  },
+  {
+   "id": 838,
+   "year": "1986",
+   "yearShow": "1986",
+   "title": "Laberinto",
+   "description": "Alemania. Los pasillos se mueven en cada turno",
+   "img": "cartas/838.svg",
+   "details": ""
+  },
+  {
+   "id": 839,
+   "year": "1988",
+   "yearShow": "1988",
+   "title": "Scattergories",
+   "description": "EE. UU. Palabras que empiecen por la letra del dado",
+   "img": "cartas/839.svg",
+   "details": ""
+  },
+  {
+   "id": 840,
+   "year": "1989",
+   "yearShow": "1989",
+   "title": "HeroQuest",
+   "description": "Reino Unido y EE. UU. Héroes en una mazmorra",
+   "img": "cartas/840.svg",
+   "details": ""
+  },
+  {
+   "id": 841,
+   "year": "1989",
+   "yearShow": "1989",
+   "title": "Tabú",
+   "description": "EE. UU. Explicar una palabra sin decir las prohibidas",
+   "img": "cartas/841.svg",
+   "details": ""
+  },
+  {
+   "id": 842,
+   "year": "1990",
+   "yearShow": "1990",
+   "title": "Cocodrilo sacamuelas",
+   "description": "EE. UU. Una de las muelas le cierra la boca",
+   "img": "cartas/842.svg",
+   "details": ""
+  },
+  {
+   "id": 843,
+   "year": "1990",
+   "yearShow": "1990",
+   "title": "Halli Galli",
+   "description": "Alemania. Cinco frutas iguales y a tocar el timbre",
+   "img": "cartas/843.svg",
+   "details": ""
+  },
+  {
+   "id": 844,
+   "year": "1991",
+   "yearShow": "1991",
+   "title": "Quarto",
+   "description": "Francia. Tu rival elige la pieza que colocas",
+   "img": "cartas/844.svg",
+   "details": ""
+  },
+  {
+   "id": 845,
+   "year": "1993",
+   "yearShow": "1993",
+   "title": "Magic: El Encuentro",
+   "description": "EE. UU. Duelos de magos con cartas coleccionables",
+   "img": "cartas/845.svg",
+   "details": ""
+  },
+  {
+   "id": 846,
+   "year": "1993",
+   "yearShow": "1993",
+   "title": "Party & Co",
+   "description": "España. Mímica, dibujo, preguntas y pruebas en equipo",
+   "img": "cartas/846.svg",
+   "details": ""
+  },
+  {
+   "id": 847,
+   "year": "1995",
+   "yearShow": "1995",
+   "title": "Catan",
+   "description": "Alemania. Cambiar trigo, madera, ladrillo y ovejas",
+   "img": "cartas/847.svg",
+   "details": ""
+  },
+  {
+   "id": 848,
+   "year": "1997",
+   "yearShow": "1997",
+   "title": "Bohnanza",
+   "description": "Alemania. Plantar y cambiar judías",
+   "img": "cartas/848.svg",
+   "details": ""
+  },
+  {
+   "id": 849,
+   "year": "2000",
+   "yearShow": "2000",
+   "title": "Carcassonne",
+   "description": "Alemania. Losetas con ciudades, caminos y campos",
+   "img": "cartas/849.svg",
+   "details": ""
+  },
+  {
+   "id": 850,
+   "year": "2000",
+   "yearShow": "2000",
+   "title": "Blokus",
+   "description": "Francia. Encajar piezas que solo se tocan por las esquinas",
+   "img": "cartas/850.svg",
+   "details": ""
+  },
+  {
+   "id": 851,
+   "year": "2000",
+   "yearShow": "2000",
+   "title": "Ciudadelas",
+   "description": "Francia. Construir una ciudad cambiando de personaje",
+   "img": "cartas/851.svg",
+   "details": ""
+  },
+  {
+   "id": 852,
+   "year": "2001",
+   "yearShow": "2001",
+   "title": "Hive",
+   "description": "Reino Unido. Una colmena de insectos sin tablero",
+   "img": "cartas/852.svg",
+   "details": ""
+  },
+  {
+   "id": 853,
+   "year": "2001",
+   "yearShow": "2001",
+   "title": "Munchkin",
+   "description": "EE. UU. Matar monstruos y robar tesoros",
+   "img": "cartas/853.svg",
+   "details": ""
+  },
+  {
+   "id": 854,
+   "year": "2001",
+   "yearShow": "2001",
+   "title": "Los hombres lobo de Castronegro",
+   "description": "Francia. Cada noche desaparece un aldeano",
+   "img": "cartas/854.svg",
+   "details": ""
+  },
+  {
+   "id": 855,
+   "year": "2002",
+   "yearShow": "2002",
+   "title": "Puerto Rico",
+   "description": "Alemania. Plantaciones, barcos y barriles",
+   "img": "cartas/855.svg",
+   "details": ""
+  },
+  {
+   "id": 856,
+   "year": "2003",
+   "yearShow": "2003",
+   "title": "Alhambra",
+   "description": "Alemania. Levantar tu propio palacio",
+   "img": "cartas/856.svg",
+   "details": ""
+  },
+  {
+   "id": 857,
+   "year": "2004",
+   "yearShow": "2004",
+   "title": "Aventureros al Tren",
+   "description": "EE. UU. Unir ciudades con vagones de tren",
+   "img": "cartas/857.svg",
+   "details": ""
+  },
+  {
+   "id": 858,
+   "year": "2004",
+   "yearShow": "2004",
+   "title": "Black Stories",
+   "description": "Alemania. Resolver muertes muy raras con preguntas",
+   "img": "cartas/858.svg",
+   "details": ""
+  },
+  {
+   "id": 859,
+   "year": "2005",
+   "yearShow": "2005",
+   "title": "Story Cubes",
+   "description": "Irlanda. Inventar un cuento con lo que salga en los dados",
+   "img": "cartas/859.svg",
+   "details": ""
+  },
+  {
+   "id": 860,
+   "year": "2007",
+   "yearShow": "2007",
+   "title": "Agricola",
+   "description": "Alemania. Sacar adelante una granja",
+   "img": "cartas/860.svg",
+   "details": ""
+  },
+  {
+   "id": 861,
+   "year": "2008",
+   "yearShow": "2008",
+   "title": "Pandemic",
+   "description": "EE. UU. Todos juntos contra las epidemias",
+   "img": "cartas/861.svg",
+   "details": ""
+  },
+  {
+   "id": 862,
+   "year": "2008",
+   "yearShow": "2008",
+   "title": "Dixit",
+   "description": "Francia. Cartas ilustradas como sueños",
+   "img": "cartas/862.svg",
+   "details": ""
+  },
+  {
+   "id": 863,
+   "year": "2009",
+   "yearShow": "2009",
+   "title": "Dobble",
+   "description": "Francia. Siempre hay un dibujo repetido",
+   "img": "cartas/863.svg",
+   "details": ""
+  },
+  {
+   "id": 864,
+   "year": "2009",
+   "yearShow": "2009",
+   "title": "Small World",
+   "description": "EE. UU. Demasiadas razas para un mundo tan pequeño",
+   "img": "cartas/864.svg",
+   "details": ""
+  },
+  {
+   "id": 865,
+   "year": "2009",
+   "yearShow": "2009",
+   "title": "Jaipur",
+   "description": "Dos mercaderes de la India, joyas y camellos",
+   "img": "cartas/865.svg",
+   "details": ""
+  },
+  {
+   "id": 866,
+   "year": "2010",
+   "yearShow": "2010",
+   "title": "La isla prohibida",
+   "description": "EE. UU. Coger los tesoros antes de que la isla se hunda",
+   "img": "cartas/866.svg",
+   "details": ""
+  },
+  {
+   "id": 867,
+   "year": "2010",
+   "yearShow": "2010",
+   "title": "7 Wonders",
+   "description": "Bélgica. Las siete maravillas del mundo antiguo",
+   "img": "cartas/867.svg",
+   "details": ""
+  },
+  {
+   "id": 868,
+   "year": "2011",
+   "yearShow": "2011",
+   "title": "King of Tokyo",
+   "description": "Monstruos gigantes y dados",
+   "img": "cartas/868.svg",
+   "details": ""
+  },
+  {
+   "id": 869,
+   "year": "2012",
+   "yearShow": "2012",
+   "title": "Zombicide",
+   "description": "Supervivientes contra hordas de zombis",
+   "img": "cartas/869.svg",
+   "details": ""
+  },
+  {
+   "id": 870,
+   "year": "2012",
+   "yearShow": "2012",
+   "title": "Love Letter",
+   "description": "Japón. Hacer llegar una carta a la princesa",
+   "img": "cartas/870.svg",
+   "details": ""
+  },
+  {
+   "id": 871,
+   "year": "2013",
+   "yearShow": "2013",
+   "title": "Sushi Go!",
+   "description": "EE. UU. Coger los mejores platos de la cinta",
+   "img": "cartas/871.svg",
+   "details": ""
+  },
+  {
+   "id": 872,
+   "year": "2014",
+   "yearShow": "2014",
+   "title": "Splendor",
+   "description": "Francia. Comerciantes de gemas del Renacimiento",
+   "img": "cartas/872.svg",
+   "details": ""
+  },
+  {
+   "id": 873,
+   "year": "2014",
+   "yearShow": "2014",
+   "title": "Camel Up",
+   "description": "Alemania. Una carrera de camellos que se apilan",
+   "img": "cartas/873.svg",
+   "details": ""
+  },
+  {
+   "id": 874,
+   "year": "2015",
+   "yearShow": "2015",
+   "title": "Código Secreto",
+   "description": "República Checa. Dos equipos de espías y una sola palabra como pista",
+   "img": "cartas/874.svg",
+   "details": ""
+  },
+  {
+   "id": 875,
+   "year": "2015",
+   "yearShow": "2015",
+   "title": "Exploding Kittens",
+   "description": "EE. UU. Que no te toque el gatito explosivo",
+   "img": "cartas/875.svg",
+   "details": ""
+  },
+  {
+   "id": 876,
+   "year": "2016",
+   "yearShow": "2016",
+   "title": "Terraforming Mars",
+   "description": "Suecia. Convertir Marte en un planeta habitable",
+   "img": "cartas/876.svg",
+   "details": ""
+  },
+  {
+   "id": 877,
+   "year": "2017",
+   "yearShow": "2017",
+   "title": "Azul",
+   "description": "Decorar un palacio con azulejos",
+   "img": "cartas/877.svg",
+   "details": ""
+  },
+  {
+   "id": 878,
+   "year": "2019",
+   "yearShow": "2019",
+   "title": "Wingspan",
+   "description": "EE. UU. Atraer aves a tu reserva",
+   "img": "cartas/878.svg",
+   "details": ""
+  }
+ ]
+}
