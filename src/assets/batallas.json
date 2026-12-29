@@ -4,7 +4,7 @@
       "id": 401,
       "year": "1",
       "yearShow": "Año 749",
-      "title": "Goku contra Yamcha",
+      "title": "Goku contra Yamcha en el desierto",
       "description": "Dragon Ball",
       "img": "cartas/401.svg",
       "details": ""
@@ -85,7 +85,7 @@
       "id": 410,
       "year": "10",
       "yearShow": "Año 750",
-      "title": "Goku contra General Blue",
+      "title": "Goku contra General Blue en la cueva pirata",
       "description": "Saga Red Ribbon",
       "img": "cartas/410.svg",
       "details": ""
@@ -103,7 +103,7 @@
       "id": 412,
       "year": "12",
       "yearShow": "Año 750",
-      "title": "Goku contra Tao Pai Pai",
+      "title": "Goku cae ante Tao Pai Pai",
       "description": "Saga Red Ribbon",
       "img": "cartas/412.svg",
       "details": ""
@@ -121,7 +121,7 @@
       "id": 414,
       "year": "14",
       "yearShow": "Año 750",
-      "title": "Goku contra el ejército Red Ribbon",
+      "title": "Goku asalta la base Red Ribbon",
       "description": "Saga Red Ribbon",
       "img": "cartas/414.svg",
       "details": ""
@@ -157,7 +157,7 @@
       "id": 418,
       "year": "18",
       "yearShow": "Año 753",
-      "title": "Goku contra Krilin",
+      "title": "Goku contra Krilin en el torneo",
       "description": "22.º Torneo",
       "img": "cartas/418.svg",
       "details": ""
@@ -166,7 +166,7 @@
       "id": 419,
       "year": "19",
       "yearShow": "Año 753",
-      "title": "Goku contra Ten Shin Han",
+      "title": "Goku contra Ten Shin Han en la final",
       "description": "22.º Torneo",
       "img": "cartas/419.svg",
       "details": ""
@@ -175,7 +175,7 @@
       "id": 420,
       "year": "20",
       "yearShow": "Año 753",
-      "title": "Goku contra Tambourine",
+      "title": "Goku derrota a Tambourine",
       "description": "Saga Piccolo Daimao",
       "img": "cartas/420.svg",
       "details": ""
@@ -193,7 +193,7 @@
       "id": 422,
       "year": "22",
       "yearShow": "Año 753",
-      "title": "Goku contra Piccolo Daimao",
+      "title": "Goku derrota a Piccolo Daimao",
       "description": "Saga Piccolo Daimao",
       "img": "cartas/422.svg",
       "details": ""
@@ -220,7 +220,7 @@
       "id": 425,
       "year": "25",
       "yearShow": "Año 756",
-      "title": "Goku contra Piccolo",
+      "title": "Goku contra Piccolo en el torneo",
       "description": "23.º Torneo",
       "img": "cartas/425.svg",
       "details": ""
@@ -265,7 +265,7 @@
       "id": 430,
       "year": "30",
       "yearShow": "Año 762",
-      "title": "Goku contra Vegeta",
+      "title": "Goku contra Vegeta, primer combate",
       "description": "Saga Saiyan",
       "img": "cartas/430.svg",
       "details": ""
@@ -292,7 +292,7 @@
       "id": 433,
       "year": "33",
       "yearShow": "Año 762",
-      "title": "Vegeta contra Zarbon",
+      "title": "Vegeta derrota a Zarbon",
       "description": "Saga Freezer",
       "img": "cartas/433.svg",
       "details": ""
@@ -337,7 +337,7 @@
       "id": 438,
       "year": "38",
       "yearShow": "Año 762",
-      "title": "Vegeta contra Freezer",
+      "title": "Vegeta cae ante Freezer en Namek",
       "description": "Saga Freezer",
       "img": "cartas/438.svg",
       "details": ""
@@ -346,7 +346,7 @@
       "id": 439,
       "year": "39",
       "yearShow": "Año 762",
-      "title": "Goku contra Freezer",
+      "title": "Goku contra Freezer en Namek",
       "description": "Saga Freezer",
       "img": "cartas/439.svg",
       "details": ""
@@ -355,7 +355,7 @@
       "id": 440,
       "year": "40",
       "yearShow": "Año 764",
-      "title": "Trunks contra Freezer",
+      "title": "Trunks contra Freezer cíborg",
       "description": "Saga Androides",
       "img": "cartas/440.svg",
       "details": ""
@@ -400,7 +400,7 @@
       "id": 445,
       "year": "45",
       "yearShow": "Año 767",
-      "title": "A-16 contra Célula",
+      "title": "A-16 contra Célula imperfecto",
       "description": "Saga Célula",
       "img": "cartas/445.svg",
       "details": ""
@@ -427,7 +427,7 @@
       "id": 448,
       "year": "47",
       "yearShow": "Año 767",
-      "title": "Goku contra Broly",
+      "title": "Goku contra Broly en su primera película",
       "description": "Película",
       "img": "cartas/448.svg",
       "details": ""
@@ -436,7 +436,7 @@
       "id": 449,
       "year": "49",
       "yearShow": "Año 767",
-      "title": "Goku contra Célula",
+      "title": "Goku contra Célula en su torneo",
       "description": "Juego de Célula",
       "img": "cartas/449.svg",
       "details": ""
@@ -445,7 +445,7 @@
       "id": 450,
       "year": "50",
       "yearShow": "Año 767",
-      "title": "Gohan contra Célula",
+      "title": "Gohan derrota a Célula",
       "description": "Juego de Célula",
       "img": "cartas/450.svg",
       "details": ""
@@ -481,7 +481,7 @@
       "id": 454,
       "year": "54",
       "yearShow": "Año 774",
-      "title": "Trunks contra Goten",
+      "title": "Trunks contra Goten en el torneo",
       "description": "25.º Torneo",
       "img": "cartas/454.svg",
       "details": ""
@@ -526,7 +526,7 @@
       "id": 459,
       "year": "59",
       "yearShow": "Año 774",
-      "title": "Majin Vegeta contra Bu",
+      "title": "Majin Vegeta se sacrifica contra Bu",
       "description": "Saga Bu",
       "img": "cartas/459.svg",
       "details": ""
@@ -652,7 +652,7 @@
       "id": 473,
       "year": "73",
       "yearShow": "Año 779",
-      "title": "Goku contra Hit",
+      "title": "Goku contra Hit, primer combate",
       "description": "Torneo del Universo 6",
       "img": "cartas/473.svg",
       "details": ""
@@ -688,7 +688,7 @@
       "id": 477,
       "year": "77",
       "yearShow": "Año 780",
-      "title": "Vegeta contra Toppo",
+      "title": "Vegeta derrota a Toppo",
       "description": "Torneo del Poder",
       "img": "cartas/477.svg",
       "details": ""
@@ -697,7 +697,7 @@
       "id": 478,
       "year": "78",
       "yearShow": "Año 780",
-      "title": "Goku contra Jiren",
+      "title": "Goku contra Jiren, combate final",
       "description": "Torneo del Poder",
       "img": "cartas/478.svg",
       "details": ""
@@ -733,7 +733,7 @@
       "id": 482,
       "year": "82",
       "yearShow": "Año 784",
-      "title": "Goku contra Uub",
+      "title": "Goku contra Uub en el torneo",
       "description": "28.º Torneo",
       "img": "cartas/482.svg",
       "details": ""
