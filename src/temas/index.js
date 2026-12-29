@@ -2,10 +2,11 @@ import inventos from "../assets/cartas.json";
 import cine from "../assets/cine.json";
 import videojuegos from "../assets/videojuegos.json";
 import batallas from "../assets/batallas.json";
+import clasicos from "../assets/clasicos.json";
 
 /*
 Temas del juego. Para añadir uno: crea su JSON en src/assets con el mismo formato, con ids que no
-use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485), y añade aquí su ficha.
+use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600), y añade aquí su ficha.
 Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder robar.
   fecha: qué significa el año de las cartas.
   regla: aclaración sobre ese año, si hace falta.
@@ -53,6 +54,16 @@ const TEMAS = [
     acierto: (titulo, anio) => `«${titulo}» es del ${anio.toLowerCase()}`,
     portada: "cartas/406.svg",
     cartas: batallas.cartas,
+  },
+  {
+    id: "clasicos",
+    nombre: "Monstruos y aventuras",
+    descripcion: "Los grandes clásicos, de Don Quijote a Cthulhu.",
+    fecha: "Año de publicación",
+    regla: "Cuenta el año en que se publicó la obra. Si salió antes por capítulos, vale el del libro o el más conocido.",
+    acierto: (titulo, anio) => `«${titulo}» se publicó en ${anio}`,
+    portada: "cartas/547.svg",
+    cartas: clasicos.cartas,
   },
 ];
 

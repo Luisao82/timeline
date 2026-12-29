@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><pattern id="c586-trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#78350f"/></pattern></defs>
+<defs>
+<clipPath id="c586-p1">
+<path d="M200 56C240 56 262 82 264 112C304 124 318 150 314 186L286 336H114L86 186C82 150 96 124 136 112C138 82 160 56 200 56Z"/>
+</clipPath>
+</defs>
+<path fill="#fcd34d" d="M200 56C240 56 262 82 264 112C304 124 318 150 314 186L286 336H114L86 186C82 150 96 124 136 112C138 82 160 56 200 56Z"/>
+<g clip-path="url(#c586-p1)">
+<path fill="#d97706" d="M262 50H330V340H256C280 260 290 180 262 100Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M200 56C240 56 262 82 264 112C304 124 318 150 314 186L286 336H114L86 186C82 150 96 124 136 112C138 82 160 56 200 56Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#b5402a" stroke-width="8" d="M100 172L120 164M106 204L126 198M112 236L132 232M118 268L138 266M300 172L280 164M294 204L274 198M288 236L268 232M282 268L262 266"/>
+</g>
+<defs>
+<clipPath id="c586-p2">
+<path d="M200 74C228 74 244 92 244 122C284 132 294 154 290 184L266 320H134L110 184C106 154 116 132 156 122C156 92 172 74 200 74Z"/>
+</clipPath>
+</defs>
+<path fill="#2b1608" d="M200 74C228 74 244 92 244 122C284 132 294 154 290 184L266 320H134L110 184C106 154 116 132 156 122C156 92 172 74 200 74Z"/>
+<g clip-path="url(#c586-p2)">
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M200 74C228 74 244 92 244 122C284 132 294 154 290 184L266 320H134L110 184C106 154 116 132 156 122C156 92 172 74 200 74Z"/>
+</g>
+<defs>
+<clipPath id="c586-p3">
+<path d="M200 86C226 86 236 104 232 128C230 140 226 146 224 152C256 158 270 170 266 196L246 312H154L134 196C130 170 144 158 176 152C174 146 170 140 168 128C164 104 174 86 200 86Z"/>
+</clipPath>
+</defs>
+<path fill="#fdf0cf" d="M200 86C226 86 236 104 232 128C230 140 226 146 224 152C256 158 270 170 266 196L246 312H154L134 196C130 170 144 158 176 152C174 146 170 140 168 128C164 104 174 86 200 86Z"/>
+<g clip-path="url(#c586-p3)">
+<path fill="#7fb5a5" d="M232 80H280V320H224C246 250 250 160 232 80Z"/>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#2b1608" stroke-width="5" d="M160 106L240 98M164 136L236 144M136 176L200 160M140 250L262 236M146 282L256 296M150 304L200 292"/>
+</g>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M200 86C226 86 236 104 232 128C230 140 226 146 224 152C256 158 270 170 266 196L246 312H154L134 196C130 170 144 158 176 152C174 146 170 140 168 128C164 104 174 86 200 86Z"/>
+</g>
+<path fill="#2b1608" d="M182 120a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM208 120a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#2b1608" stroke-width="30" d="M148 190L214 232"/>
+<path stroke="#fdf0cf" stroke-width="14" d="M148 190L214 232"/>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#2b1608" stroke-width="30" d="M252 190L186 232"/>
+<path stroke="#fdf0cf" stroke-width="14" d="M252 190L186 232"/>
+</g>
+<defs>
+<clipPath id="c586-p4">
+<path d="M200 174L208.7 198L232.8 189.8L219.5 211.5L240.9 225.3L215.6 228.5L218.2 253.8L200 236L181.8 253.8L184.4 228.5L159.1 225.3L180.5 211.5L167.2 189.8L191.3 198Z"/>
+</clipPath>
+</defs>
+<path fill="#b5402a" d="M200 174L208.7 198L232.8 189.8L219.5 211.5L240.9 225.3L215.6 228.5L218.2 253.8L200 236L181.8 253.8L184.4 228.5L159.1 225.3L180.5 211.5L167.2 189.8L191.3 198Z"/>
+<g clip-path="url(#c586-p4)">
+<path fill="#78350f" d="M206 -300h700v1000h-700Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M200 174L208.7 198L232.8 189.8L219.5 211.5L240.9 225.3L215.6 228.5L218.2 253.8L200 236L181.8 253.8L184.4 228.5L159.1 225.3L180.5 211.5L167.2 189.8L191.3 198Z"/>
+</g>
+<g stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#fdf0cf" stroke-width="6" d="M186 206L192 200"/>
+</g>
+</svg>
