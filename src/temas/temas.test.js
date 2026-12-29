@@ -13,7 +13,8 @@ test.each(TEMAS.map((t) => [t.nombre, t]))('%s: cartas suficientes, completas, s
   tema.cartas.forEach((c) => {
     const anio = Number(c.year);
     expect(Number.isInteger(anio), c.title).toBe(true);
-    expect(c.yearShow, c.title).toBe(anio < 0 ? `${-anio} a.C.` : String(anio));
+    if (tema.porOrden) expect(c.yearShow, c.title).toMatch(/^Año \d+$/);
+    else expect(c.yearShow, c.title).toBe(anio < 0 ? `${-anio} a.C.` : String(anio));
     expect(c.description, c.title).not.toBe('');
     expect(c.img, c.title).toBe(`cartas/${c.id}.svg`);
     expect(existsSync(`public/${c.img}`), c.img).toBe(true);
@@ -23,4 +24,10 @@ test.each(TEMAS.map((t) => [t.nombre, t]))('%s: cartas suficientes, completas, s
 
 test('un tema desconocido usa el inicial', () => {
   expect(buscarTema('no-existe').id).toBe(TEMA_INICIAL);
+});
+
+test('en las batallas, el orden de la historia nunca contradice al año', () => {
+  const { cartas } = buscarTema('batallas');
+  const enOrden = [...cartas].sort((a, b) => Number(a.year) - Number(b.year)).map((c) => Number(c.yearShow.slice(4)));
+  expect(enOrden).toEqual([...enOrden].sort((a, b) => a - b));
 });

@@ -1,0 +1,769 @@
+{
+  "cartas": [
+    {
+      "id": 401,
+      "year": "1",
+      "yearShow": "Año 749",
+      "title": "Goku contra Yamcha",
+      "description": "Dragon Ball",
+      "img": "cartas/401.svg",
+      "details": ""
+    },
+    {
+      "id": 402,
+      "year": "2",
+      "yearShow": "Año 749",
+      "title": "La destrucción del castillo de Pilaf",
+      "description": "Dragon Ball",
+      "img": "cartas/402.svg",
+      "details": ""
+    },
+    {
+      "id": 403,
+      "year": "3",
+      "yearShow": "Año 750",
+      "title": "Krilin contra Bacterian",
+      "description": "21.º Torneo",
+      "img": "cartas/403.svg",
+      "details": ""
+    },
+    {
+      "id": 404,
+      "year": "4",
+      "yearShow": "Año 750",
+      "title": "Goku contra Giran",
+      "description": "21.º Torneo",
+      "img": "cartas/404.svg",
+      "details": ""
+    },
+    {
+      "id": 405,
+      "year": "5",
+      "yearShow": "Año 750",
+      "title": "Goku contra Nam",
+      "description": "21.º Torneo",
+      "img": "cartas/405.svg",
+      "details": ""
+    },
+    {
+      "id": 406,
+      "year": "6",
+      "yearShow": "Año 750",
+      "title": "Goku contra Jackie Chun",
+      "description": "21.º Torneo",
+      "img": "cartas/406.svg",
+      "details": ""
+    },
+    {
+      "id": 407,
+      "year": "7",
+      "yearShow": "Año 750",
+      "title": "Goku contra Sargento Metálico",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/407.svg",
+      "details": ""
+    },
+    {
+      "id": 408,
+      "year": "8",
+      "yearShow": "Año 750",
+      "title": "Goku contra Murasaki",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/408.svg",
+      "details": ""
+    },
+    {
+      "id": 409,
+      "year": "9",
+      "yearShow": "Año 750",
+      "title": "Goku contra Buyon",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/409.svg",
+      "details": ""
+    },
+    {
+      "id": 410,
+      "year": "10",
+      "yearShow": "Año 750",
+      "title": "Goku contra General Blue",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/410.svg",
+      "details": ""
+    },
+    {
+      "id": 411,
+      "year": "11",
+      "yearShow": "Año 750",
+      "title": "Arale contra General Blue",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/411.svg",
+      "details": ""
+    },
+    {
+      "id": 412,
+      "year": "12",
+      "yearShow": "Año 750",
+      "title": "Goku contra Tao Pai Pai",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/412.svg",
+      "details": ""
+    },
+    {
+      "id": 413,
+      "year": "13",
+      "yearShow": "Año 750",
+      "title": "Goku contra Tao Pai Pai, la revancha",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/413.svg",
+      "details": ""
+    },
+    {
+      "id": 414,
+      "year": "14",
+      "yearShow": "Año 750",
+      "title": "Goku contra el ejército Red Ribbon",
+      "description": "Saga Red Ribbon",
+      "img": "cartas/414.svg",
+      "details": ""
+    },
+    {
+      "id": 415,
+      "year": "15",
+      "yearShow": "Año 750",
+      "title": "Goku contra la momia",
+      "description": "Torneo de Baba",
+      "img": "cartas/415.svg",
+      "details": ""
+    },
+    {
+      "id": 416,
+      "year": "16",
+      "yearShow": "Año 750",
+      "title": "Goku contra su abuelo Gohan",
+      "description": "Torneo de Baba",
+      "img": "cartas/416.svg",
+      "details": ""
+    },
+    {
+      "id": 417,
+      "year": "17",
+      "yearShow": "Año 753",
+      "title": "Ten Shin Han contra Yamcha",
+      "description": "22.º Torneo",
+      "img": "cartas/417.svg",
+      "details": ""
+    },
+    {
+      "id": 418,
+      "year": "18",
+      "yearShow": "Año 753",
+      "title": "Goku contra Krilin",
+      "description": "22.º Torneo",
+      "img": "cartas/418.svg",
+      "details": ""
+    },
+    {
+      "id": 419,
+      "year": "19",
+      "yearShow": "Año 753",
+      "title": "Goku contra Ten Shin Han",
+      "description": "22.º Torneo",
+      "img": "cartas/419.svg",
+      "details": ""
+    },
+    {
+      "id": 420,
+      "year": "20",
+      "yearShow": "Año 753",
+      "title": "Goku contra Tambourine",
+      "description": "Saga Piccolo Daimao",
+      "img": "cartas/420.svg",
+      "details": ""
+    },
+    {
+      "id": 421,
+      "year": "21",
+      "yearShow": "Año 753",
+      "title": "Mutenroshi contra Piccolo Daimao",
+      "description": "Saga Piccolo Daimao",
+      "img": "cartas/421.svg",
+      "details": ""
+    },
+    {
+      "id": 422,
+      "year": "22",
+      "yearShow": "Año 753",
+      "title": "Goku contra Piccolo Daimao",
+      "description": "Saga Piccolo Daimao",
+      "img": "cartas/422.svg",
+      "details": ""
+    },
+    {
+      "id": 423,
+      "year": "23",
+      "yearShow": "Año 756",
+      "title": "Ten Shin Han contra Tao Pai Pai cíborg",
+      "description": "23.º Torneo",
+      "img": "cartas/423.svg",
+      "details": ""
+    },
+    {
+      "id": 424,
+      "year": "24",
+      "yearShow": "Año 756",
+      "title": "Goku contra Chi-Chi",
+      "description": "23.º Torneo",
+      "img": "cartas/424.svg",
+      "details": ""
+    },
+    {
+      "id": 425,
+      "year": "25",
+      "yearShow": "Año 756",
+      "title": "Goku contra Piccolo",
+      "description": "23.º Torneo",
+      "img": "cartas/425.svg",
+      "details": ""
+    },
+    {
+      "id": 426,
+      "year": "26",
+      "yearShow": "Año 761",
+      "title": "Goku contra Garlic Jr.",
+      "description": "Película",
+      "img": "cartas/426.svg",
+      "details": ""
+    },
+    {
+      "id": 427,
+      "year": "27",
+      "yearShow": "Año 761",
+      "title": "Goku y Piccolo contra Raditz",
+      "description": "Saga Saiyan",
+      "img": "cartas/427.svg",
+      "details": ""
+    },
+    {
+      "id": 428,
+      "year": "28",
+      "yearShow": "Año 762",
+      "title": "Yamcha contra el Saibaman",
+      "description": "Saga Saiyan",
+      "img": "cartas/428.svg",
+      "details": ""
+    },
+    {
+      "id": 429,
+      "year": "29",
+      "yearShow": "Año 762",
+      "title": "Goku contra Nappa",
+      "description": "Saga Saiyan",
+      "img": "cartas/429.svg",
+      "details": ""
+    },
+    {
+      "id": 430,
+      "year": "30",
+      "yearShow": "Año 762",
+      "title": "Goku contra Vegeta",
+      "description": "Saga Saiyan",
+      "img": "cartas/430.svg",
+      "details": ""
+    },
+    {
+      "id": 431,
+      "year": "31",
+      "yearShow": "Año 762",
+      "title": "Goku contra Dr. Wheelo",
+      "description": "Película",
+      "img": "cartas/431.svg",
+      "details": ""
+    },
+    {
+      "id": 432,
+      "year": "32",
+      "yearShow": "Año 762",
+      "title": "Vegeta contra Dodoria",
+      "description": "Saga Freezer",
+      "img": "cartas/432.svg",
+      "details": ""
+    },
+    {
+      "id": 433,
+      "year": "33",
+      "yearShow": "Año 762",
+      "title": "Vegeta contra Zarbon",
+      "description": "Saga Freezer",
+      "img": "cartas/433.svg",
+      "details": ""
+    },
+    {
+      "id": 434,
+      "year": "34",
+      "yearShow": "Año 762",
+      "title": "Krilin y Gohan contra Guldo",
+      "description": "Saga Freezer",
+      "img": "cartas/434.svg",
+      "details": ""
+    },
+    {
+      "id": 435,
+      "year": "35",
+      "yearShow": "Año 762",
+      "title": "Goku contra Recoome",
+      "description": "Saga Freezer",
+      "img": "cartas/435.svg",
+      "details": ""
+    },
+    {
+      "id": 436,
+      "year": "36",
+      "yearShow": "Año 762",
+      "title": "Goku contra Ginyu",
+      "description": "Saga Freezer",
+      "img": "cartas/436.svg",
+      "details": ""
+    },
+    {
+      "id": 437,
+      "year": "37",
+      "yearShow": "Año 762",
+      "title": "Piccolo contra Freezer",
+      "description": "Saga Freezer",
+      "img": "cartas/437.svg",
+      "details": ""
+    },
+    {
+      "id": 438,
+      "year": "38",
+      "yearShow": "Año 762",
+      "title": "Vegeta contra Freezer",
+      "description": "Saga Freezer",
+      "img": "cartas/438.svg",
+      "details": ""
+    },
+    {
+      "id": 439,
+      "year": "39",
+      "yearShow": "Año 762",
+      "title": "Goku contra Freezer",
+      "description": "Saga Freezer",
+      "img": "cartas/439.svg",
+      "details": ""
+    },
+    {
+      "id": 440,
+      "year": "40",
+      "yearShow": "Año 764",
+      "title": "Trunks contra Freezer",
+      "description": "Saga Androides",
+      "img": "cartas/440.svg",
+      "details": ""
+    },
+    {
+      "id": 441,
+      "year": "41",
+      "yearShow": "Año 767",
+      "title": "Goku contra Cooler",
+      "description": "Película",
+      "img": "cartas/441.svg",
+      "details": ""
+    },
+    {
+      "id": 442,
+      "year": "42",
+      "yearShow": "Año 767",
+      "title": "Vegeta contra A-19",
+      "description": "Saga Androides",
+      "img": "cartas/442.svg",
+      "details": ""
+    },
+    {
+      "id": 443,
+      "year": "43",
+      "yearShow": "Año 767",
+      "title": "Vegeta contra A-18",
+      "description": "Saga Androides",
+      "img": "cartas/443.svg",
+      "details": ""
+    },
+    {
+      "id": 444,
+      "year": "44",
+      "yearShow": "Año 767",
+      "title": "Piccolo contra A-17",
+      "description": "Saga Célula",
+      "img": "cartas/444.svg",
+      "details": ""
+    },
+    {
+      "id": 445,
+      "year": "45",
+      "yearShow": "Año 767",
+      "title": "A-16 contra Célula",
+      "description": "Saga Célula",
+      "img": "cartas/445.svg",
+      "details": ""
+    },
+    {
+      "id": 446,
+      "year": "46",
+      "yearShow": "Año 767",
+      "title": "Vegeta contra Célula perfecto",
+      "description": "Saga Célula",
+      "img": "cartas/446.svg",
+      "details": ""
+    },
+    {
+      "id": 447,
+      "year": "47",
+      "yearShow": "Año 767",
+      "title": "Goku y Vegeta contra Metal Cooler",
+      "description": "Película",
+      "img": "cartas/447.svg",
+      "details": ""
+    },
+    {
+      "id": 448,
+      "year": "47",
+      "yearShow": "Año 767",
+      "title": "Goku contra Broly",
+      "description": "Película",
+      "img": "cartas/448.svg",
+      "details": ""
+    },
+    {
+      "id": 449,
+      "year": "49",
+      "yearShow": "Año 767",
+      "title": "Goku contra Célula",
+      "description": "Juego de Célula",
+      "img": "cartas/449.svg",
+      "details": ""
+    },
+    {
+      "id": 450,
+      "year": "50",
+      "yearShow": "Año 767",
+      "title": "Gohan contra Célula",
+      "description": "Juego de Célula",
+      "img": "cartas/450.svg",
+      "details": ""
+    },
+    {
+      "id": 451,
+      "year": "51",
+      "yearShow": "Año 767",
+      "title": "Goku contra Paikuhan",
+      "description": "Torneo del Más Allá",
+      "img": "cartas/451.svg",
+      "details": ""
+    },
+    {
+      "id": 452,
+      "year": "52",
+      "yearShow": "Año 767",
+      "title": "Gohan contra Bojack",
+      "description": "Película",
+      "img": "cartas/452.svg",
+      "details": ""
+    },
+    {
+      "id": 453,
+      "year": "53",
+      "yearShow": "Año 774",
+      "title": "Gohan contra Broly",
+      "description": "Película",
+      "img": "cartas/453.svg",
+      "details": ""
+    },
+    {
+      "id": 454,
+      "year": "54",
+      "yearShow": "Año 774",
+      "title": "Trunks contra Goten",
+      "description": "25.º Torneo",
+      "img": "cartas/454.svg",
+      "details": ""
+    },
+    {
+      "id": 455,
+      "year": "55",
+      "yearShow": "Año 774",
+      "title": "Videl contra Spopovitch",
+      "description": "25.º Torneo",
+      "img": "cartas/455.svg",
+      "details": ""
+    },
+    {
+      "id": 456,
+      "year": "56",
+      "yearShow": "Año 774",
+      "title": "Goku contra Yakon",
+      "description": "Saga Bu",
+      "img": "cartas/456.svg",
+      "details": ""
+    },
+    {
+      "id": 457,
+      "year": "57",
+      "yearShow": "Año 774",
+      "title": "Gohan contra Dabura",
+      "description": "Saga Bu",
+      "img": "cartas/457.svg",
+      "details": ""
+    },
+    {
+      "id": 458,
+      "year": "58",
+      "yearShow": "Año 774",
+      "title": "Goku contra Majin Vegeta",
+      "description": "Saga Bu",
+      "img": "cartas/458.svg",
+      "details": ""
+    },
+    {
+      "id": 459,
+      "year": "59",
+      "yearShow": "Año 774",
+      "title": "Majin Vegeta contra Bu",
+      "description": "Saga Bu",
+      "img": "cartas/459.svg",
+      "details": ""
+    },
+    {
+      "id": 460,
+      "year": "60",
+      "yearShow": "Año 774",
+      "title": "Goku SSJ3 contra Bu",
+      "description": "Saga Bu",
+      "img": "cartas/460.svg",
+      "details": ""
+    },
+    {
+      "id": 461,
+      "year": "61",
+      "yearShow": "Año 774",
+      "title": "Gogeta contra Janemba",
+      "description": "Película",
+      "img": "cartas/461.svg",
+      "details": ""
+    },
+    {
+      "id": 462,
+      "year": "62",
+      "yearShow": "Año 774",
+      "title": "Gotenks contra Super Bu",
+      "description": "Saga Bu",
+      "img": "cartas/462.svg",
+      "details": ""
+    },
+    {
+      "id": 463,
+      "year": "63",
+      "yearShow": "Año 774",
+      "title": "Gohan contra Super Bu",
+      "description": "Saga Bu",
+      "img": "cartas/463.svg",
+      "details": ""
+    },
+    {
+      "id": 464,
+      "year": "64",
+      "yearShow": "Año 774",
+      "title": "Vegetto contra Super Bu",
+      "description": "Saga Bu",
+      "img": "cartas/464.svg",
+      "details": ""
+    },
+    {
+      "id": 465,
+      "year": "65",
+      "yearShow": "Año 774",
+      "title": "Goku contra Kid Bu",
+      "description": "Saga Bu",
+      "img": "cartas/465.svg",
+      "details": ""
+    },
+    {
+      "id": 466,
+      "year": "66",
+      "yearShow": "Año 774",
+      "title": "Goku contra Hirudegarn",
+      "description": "Película",
+      "img": "cartas/466.svg",
+      "details": ""
+    },
+    {
+      "id": 467,
+      "year": "67",
+      "yearShow": "Año 775",
+      "title": "Goku contra Tamagami 3",
+      "description": "Daima",
+      "img": "cartas/467.svg",
+      "details": ""
+    },
+    {
+      "id": 468,
+      "year": "68",
+      "yearShow": "Año 775",
+      "title": "Vegeta contra Tamagami 2",
+      "description": "Daima",
+      "img": "cartas/468.svg",
+      "details": ""
+    },
+    {
+      "id": 469,
+      "year": "69",
+      "yearShow": "Año 775",
+      "title": "Goku contra Gomah",
+      "description": "Daima",
+      "img": "cartas/469.svg",
+      "details": ""
+    },
+    {
+      "id": 470,
+      "year": "70",
+      "yearShow": "Año 778",
+      "title": "Goku contra Beerus",
+      "description": "Película y Super",
+      "img": "cartas/470.svg",
+      "details": ""
+    },
+    {
+      "id": 471,
+      "year": "71",
+      "yearShow": "Año 779",
+      "title": "Goku contra Freezer dorado",
+      "description": "Película y Super",
+      "img": "cartas/471.svg",
+      "details": ""
+    },
+    {
+      "id": 472,
+      "year": "72",
+      "yearShow": "Año 779",
+      "title": "Vegeta contra Cabba",
+      "description": "Torneo del Universo 6",
+      "img": "cartas/472.svg",
+      "details": ""
+    },
+    {
+      "id": 473,
+      "year": "73",
+      "yearShow": "Año 779",
+      "title": "Goku contra Hit",
+      "description": "Torneo del Universo 6",
+      "img": "cartas/473.svg",
+      "details": ""
+    },
+    {
+      "id": 474,
+      "year": "74",
+      "yearShow": "Año 779",
+      "title": "Goku contra Goku Black",
+      "description": "Saga Trunks del Futuro",
+      "img": "cartas/474.svg",
+      "details": ""
+    },
+    {
+      "id": 475,
+      "year": "75",
+      "yearShow": "Año 779",
+      "title": "Vegetto contra Zamasu",
+      "description": "Saga Trunks del Futuro",
+      "img": "cartas/475.svg",
+      "details": ""
+    },
+    {
+      "id": 476,
+      "year": "76",
+      "yearShow": "Año 780",
+      "title": "Goku contra Kefla",
+      "description": "Torneo del Poder",
+      "img": "cartas/476.svg",
+      "details": ""
+    },
+    {
+      "id": 477,
+      "year": "77",
+      "yearShow": "Año 780",
+      "title": "Vegeta contra Toppo",
+      "description": "Torneo del Poder",
+      "img": "cartas/477.svg",
+      "details": ""
+    },
+    {
+      "id": 478,
+      "year": "78",
+      "yearShow": "Año 780",
+      "title": "Goku contra Jiren",
+      "description": "Torneo del Poder",
+      "img": "cartas/478.svg",
+      "details": ""
+    },
+    {
+      "id": 479,
+      "year": "79",
+      "yearShow": "Año 780",
+      "title": "Gogeta contra Broly",
+      "description": "Película",
+      "img": "cartas/479.svg",
+      "details": ""
+    },
+    {
+      "id": 480,
+      "year": "80",
+      "yearShow": "Año 783",
+      "title": "Gohan contra Gamma 1",
+      "description": "Película",
+      "img": "cartas/480.svg",
+      "details": ""
+    },
+    {
+      "id": 481,
+      "year": "81",
+      "yearShow": "Año 783",
+      "title": "Gohan contra Cell Max",
+      "description": "Película",
+      "img": "cartas/481.svg",
+      "details": ""
+    },
+    {
+      "id": 482,
+      "year": "82",
+      "yearShow": "Año 784",
+      "title": "Goku contra Uub",
+      "description": "28.º Torneo",
+      "img": "cartas/482.svg",
+      "details": ""
+    },
+    {
+      "id": 483,
+      "year": "83",
+      "yearShow": "Año 789",
+      "title": "Goku contra Baby",
+      "description": "GT",
+      "img": "cartas/483.svg",
+      "details": ""
+    },
+    {
+      "id": 484,
+      "year": "84",
+      "yearShow": "Año 790",
+      "title": "Goku contra Super 17",
+      "description": "GT",
+      "img": "cartas/484.svg",
+      "details": ""
+    },
+    {
+      "id": 485,
+      "year": "85",
+      "yearShow": "Año 790",
+      "title": "Goku contra Omega Shenron",
+      "description": "GT",
+      "img": "cartas/485.svg",
+      "details": ""
+    }
+  ]
+}
