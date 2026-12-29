@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.10.1] - 2026-12-29
+
+### Cambiado
+- Icono nuevo de la aplicación, con un reloj de bolsillo y dos cartas sobre los destellos de la baraja: se ve en la pestaña del navegador y al añadir el juego a la pantalla de inicio.
+
 ## [0.10.0] - 2026-12-29
 
 ### Añadido
