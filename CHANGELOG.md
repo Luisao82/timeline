@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.11.0] - 2026-12-29
+
+### Añadido
+- Tema Juegos de mesa: 78 juegos, del senet egipcio a los más modernos, ordenados por su primera edición y con una ilustración propia para cada uno.
+
 ## [0.10.2] - 2026-12-29
 
 ### Cambiado
