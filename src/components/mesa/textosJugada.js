@@ -9,7 +9,7 @@ const textoFallo = ({ carta, nick, robadas }) => {
 const textoAcierto = ({ carta, nick, sinCartas, gana }, terminada, tema) => {
   if (gana) return `${nick} se queda sin cartas y gana.${terminada ? "" : " Los demás siguen jugando."}`;
   if (sinCartas) return `${nick} se queda sin cartas.`;
-  return `${tema.acierto(carta.title, carta.yearShow).replace(/\.$/, "")}.`;
+  return `${tema.acierto(carta.title, carta.yearShow, carta).replace(/\.$/, "")}.`;
 };
 
 export const textoJugada = (jugada, terminada, tema) =>

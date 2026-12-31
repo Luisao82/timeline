@@ -54,15 +54,17 @@ const medidasTitulo = {
   centro: "h-44 w-36 p-2",
 };
 
-const Contenido = ({ titulo, img }) => (
+// tipo: solo en las partidas mezcladas (ver src/temas).
+const Contenido = ({ carta: { title, img, tipo } }) => (
   <>
-    <span className="text-[0.8125rem] font-bold leading-[1.15] alto:text-base alto:leading-tight">{titulo}</span>
-    <span className="mt-1.5 flex min-h-0 w-full flex-1 items-center justify-center overflow-hidden rounded-md bg-amber-900 text-amber-300">
+    <span className="text-[0.8125rem] font-bold leading-[1.15] alto:text-base alto:leading-tight">{title}</span>{" "}
+    <span className="relative mt-1.5 flex min-h-0 w-full flex-1 items-center justify-center overflow-hidden rounded-md bg-amber-900 text-amber-300">
       <Ilustracion
         img={img}
         className="h-full w-full"
         reserva={<Icono nombre="reloj" className="h-8 max-h-full w-8 bajo:h-6 bajo:w-6 apaisado:h-5 apaisado:w-5 alto:h-12 alto:w-12" />}
       />
+      {tipo && <span className="absolute inset-x-0 top-0 bg-amber-950/90 px-1 text-[0.6875rem] font-semibold leading-[1.4] text-amber-100 alto:text-xs">{tipo}</span>}
     </span>
   </>
 );
@@ -70,7 +72,7 @@ const Contenido = ({ titulo, img }) => (
 // Carta de la que solo se ve el título: la del mazo o la seleccionada.
 export const CartaTitulo = ({ carta }) => (
   <div className={`${base} ${medidasTitulo.centro}`}>
-    <Contenido titulo={carta.title} img={carta.img} />
+    <Contenido carta={carta} />
   </div>
 );
 
@@ -85,7 +87,7 @@ export const CartaMano = ({ carta, seleccionada, enAire, onPointerDown, onClick 
       ? "opacity-30"
       : `transition ${seleccionada ? "-translate-y-1.5 ring-4 ring-amber-300 apaisado:-translate-y-0.5" : "hover:-translate-y-1"}`}`}
   >
-    <Contenido titulo={carta.title} img={carta.img} />
+    <Contenido carta={carta} />
     {seleccionada && !enAire && (
       <span className="absolute bottom-1 right-1 flex h-6 w-6 items-center justify-center rounded-full bg-amber-300 text-amber-950">
         <Icono nombre="bien" className="h-4 w-4" />
@@ -98,7 +100,7 @@ export const CartaMano = ({ carta, seleccionada, enAire, onPointerDown, onClick 
 export const CartaFlotante = forwardRef(({ carta, caja }, ref) => (
   <div ref={ref} aria-hidden="true" data-flotante className="pointer-events-none fixed z-50" style={{ left: caja.left, top: caja.top }}>
     <div className={`${base} p-1.5 ring-4 ring-amber-300 alto:p-2`} style={{ width: caja.width, height: caja.height }}>
-      <Contenido titulo={carta.title} img={carta.img} />
+      <Contenido carta={carta} />
     </div>
   </div>
 ));

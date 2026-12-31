@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs';
-import TEMAS, { TEMA_INICIAL, buscarTema } from '.';
+import TEMAS, { TEMAS_MEZCLABLES, TEMA_INICIAL, buscarTema, idMezcla, temasDeMezcla } from '.';
 
 const todas = TEMAS.flatMap((t) => t.cartas);
 
@@ -36,4 +36,21 @@ test('las batallas solo comparten puesto cuando no hay un orden claro', () => {
   const { cartas } = buscarTema('batallas');
   const repetidas = cartas.filter((c) => cartas.some((o) => o !== c && o.year === c.year)).map((c) => c.id);
   expect(repetidas).toEqual([447, 448]); // Metal Cooler y Broly
+});
+
+test('una mezcla junta las cartas de sus temas y cada una conserva su tipo y su frase', () => {
+  const mezcla = buscarTema(idMezcla(['series', 'cine']));
+  const cine = buscarTema('cine').cartas;
+  const series = buscarTema('series').cartas;
+  expect(mezcla.cartas).toHaveLength(cine.length + series.length);
+  expect(mezcla.cartas.filter((c) => c.tipo === 'Película').map((c) => c.id)).toEqual(cine.map((c) => c.id));
+  expect(mezcla.acierto('X', '1990', series[0])).toBe(buscarTema('series').acierto('X', '1990'));
+  expect(cine[0].tipo).toBeUndefined();
+  expect(buscarTema(idMezcla(['cine', 'series']))).toBe(mezcla);
+});
+
+test('en las mezclas no entran los temas por orden, los desconocidos ni un tema solo', () => {
+  expect(TEMAS_MEZCLABLES.map((t) => t.id)).toEqual(TEMAS.filter((t) => t.id !== 'batallas').map((t) => t.id));
+  expect(temasDeMezcla(idMezcla(['cine', 'batallas', 'nada']))).toEqual(['cine']);
+  expect(buscarTema(idMezcla(['cine'])).id).toBe(TEMA_INICIAL);
 });
