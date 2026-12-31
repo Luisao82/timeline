@@ -49,7 +49,7 @@ const Mesa = () => {
 
   return (
     <div className="pantalla flex gap-4">
-      <main className="flex min-w-0 flex-1 flex-col gap-1.5 alto:gap-3">
+      <main className="flex min-w-0 flex-1 flex-col gap-1.5 alto:gap-3 raso:gap-1">
         <Cabecera onJugadores={() => setAbierto("jugadores")} onMenu={() => setAbierto("menu")} />
         <CartasMesa jugada={jugada} onJugada={alJugar} />
         <div className="flex flex-col gap-1.5 apaisado:flex-row-reverse apaisado:items-stretch alto:flex-row-reverse alto:gap-4">
