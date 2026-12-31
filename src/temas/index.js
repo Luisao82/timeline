@@ -11,6 +11,7 @@ import juegos from "../assets/juegos.json";
 Temas del juego. Para añadir uno: crea su JSON en src/assets con el mismo formato, con ids que no
 use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600, las cofradías del 601 al 645, las series del 701 al 800 y los juegos de mesa del 801 al 878), y añade aquí su ficha.
 Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder robar.
+  tipo: qué es cada carta, en singular. Se ve en las partidas mezcladas; sin tipo, el tema no se puede mezclar.
   fecha: qué significa el año de las cartas.
   regla: aclaración sobre ese año, si hace falta.
   porOrden: true si year es el puesto en la historia y no un año; yearShow lleva entonces el año que se ve.
@@ -19,6 +20,7 @@ Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder
 const TEMAS = [
   {
     id: "inventos",
+    tipo: "Invento",
     nombre: "Inventos y descubrimientos",
     descripcion: "De la rueda al teléfono móvil.",
     fecha: "Año del invento",
@@ -29,6 +31,7 @@ const TEMAS = [
   },
   {
     id: "cine",
+    tipo: "Película",
     nombre: "Cine",
     descripcion: "Películas y su año de estreno original.",
     fecha: "Año de estreno original",
@@ -39,6 +42,7 @@ const TEMAS = [
   },
   {
     id: "videojuegos",
+    tipo: "Videojuego",
     nombre: "Videojuegos",
     descripcion: "De las recreativas y el Spectrum a hoy.",
     fecha: "Año del primer lanzamiento",
@@ -60,6 +64,7 @@ const TEMAS = [
   },
   {
     id: "clasicos",
+    tipo: "Libro",
     nombre: "Monstruos y aventuras",
     descripcion: "Los grandes clásicos, de Don Quijote a Cthulhu.",
     fecha: "Año de publicación",
@@ -70,6 +75,7 @@ const TEMAS = [
   },
   {
     id: "cofradias",
+    tipo: "Cofradía",
     nombre: "Cofradías de Sevilla",
     descripcion: "Los nazarenos de cada hermandad, con sus colores.",
     fecha: "Año de fundación",
@@ -80,6 +86,7 @@ const TEMAS = [
   },
   {
     id: "series",
+    tipo: "Serie",
     nombre: "Series y dibujos",
     descripcion: "De Bonanza y Los Picapiedra a Miércoles.",
     fecha: "Año de estreno original",
@@ -90,6 +97,7 @@ const TEMAS = [
   },
   {
     id: "juegos",
+    tipo: "Juego de mesa",
     nombre: "Juegos de mesa",
     descripcion: "Del antiguo Egipto a los juegos de hoy.",
     fecha: "Año de la primera edición",
@@ -102,7 +110,47 @@ const TEMAS = [
 
 export const TEMA_INICIAL = TEMAS[0].id;
 
-// Ficha del tema, o la del inicial si no existe.
-export const buscarTema = (id) => TEMAS.find((tema) => tema.id === id) ?? TEMAS[0];
+/*
+Mezcla de varios temas en una partida. Su id lleva dentro los temas: "mezcla:cine,series".
+Los temas porOrden quedan fuera: su year no es un año y no se puede comparar con los demás.
+*/
+const PREFIJO = "mezcla:";
+export const MINIMO_MEZCLA = 2;
+export const TEMAS_MEZCLABLES = TEMAS.filter((tema) => tema.tipo && !tema.porOrden);
+
+export const idMezcla = (ids) => PREFIJO + ids.join(",");
+
+// Ids de los temas de una mezcla, sin los que no valgan. Vacío si no es una mezcla.
+export const temasDeMezcla = (id) => {
+  if (!id?.startsWith(PREFIJO)) return [];
+  const ids = id.slice(PREFIJO.length).split(",");
+  return TEMAS_MEZCLABLES.map((tema) => tema.id).filter((t) => ids.includes(t));
+};
+
+const crearMezcla = (ids) => {
+  const temas = TEMAS_MEZCLABLES.filter((tema) => ids.includes(tema.id));
+  const temaDeCarta = new Map(temas.flatMap((tema) => tema.cartas.map((carta) => [carta.id, tema])));
+  return {
+    id: idMezcla(ids),
+    nombre: "Mezcla",
+    fecha: "Año de cada carta",
+    regla: `Qué año cuenta en cada una: ${temas.map((tema) => `${tema.nombre}, ${tema.fecha.toLowerCase()}`).join("; ")}.`,
+    acierto: (titulo, anio, carta) => temaDeCarta.get(carta.id).acierto(titulo, anio),
+    // Cada carta dice qué es: hay títulos que podrían ser de varios temas.
+    cartas: temas.flatMap((tema) => tema.cartas.map((carta) => ({ ...carta, tipo: tema.tipo }))),
+  };
+};
+
+let ultimaMezcla = null; // Se consulta en cada render: así no se rehace la lista de cartas.
+
+// Ficha del tema o de la mezcla, o la del tema inicial si no existe.
+export const buscarTema = (id) => {
+  const ids = temasDeMezcla(id);
+  if (ids.length >= MINIMO_MEZCLA) {
+    if (ultimaMezcla?.id !== idMezcla(ids)) ultimaMezcla = crearMezcla(ids);
+    return ultimaMezcla;
+  }
+  return TEMAS.find((tema) => tema.id === id) ?? TEMAS[0];
+};
 
 export default TEMAS;

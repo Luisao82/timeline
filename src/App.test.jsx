@@ -177,3 +177,34 @@ test('el tema Videojuegos reparte solo juegos y explica que cuenta la primera ve
   fireEvent.click(screen.getByRole('button', { name: 'Menú' }));
   expect(screen.getByRole('dialog')).toHaveTextContent('primera versión que salió');
 });
+
+test('se pueden mezclar varios temas, y al volver a elegir siguen marcados', () => {
+  const { unmount } = render(<App />);
+  elegirJugadores(1);
+  escribirNick(1, 'Ana');
+  pulsarSeguir();
+  fireEvent.click(screen.getByRole('button', { name: 'Mezclar varios temas' }));
+  expect(screen.queryByRole('checkbox', { name: /Batallas/ })).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('checkbox', { name: /^Cine/ }));
+  expect(screen.getByRole('button', { name: 'Marca al menos 2 temas' })).toBeDisabled();
+  fireEvent.click(screen.getByRole('checkbox', { name: /^Videojuegos/ }));
+  fireEvent.click(screen.getByRole('button', { name: `Jugar con ${cine.cartas.length + videojuegos.cartas.length} cartas` }));
+
+  expect(window.location.pathname).toBe('/Partida');
+  const s = usePartidaStore.getState();
+  const mano = usePlayersStore.getState().players[0].cards;
+  const ids = [...s.mazo, ...s.mesa, ...mano].map((c) => c.id).sort((a, b) => a - b);
+  expect(ids).toEqual([...cine.cartas, ...videojuegos.cartas].map((c) => c.id));
+  expect(screen.getByRole('button', { name: `${mano[0].title} ${mano[0].tipo}` })).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Menú' }));
+  expect(screen.getByRole('dialog')).toHaveTextContent('Cine, año de estreno original; Videojuegos, año del primer lanzamiento.');
+  unmount();
+
+  irA('/');
+  render(<App />);
+  elegirJugadores(1);
+  escribirNick(1, 'Ana');
+  pulsarSeguir();
+  fireEvent.click(screen.getByRole('button', { name: 'Mezclar varios temas' }));
+  expect(screen.getAllByRole('checkbox', { checked: true })).toHaveLength(2);
+});

@@ -1,7 +1,9 @@
 import { useRef, useState } from "react";
-import TEMAS from "../../temas";
+import usePartidaStore from "../../store/partida";
+import TEMAS, { temasDeMezcla } from "../../temas";
 import Boton from "../ui/Boton";
 import Pantalla from "../ui/Pantalla";
+import MezclarTemas from "./MezclarTemas";
 
 const POR_PAGINA = 4;
 const PAGINAS = Array.from({ length: Math.ceil(TEMAS.length / POR_PAGINA) }, (_, i) =>
@@ -16,11 +18,14 @@ const Flecha = ({ sentido, ...props }) => (
   </Boton>
 );
 
-/* onElegir recibe el id del tema y empieza la partida.
+/* onElegir recibe el id del tema, o el de una mezcla de varios, y empieza la partida.
    En el móvil los temas van en páginas que se pasan con el dedo; en pantallas grandes se ven todos. */
 const ElegirTema = ({ onElegir, onVolver }) => {
   const tira = useRef(null);
   const [pagina, setPagina] = useState(0);
+  const [mezclando, setMezclando] = useState(false);
+  // Si se acaba de jugar a una mezcla, sus temas salen ya marcados.
+  const [mezcla, setMezcla] = useState(() => temasDeMezcla(usePartidaStore.getState().tema));
 
   const alDesplazar = ({ currentTarget: t }) => {
     if (t.clientWidth) setPagina(Math.round(t.scrollLeft / t.clientWidth));
@@ -30,6 +35,20 @@ const ElegirTema = ({ onElegir, onVolver }) => {
     const suave = !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     tira.current.scrollTo?.({ left: n * tira.current.clientWidth, behavior: suave ? "smooth" : "auto" });
   };
+
+  if (mezclando) {
+    return (
+      <MezclarTemas
+        elegidos={mezcla}
+        onCambiar={setMezcla}
+        onJugar={onElegir}
+        onVolver={() => {
+          setPagina(0);
+          setMezclando(false);
+        }}
+      />
+    );
+  }
 
   return (
     <Pantalla titulo="¿A qué jugamos?" amplia>
@@ -68,10 +87,13 @@ const ElegirTema = ({ onElegir, onVolver }) => {
           </ul>
         ))}
       </div>
-      <div className="flex w-full items-center justify-between gap-3 px-1.5 md:justify-center apaisado:justify-between">
-        <Boton variante="secundario" onClick={onVolver}>Atrás</Boton>
+      <div className="flex w-full flex-wrap items-center justify-between gap-3 px-1.5 bajo:gap-1.5 md:justify-center apaisado:flex-nowrap apaisado:justify-between">
+        <Boton onClick={() => setMezclando(true)} aria-label="Mezclar varios temas" className="w-full bajo:order-1 bajo:w-auto bajo:!px-3 md:order-1 md:w-auto apaisado:order-1 apaisado:w-auto">
+          <span>Mezclar<span className="bajo:hidden"> varios temas</span></span>
+        </Boton>
+        <Boton variante="secundario" onClick={onVolver} className="bajo:!px-3">Atrás</Boton>
         {PAGINAS.length > 1 && (
-          <div className="flex items-center gap-3 md:hidden apaisado:flex">
+          <div className="flex items-center gap-3 bajo:order-2 bajo:gap-1.5 md:hidden apaisado:order-2 apaisado:flex">
             <Flecha sentido="atras" aria-label="Temas anteriores" disabled={pagina === 0} onClick={() => irA(pagina - 1)} />
             <span role="img" aria-label={`Página ${pagina + 1} de ${PAGINAS.length}`} className="flex gap-2">
               {PAGINAS.map((temas, i) => (

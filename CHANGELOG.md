@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.13.0] - 2026-12-31
+
+### Añadido
+- Partidas mezcladas: «Mezclar varios temas» deja marcar dos o más y jugar con todas sus cartas juntas. Cada carta dice si es película, serie, videojuego… Las Batallas de Dragon Ball no se mezclan, porque no van por año.
+
 ## [0.12.0] - 2026-12-29
 
 ### Cambiado
