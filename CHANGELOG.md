@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.15.1] - 2026-12-31
+
+### Cambiado
+- Ilustración nueva para «Alien, el octavo pasajero»: un bicho que sale del pecho de un astronauta, en lugar del gato.
+
 ## [0.15.0] - 2026-12-31
 
 ### Añadido
