@@ -26,7 +26,12 @@ export const esPosicionValida = (mesa, index, year) => {
   return izquierda <= anio && anio <= derecha;
 };
 
-const copiaCartas = (tema) => buscarTema(tema).cartas.map((carta) => ({ ...carta }));
+// Copias de las cartas de una partida: todas las del tema o, en una mezcla, las mismas de cada uno, al azar.
+const cartasDePartida = (id) => {
+  const { cartas, grupos, porTema } = buscarTema(id);
+  const elegidas = grupos ? grupos.flatMap((grupo) => barajar(grupo).slice(0, porTema)) : cartas;
+  return elegidas.map((carta) => ({ ...carta }));
+};
 const esCartaVacia = (carta) => carta === undefined || carta === null;
 
 const usePartidaStore = create((set, get) => ({
@@ -54,10 +59,10 @@ const usePartidaStore = create((set, get) => ({
   setCardsSteal: (nCards) => set({ cardsSteals: Number(nCards) }),
 
   /*
-  Llena el mazo con todas las cartas del tema, barajadas. Crea copias: no toca el JSON importado.
+  Llena el mazo con las cartas de la partida, barajadas. Crea copias: no toca el JSON importado.
   Si se llama de nuevo, sustituye el mazo (no lo duplica).
   */
-  getCards: () => set({ mazo: barajar(copiaCartas(get().tema)) }),
+  getCards: () => set({ mazo: barajar(cartasDePartida(get().tema)) }),
 
   /*
   Barajar las cartas del mazo (nueva copia)

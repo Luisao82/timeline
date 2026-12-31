@@ -11,7 +11,7 @@ const Deck = () => {
       <p className="shrink-0 font-lilita text-base text-amber-300 alto:text-xl">Mazo · {mazo.length}</p>
       {card ? (
         <>
-          <p className="min-w-0 flex-1 leading-tight bajo:text-xs bajo:leading-tight apaisado:text-xs apaisado:leading-tight alto:hidden">Siguiente: <strong>{card.title}</strong>{card.tipo && ` (${card.tipo.toLowerCase()})`}</p>
+          <p className="min-w-0 flex-1 leading-tight bajo:text-xs bajo:leading-tight apaisado:text-xs apaisado:leading-tight raso:text-[0.6875rem] raso:leading-tight alto:hidden">Siguiente: <strong>{card.title}</strong>{card.tipo && ` (${card.tipo.toLowerCase()})`}</p>
           <div className="hidden alto:block"><CartaTitulo carta={card} /></div>
         </>
       ) : (

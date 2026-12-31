@@ -188,13 +188,21 @@ test('se pueden mezclar varios temas, y al volver a elegir siguen marcados', () 
   fireEvent.click(screen.getByRole('checkbox', { name: /^Cine/ }));
   expect(screen.getByRole('button', { name: 'Marca al menos 2 temas' })).toBeDisabled();
   fireEvent.click(screen.getByRole('checkbox', { name: /^Videojuegos/ }));
-  fireEvent.click(screen.getByRole('button', { name: `Jugar con ${cine.cartas.length + videojuegos.cartas.length} cartas` }));
+  fireEvent.click(screen.getByRole('button', { name: `Jugar con ${cine.cartas.length * 2} cartas` }));
 
   expect(window.location.pathname).toBe('/Partida');
   const s = usePartidaStore.getState();
   const mano = usePlayersStore.getState().players[0].cards;
-  const ids = [...s.mazo, ...s.mesa, ...mano].map((c) => c.id).sort((a, b) => a - b);
-  expect(ids).toEqual([...cine.cartas, ...videojuegos.cartas].map((c) => c.id));
+  const cartas = [...s.mazo, ...s.mesa, ...mano];
+  const deTema = (tema) => cartas.filter((c) => tema.cartas.some((t) => t.id === c.id));
+  expect(new Set(cartas.map((c) => c.id)).size).toBe(cine.cartas.length * 2);
+  expect(deTema(cine)).toHaveLength(cine.cartas.length);
+  expect(deTema(videojuegos)).toHaveLength(cine.cartas.length);
+  // Otra partida saca otros videojuegos (que coincidan los 57 de 200 es imposible en la práctica).
+  const antes = deTema(videojuegos).map((c) => c.id);
+  s.getCards();
+  expect(usePartidaStore.getState().mazo).toHaveLength(cine.cartas.length * 2);
+  expect(usePartidaStore.getState().mazo.filter((c) => c.tipo === 'Videojuego').every((c) => antes.includes(c.id))).toBe(false);
   expect(screen.getByRole('button', { name: `${mano[0].title} ${mano[0].tipo}` })).toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: 'Menú' }));
   expect(screen.getByRole('dialog')).toHaveTextContent('Cine, año de estreno original; Videojuegos, año del primer lanzamiento.');

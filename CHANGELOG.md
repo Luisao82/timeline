@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.14.0] - 2026-12-31
+
+### Cambiado
+- Mezclas equilibradas: cada tema pone el mismo número de cartas, tantas como tenga el más pequeño, elegidas al azar en cada partida.
+
 ## [0.13.1] - 2026-12-31
 
 ### Corregido

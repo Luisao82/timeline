@@ -127,6 +127,10 @@ export const temasDeMezcla = (id) => {
   return TEMAS_MEZCLABLES.map((tema) => tema.id).filter((t) => ids.includes(t));
 };
 
+// Cartas que pone cada tema en una mezcla: tantas como tenga el más pequeño, para que ninguno domine.
+export const cartasPorTema = (ids) =>
+  Math.min(...TEMAS_MEZCLABLES.filter((tema) => ids.includes(tema.id)).map((tema) => tema.cartas.length));
+
 const crearMezcla = (ids) => {
   const temas = TEMAS_MEZCLABLES.filter((tema) => ids.includes(tema.id));
   const temaDeCarta = new Map(temas.flatMap((tema) => tema.cartas.map((carta) => [carta.id, tema])));
@@ -137,7 +141,9 @@ const crearMezcla = (ids) => {
     regla: `Qué año cuenta en cada una: ${temas.map((tema) => `${tema.nombre}, ${tema.fecha.toLowerCase()}`).join("; ")}.`,
     acierto: (titulo, anio, carta) => temaDeCarta.get(carta.id).acierto(titulo, anio),
     // Cada carta dice qué es: hay títulos que podrían ser de varios temas.
-    cartas: temas.flatMap((tema) => tema.cartas.map((carta) => ({ ...carta, tipo: tema.tipo }))),
+    // En cada partida salen porTema cartas de cada grupo, al azar (ver cartasDePartida en store/partida).
+    grupos: temas.map((tema) => tema.cartas.map((carta) => ({ ...carta, tipo: tema.tipo }))),
+    porTema: cartasPorTema(ids),
   };
 };
 
