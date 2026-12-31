@@ -512,6 +512,1410 @@
       "description": "Dirigida por Roberto Benigni",
       "img": "cartas/157.svg",
       "details": ""
+    },
+    {
+      "id": 901,
+      "year": "1920",
+      "yearShow": "1920",
+      "title": "El gabinete del doctor Caligari",
+      "description": "Dirigida por Robert Wiene",
+      "img": "cartas/901.svg",
+      "details": ""
+    },
+    {
+      "id": 902,
+      "year": "1921",
+      "yearShow": "1921",
+      "title": "El chico",
+      "description": "Dirigida por Charles Chaplin",
+      "img": "cartas/902.svg",
+      "details": ""
+    },
+    {
+      "id": 903,
+      "year": "1925",
+      "yearShow": "1925",
+      "title": "La quimera del oro",
+      "description": "Dirigida por Charles Chaplin",
+      "img": "cartas/903.svg",
+      "details": ""
+    },
+    {
+      "id": 904,
+      "year": "1929",
+      "yearShow": "1929",
+      "title": "Un perro andaluz",
+      "description": "Dirigida por Luis Buñuel",
+      "img": "cartas/904.svg",
+      "details": ""
+    },
+    {
+      "id": 905,
+      "year": "1931",
+      "yearShow": "1931",
+      "title": "Luces de la ciudad",
+      "description": "Dirigida por Charles Chaplin",
+      "img": "cartas/905.svg",
+      "details": ""
+    },
+    {
+      "id": 906,
+      "year": "1940",
+      "yearShow": "1940",
+      "title": "Pinocho",
+      "description": "Dirigida por Ben Sharpsteen y Hamilton Luske",
+      "img": "cartas/906.svg",
+      "details": ""
+    },
+    {
+      "id": 907,
+      "year": "1940",
+      "yearShow": "1940",
+      "title": "Fantasía",
+      "description": "Dirigida por varios directores de Disney",
+      "img": "cartas/907.svg",
+      "details": ""
+    },
+    {
+      "id": 908,
+      "year": "1940",
+      "yearShow": "1940",
+      "title": "El gran dictador",
+      "description": "Dirigida por Charles Chaplin",
+      "img": "cartas/908.svg",
+      "details": ""
+    },
+    {
+      "id": 909,
+      "year": "1941",
+      "yearShow": "1941",
+      "title": "El halcón maltés",
+      "description": "Dirigida por John Huston",
+      "img": "cartas/909.svg",
+      "details": ""
+    },
+    {
+      "id": 910,
+      "year": "1941",
+      "yearShow": "1941",
+      "title": "Dumbo",
+      "description": "Dirigida por Ben Sharpsteen",
+      "img": "cartas/910.svg",
+      "details": ""
+    },
+    {
+      "id": 911,
+      "year": "1942",
+      "yearShow": "1942",
+      "title": "Bambi",
+      "description": "Dirigida por David D. Hand",
+      "img": "cartas/911.svg",
+      "details": ""
+    },
+    {
+      "id": 912,
+      "year": "1946",
+      "yearShow": "1946",
+      "title": "¡Qué bello es vivir!",
+      "description": "Dirigida por Frank Capra",
+      "img": "cartas/912.svg",
+      "details": ""
+    },
+    {
+      "id": 913,
+      "year": "1946",
+      "yearShow": "1946",
+      "title": "Gilda",
+      "description": "Dirigida por Charles Vidor",
+      "img": "cartas/913.svg",
+      "details": ""
+    },
+    {
+      "id": 914,
+      "year": "1948",
+      "yearShow": "1948",
+      "title": "Ladrón de bicicletas",
+      "description": "Dirigida por Vittorio De Sica",
+      "img": "cartas/914.svg",
+      "details": ""
+    },
+    {
+      "id": 915,
+      "year": "1949",
+      "yearShow": "1949",
+      "title": "El tercer hombre",
+      "description": "Dirigida por Carol Reed",
+      "img": "cartas/915.svg",
+      "details": ""
+    },
+    {
+      "id": 916,
+      "year": "1950",
+      "yearShow": "1950",
+      "title": "La Cenicienta",
+      "description": "Dirigida por Clyde Geronimi, Wilfred Jackson y Hamilton Luske",
+      "img": "cartas/916.svg",
+      "details": ""
+    },
+    {
+      "id": 917,
+      "year": "1952",
+      "yearShow": "1952",
+      "title": "Solo ante el peligro",
+      "description": "Dirigida por Fred Zinnemann",
+      "img": "cartas/917.svg",
+      "details": ""
+    },
+    {
+      "id": 918,
+      "year": "1953",
+      "yearShow": "1953",
+      "title": "La guerra de los mundos",
+      "description": "Dirigida por Byron Haskin",
+      "img": "cartas/918.svg",
+      "details": ""
+    },
+    {
+      "id": 919,
+      "year": "1953",
+      "yearShow": "1953",
+      "title": "Vacaciones en Roma",
+      "description": "Dirigida por William Wyler",
+      "img": "cartas/919.svg",
+      "details": ""
+    },
+    {
+      "id": 920,
+      "year": "1954",
+      "yearShow": "1954",
+      "title": "Los siete samuráis",
+      "description": "Dirigida por Akira Kurosawa",
+      "img": "cartas/920.svg",
+      "details": ""
+    },
+    {
+      "id": 921,
+      "year": "1955",
+      "yearShow": "1955",
+      "title": "Marcelino, pan y vino",
+      "description": "Dirigida por Ladislao Vajda",
+      "img": "cartas/921.svg",
+      "details": ""
+    },
+    {
+      "id": 922,
+      "year": "1955",
+      "yearShow": "1955",
+      "title": "La dama y el vagabundo",
+      "description": "Dirigida por Clyde Geronimi, Wilfred Jackson y Hamilton Luske",
+      "img": "cartas/922.svg",
+      "details": ""
+    },
+    {
+      "id": 923,
+      "year": "1955",
+      "yearShow": "1955",
+      "title": "Rebelde sin causa",
+      "description": "Dirigida por Nicholas Ray",
+      "img": "cartas/923.svg",
+      "details": ""
+    },
+    {
+      "id": 924,
+      "year": "1956",
+      "yearShow": "1956",
+      "title": "Los diez mandamientos",
+      "description": "Dirigida por Cecil B. DeMille",
+      "img": "cartas/924.svg",
+      "details": ""
+    },
+    {
+      "id": 925,
+      "year": "1956",
+      "yearShow": "1956",
+      "title": "Centauros del desierto",
+      "description": "Dirigida por John Ford",
+      "img": "cartas/925.svg",
+      "details": ""
+    },
+    {
+      "id": 926,
+      "year": "1957",
+      "yearShow": "1957",
+      "title": "El puente sobre el río Kwai",
+      "description": "Dirigida por David Lean",
+      "img": "cartas/926.svg",
+      "details": ""
+    },
+    {
+      "id": 927,
+      "year": "1957",
+      "yearShow": "1957",
+      "title": "Doce hombres sin piedad",
+      "description": "Dirigida por Sidney Lumet",
+      "img": "cartas/927.svg",
+      "details": ""
+    },
+    {
+      "id": 928,
+      "year": "1958",
+      "yearShow": "1958",
+      "title": "Vértigo",
+      "description": "Dirigida por Alfred Hitchcock",
+      "img": "cartas/928.svg",
+      "details": ""
+    },
+    {
+      "id": 929,
+      "year": "1959",
+      "yearShow": "1959",
+      "title": "La bella durmiente",
+      "description": "Dirigida por Clyde Geronimi",
+      "img": "cartas/929.svg",
+      "details": ""
+    },
+    {
+      "id": 930,
+      "year": "1960",
+      "yearShow": "1960",
+      "title": "La dolce vita",
+      "description": "Dirigida por Federico Fellini",
+      "img": "cartas/930.svg",
+      "details": ""
+    },
+    {
+      "id": 931,
+      "year": "1961",
+      "yearShow": "1961",
+      "title": "West Side Story",
+      "description": "Dirigida por Robert Wise y Jerome Robbins",
+      "img": "cartas/931.svg",
+      "details": ""
+    },
+    {
+      "id": 932,
+      "year": "1961",
+      "yearShow": "1961",
+      "title": "101 dálmatas",
+      "description": "Dirigida por Clyde Geronimi, Hamilton Luske y Wolfgang Reitherman",
+      "img": "cartas/932.svg",
+      "details": ""
+    },
+    {
+      "id": 933,
+      "year": "1962",
+      "yearShow": "1962",
+      "title": "Lawrence de Arabia",
+      "description": "Dirigida por David Lean",
+      "img": "cartas/933.svg",
+      "details": ""
+    },
+    {
+      "id": 934,
+      "year": "1962",
+      "yearShow": "1962",
+      "title": "Agente 007 contra el Dr. No",
+      "description": "Dirigida por Terence Young",
+      "img": "cartas/934.svg",
+      "details": ""
+    },
+    {
+      "id": 935,
+      "year": "1962",
+      "yearShow": "1962",
+      "title": "Matar a un ruiseñor",
+      "description": "Dirigida por Robert Mulligan",
+      "img": "cartas/935.svg",
+      "details": ""
+    },
+    {
+      "id": 936,
+      "year": "1963",
+      "yearShow": "1963",
+      "title": "Los pájaros",
+      "description": "Dirigida por Alfred Hitchcock",
+      "img": "cartas/936.svg",
+      "details": ""
+    },
+    {
+      "id": 937,
+      "year": "1963",
+      "yearShow": "1963",
+      "title": "El verdugo",
+      "description": "Dirigida por Luis García Berlanga",
+      "img": "cartas/937.svg",
+      "details": ""
+    },
+    {
+      "id": 938,
+      "year": "1963",
+      "yearShow": "1963",
+      "title": "La gran evasión",
+      "description": "Dirigida por John Sturges",
+      "img": "cartas/938.svg",
+      "details": ""
+    },
+    {
+      "id": 939,
+      "year": "1964",
+      "yearShow": "1964",
+      "title": "Por un puñado de dólares",
+      "description": "Dirigida por Sergio Leone",
+      "img": "cartas/939.svg",
+      "details": ""
+    },
+    {
+      "id": 940,
+      "year": "1965",
+      "yearShow": "1965",
+      "title": "Doctor Zhivago",
+      "description": "Dirigida por David Lean",
+      "img": "cartas/940.svg",
+      "details": ""
+    },
+    {
+      "id": 941,
+      "year": "1967",
+      "yearShow": "1967",
+      "title": "El graduado",
+      "description": "Dirigida por Mike Nichols",
+      "img": "cartas/941.svg",
+      "details": ""
+    },
+    {
+      "id": 942,
+      "year": "1968",
+      "yearShow": "1968",
+      "title": "El planeta de los simios",
+      "description": "Dirigida por Franklin J. Schaffner",
+      "img": "cartas/942.svg",
+      "details": ""
+    },
+    {
+      "id": 943,
+      "year": "1968",
+      "yearShow": "1968",
+      "title": "La semilla del diablo",
+      "description": "Dirigida por Roman Polanski",
+      "img": "cartas/943.svg",
+      "details": ""
+    },
+    {
+      "id": 944,
+      "year": "1969",
+      "yearShow": "1969",
+      "title": "Dos hombres y un destino",
+      "description": "Dirigida por George Roy Hill",
+      "img": "cartas/944.svg",
+      "details": ""
+    },
+    {
+      "id": 945,
+      "year": "1970",
+      "yearShow": "1970",
+      "title": "Los aristogatos",
+      "description": "Dirigida por Wolfgang Reitherman",
+      "img": "cartas/945.svg",
+      "details": ""
+    },
+    {
+      "id": 946,
+      "year": "1971",
+      "yearShow": "1971",
+      "title": "Un mundo de fantasía",
+      "description": "Dirigida por Mel Stuart",
+      "img": "cartas/946.svg",
+      "details": ""
+    },
+    {
+      "id": 947,
+      "year": "1971",
+      "yearShow": "1971",
+      "title": "La naranja mecánica",
+      "description": "Dirigida por Stanley Kubrick",
+      "img": "cartas/947.svg",
+      "details": ""
+    },
+    {
+      "id": 948,
+      "year": "1972",
+      "yearShow": "1972",
+      "title": "Cabaret",
+      "description": "Dirigida por Bob Fosse",
+      "img": "cartas/948.svg",
+      "details": ""
+    },
+    {
+      "id": 949,
+      "year": "1973",
+      "yearShow": "1973",
+      "title": "El golpe",
+      "description": "Dirigida por George Roy Hill",
+      "img": "cartas/949.svg",
+      "details": ""
+    },
+    {
+      "id": 950,
+      "year": "1974",
+      "yearShow": "1974",
+      "title": "La matanza de Texas",
+      "description": "Dirigida por Tobe Hooper",
+      "img": "cartas/950.svg",
+      "details": ""
+    },
+    {
+      "id": 951,
+      "year": "1974",
+      "yearShow": "1974",
+      "title": "El jovencito Frankenstein",
+      "description": "Dirigida por Mel Brooks",
+      "img": "cartas/951.svg",
+      "details": ""
+    },
+    {
+      "id": 952,
+      "year": "1975",
+      "yearShow": "1975",
+      "title": "Alguien voló sobre el nido del cuco",
+      "description": "Dirigida por Miloš Forman",
+      "img": "cartas/952.svg",
+      "details": ""
+    },
+    {
+      "id": 953,
+      "year": "1976",
+      "yearShow": "1976",
+      "title": "Taxi Driver",
+      "description": "Dirigida por Martin Scorsese",
+      "img": "cartas/953.svg",
+      "details": ""
+    },
+    {
+      "id": 954,
+      "year": "1977",
+      "yearShow": "1977",
+      "title": "Fiebre del sábado noche",
+      "description": "Dirigida por John Badham",
+      "img": "cartas/954.svg",
+      "details": ""
+    },
+    {
+      "id": 955,
+      "year": "1977",
+      "yearShow": "1977",
+      "title": "Encuentros en la tercera fase",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/955.svg",
+      "details": ""
+    },
+    {
+      "id": 956,
+      "year": "1978",
+      "yearShow": "1978",
+      "title": "Superman",
+      "description": "Dirigida por Richard Donner",
+      "img": "cartas/956.svg",
+      "details": ""
+    },
+    {
+      "id": 957,
+      "year": "1978",
+      "yearShow": "1978",
+      "title": "La noche de Halloween",
+      "description": "Dirigida por John Carpenter",
+      "img": "cartas/957.svg",
+      "details": ""
+    },
+    {
+      "id": 958,
+      "year": "1979",
+      "yearShow": "1979",
+      "title": "Apocalypse Now",
+      "description": "Dirigida por Francis Ford Coppola",
+      "img": "cartas/958.svg",
+      "details": ""
+    },
+    {
+      "id": 959,
+      "year": "1979",
+      "yearShow": "1979",
+      "title": "La vida de Brian",
+      "description": "Dirigida por Terry Jones",
+      "img": "cartas/959.svg",
+      "details": ""
+    },
+    {
+      "id": 960,
+      "year": "1980",
+      "yearShow": "1980",
+      "title": "El imperio contraataca",
+      "description": "Dirigida por Irvin Kershner",
+      "img": "cartas/960.svg",
+      "details": ""
+    },
+    {
+      "id": 961,
+      "year": "1980",
+      "yearShow": "1980",
+      "title": "Aterriza como puedas",
+      "description": "Dirigida por Jim Abrahams, David Zucker y Jerry Zucker",
+      "img": "cartas/961.svg",
+      "details": ""
+    },
+    {
+      "id": 962,
+      "year": "1981",
+      "yearShow": "1981",
+      "title": "Carros de fuego",
+      "description": "Dirigida por Hugh Hudson",
+      "img": "cartas/962.svg",
+      "details": ""
+    },
+    {
+      "id": 963,
+      "year": "1982",
+      "yearShow": "1982",
+      "title": "Blade Runner",
+      "description": "Dirigida por Ridley Scott",
+      "img": "cartas/963.svg",
+      "details": ""
+    },
+    {
+      "id": 964,
+      "year": "1982",
+      "yearShow": "1982",
+      "title": "La cosa",
+      "description": "Dirigida por John Carpenter",
+      "img": "cartas/964.svg",
+      "details": ""
+    },
+    {
+      "id": 965,
+      "year": "1983",
+      "yearShow": "1983",
+      "title": "Flashdance",
+      "description": "Dirigida por Adrian Lyne",
+      "img": "cartas/965.svg",
+      "details": ""
+    },
+    {
+      "id": 966,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Nausicaä del Valle del Viento",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/966.svg",
+      "details": ""
+    },
+    {
+      "id": 967,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Karate Kid",
+      "description": "Dirigida por John G. Avildsen",
+      "img": "cartas/967.svg",
+      "details": ""
+    },
+    {
+      "id": 968,
+      "year": "1984",
+      "yearShow": "1984",
+      "title": "Gremlins",
+      "description": "Dirigida por Joe Dante",
+      "img": "cartas/968.svg",
+      "details": ""
+    },
+    {
+      "id": 969,
+      "year": "1985",
+      "yearShow": "1985",
+      "title": "Los Goonies",
+      "description": "Dirigida por Richard Donner",
+      "img": "cartas/969.svg",
+      "details": ""
+    },
+    {
+      "id": 970,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "El castillo en el cielo",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/970.svg",
+      "details": ""
+    },
+    {
+      "id": 971,
+      "year": "1986",
+      "yearShow": "1986",
+      "title": "El nombre de la rosa",
+      "description": "Dirigida por Jean-Jacques Annaud",
+      "img": "cartas/971.svg",
+      "details": ""
+    },
+    {
+      "id": 972,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "RoboCop",
+      "description": "Dirigida por Paul Verhoeven",
+      "img": "cartas/972.svg",
+      "details": ""
+    },
+    {
+      "id": 973,
+      "year": "1987",
+      "yearShow": "1987",
+      "title": "La princesa prometida",
+      "description": "Dirigida por Rob Reiner",
+      "img": "cartas/973.svg",
+      "details": ""
+    },
+    {
+      "id": 974,
+      "year": "1988",
+      "yearShow": "1988",
+      "title": "La tumba de las luciérnagas",
+      "description": "Dirigida por Isao Takahata",
+      "img": "cartas/974.svg",
+      "details": ""
+    },
+    {
+      "id": 975,
+      "year": "1988",
+      "yearShow": "1988",
+      "title": "Mi vecino Totoro",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/975.svg",
+      "details": ""
+    },
+    {
+      "id": 976,
+      "year": "1988",
+      "yearShow": "1988",
+      "title": "La jungla de cristal",
+      "description": "Dirigida por John McTiernan",
+      "img": "cartas/976.svg",
+      "details": ""
+    },
+    {
+      "id": 977,
+      "year": "1988",
+      "yearShow": "1988",
+      "title": "¿Quién engañó a Roger Rabbit?",
+      "description": "Dirigida por Robert Zemeckis",
+      "img": "cartas/977.svg",
+      "details": ""
+    },
+    {
+      "id": 978,
+      "year": "1989",
+      "yearShow": "1989",
+      "title": "Nicky, la aprendiz de bruja",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/978.svg",
+      "details": ""
+    },
+    {
+      "id": 979,
+      "year": "1989",
+      "yearShow": "1989",
+      "title": "Indiana Jones y la última cruzada",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/979.svg",
+      "details": ""
+    },
+    {
+      "id": 980,
+      "year": "1989",
+      "yearShow": "1989",
+      "title": "El club de los poetas muertos",
+      "description": "Dirigida por Peter Weir",
+      "img": "cartas/980.svg",
+      "details": ""
+    },
+    {
+      "id": 981,
+      "year": "1990",
+      "yearShow": "1990",
+      "title": "Pretty Woman",
+      "description": "Dirigida por Garry Marshall",
+      "img": "cartas/981.svg",
+      "details": ""
+    },
+    {
+      "id": 982,
+      "year": "1990",
+      "yearShow": "1990",
+      "title": "Eduardo Manostijeras",
+      "description": "Dirigida por Tim Burton",
+      "img": "cartas/982.svg",
+      "details": ""
+    },
+    {
+      "id": 983,
+      "year": "1990",
+      "yearShow": "1990",
+      "title": "Ghost",
+      "description": "Dirigida por Jerry Zucker",
+      "img": "cartas/983.svg",
+      "details": ""
+    },
+    {
+      "id": 984,
+      "year": "1991",
+      "yearShow": "1991",
+      "title": "Recuerdos del ayer",
+      "description": "Dirigida por Isao Takahata",
+      "img": "cartas/984.svg",
+      "details": ""
+    },
+    {
+      "id": 985,
+      "year": "1991",
+      "yearShow": "1991",
+      "title": "Terminator 2: El juicio final",
+      "description": "Dirigida por James Cameron",
+      "img": "cartas/985.svg",
+      "details": ""
+    },
+    {
+      "id": 986,
+      "year": "1992",
+      "yearShow": "1992",
+      "title": "Porco Rosso",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/986.svg",
+      "details": ""
+    },
+    {
+      "id": 987,
+      "year": "1992",
+      "yearShow": "1992",
+      "title": "Aladdín",
+      "description": "Dirigida por Ron Clements y John Musker",
+      "img": "cartas/987.svg",
+      "details": ""
+    },
+    {
+      "id": 988,
+      "year": "1992",
+      "yearShow": "1992",
+      "title": "Sister Act",
+      "description": "Dirigida por Emile Ardolino",
+      "img": "cartas/988.svg",
+      "details": ""
+    },
+    {
+      "id": 989,
+      "year": "1993",
+      "yearShow": "1993",
+      "title": "La lista de Schindler",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/989.svg",
+      "details": ""
+    },
+    {
+      "id": 990,
+      "year": "1993",
+      "yearShow": "1993",
+      "title": "Pesadilla antes de Navidad",
+      "description": "Dirigida por Henry Selick",
+      "img": "cartas/990.svg",
+      "details": ""
+    },
+    {
+      "id": 991,
+      "year": "1993",
+      "yearShow": "1993",
+      "title": "Puedo escuchar el mar",
+      "description": "Dirigida por Tomomi Mochizuki",
+      "img": "cartas/991.svg",
+      "details": ""
+    },
+    {
+      "id": 992,
+      "year": "1994",
+      "yearShow": "1994",
+      "title": "Pompoko",
+      "description": "Dirigida por Isao Takahata",
+      "img": "cartas/992.svg",
+      "details": ""
+    },
+    {
+      "id": 993,
+      "year": "1994",
+      "yearShow": "1994",
+      "title": "Pulp Fiction",
+      "description": "Dirigida por Quentin Tarantino",
+      "img": "cartas/993.svg",
+      "details": ""
+    },
+    {
+      "id": 994,
+      "year": "1995",
+      "yearShow": "1995",
+      "title": "Susurros del corazón",
+      "description": "Dirigida por Yoshifumi Kondō",
+      "img": "cartas/994.svg",
+      "details": ""
+    },
+    {
+      "id": 995,
+      "year": "1995",
+      "yearShow": "1995",
+      "title": "El día de la bestia",
+      "description": "Dirigida por Álex de la Iglesia",
+      "img": "cartas/995.svg",
+      "details": ""
+    },
+    {
+      "id": 996,
+      "year": "1995",
+      "yearShow": "1995",
+      "title": "Braveheart",
+      "description": "Dirigida por Mel Gibson",
+      "img": "cartas/996.svg",
+      "details": ""
+    },
+    {
+      "id": 997,
+      "year": "1996",
+      "yearShow": "1996",
+      "title": "Scream",
+      "description": "Dirigida por Wes Craven",
+      "img": "cartas/997.svg",
+      "details": ""
+    },
+    {
+      "id": 998,
+      "year": "1996",
+      "yearShow": "1996",
+      "title": "Tesis",
+      "description": "Dirigida por Alejandro Amenábar",
+      "img": "cartas/998.svg",
+      "details": ""
+    },
+    {
+      "id": 999,
+      "year": "1997",
+      "yearShow": "1997",
+      "title": "La princesa Mononoke",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/999.svg",
+      "details": ""
+    },
+    {
+      "id": 1000,
+      "year": "1997",
+      "yearShow": "1997",
+      "title": "Men in Black",
+      "description": "Dirigida por Barry Sonnenfeld",
+      "img": "cartas/1000.svg",
+      "details": ""
+    },
+    {
+      "id": 1001,
+      "year": "1998",
+      "yearShow": "1998",
+      "title": "Torrente, el brazo tonto de la ley",
+      "description": "Dirigida por Santiago Segura",
+      "img": "cartas/1001.svg",
+      "details": ""
+    },
+    {
+      "id": 1002,
+      "year": "1998",
+      "yearShow": "1998",
+      "title": "Salvar al soldado Ryan",
+      "description": "Dirigida por Steven Spielberg",
+      "img": "cartas/1002.svg",
+      "details": ""
+    },
+    {
+      "id": 1003,
+      "year": "1998",
+      "yearShow": "1998",
+      "title": "Mulán",
+      "description": "Dirigida por Tony Bancroft y Barry Cook",
+      "img": "cartas/1003.svg",
+      "details": ""
+    },
+    {
+      "id": 1004,
+      "year": "1999",
+      "yearShow": "1999",
+      "title": "Mis vecinos los Yamada",
+      "description": "Dirigida por Isao Takahata",
+      "img": "cartas/1004.svg",
+      "details": ""
+    },
+    {
+      "id": 1005,
+      "year": "1999",
+      "yearShow": "1999",
+      "title": "El sexto sentido",
+      "description": "Dirigida por M. Night Shyamalan",
+      "img": "cartas/1005.svg",
+      "details": ""
+    },
+    {
+      "id": 1006,
+      "year": "1999",
+      "yearShow": "1999",
+      "title": "El club de la lucha",
+      "description": "Dirigida por David Fincher",
+      "img": "cartas/1006.svg",
+      "details": ""
+    },
+    {
+      "id": 1007,
+      "year": "2000",
+      "yearShow": "2000",
+      "title": "Náufrago",
+      "description": "Dirigida por Robert Zemeckis",
+      "img": "cartas/1007.svg",
+      "details": ""
+    },
+    {
+      "id": 1008,
+      "year": "2001",
+      "yearShow": "2001",
+      "title": "El viaje de Chihiro",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/1008.svg",
+      "details": ""
+    },
+    {
+      "id": 1009,
+      "year": "2001",
+      "yearShow": "2001",
+      "title": "Amélie",
+      "description": "Dirigida por Jean-Pierre Jeunet",
+      "img": "cartas/1009.svg",
+      "details": ""
+    },
+    {
+      "id": 1010,
+      "year": "2001",
+      "yearShow": "2001",
+      "title": "Shrek",
+      "description": "Dirigida por Andrew Adamson y Vicky Jenson",
+      "img": "cartas/1010.svg",
+      "details": ""
+    },
+    {
+      "id": 1011,
+      "year": "2002",
+      "yearShow": "2002",
+      "title": "Haru en el reino de los gatos",
+      "description": "Dirigida por Hiroyuki Morita",
+      "img": "cartas/1011.svg",
+      "details": ""
+    },
+    {
+      "id": 1012,
+      "year": "2002",
+      "yearShow": "2002",
+      "title": "Spider-Man",
+      "description": "Dirigida por Sam Raimi",
+      "img": "cartas/1012.svg",
+      "details": ""
+    },
+    {
+      "id": 1013,
+      "year": "2003",
+      "yearShow": "2003",
+      "title": "Piratas del Caribe",
+      "description": "Dirigida por Gore Verbinski",
+      "img": "cartas/1013.svg",
+      "details": ""
+    },
+    {
+      "id": 1014,
+      "year": "2003",
+      "yearShow": "2003",
+      "title": "Kill Bill",
+      "description": "Dirigida por Quentin Tarantino",
+      "img": "cartas/1014.svg",
+      "details": ""
+    },
+    {
+      "id": 1015,
+      "year": "2004",
+      "yearShow": "2004",
+      "title": "El castillo ambulante",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/1015.svg",
+      "details": ""
+    },
+    {
+      "id": 1016,
+      "year": "2004",
+      "yearShow": "2004",
+      "title": "Mar adentro",
+      "description": "Dirigida por Alejandro Amenábar",
+      "img": "cartas/1016.svg",
+      "details": ""
+    },
+    {
+      "id": 1017,
+      "year": "2004",
+      "yearShow": "2004",
+      "title": "Los Increíbles",
+      "description": "Dirigida por Brad Bird",
+      "img": "cartas/1017.svg",
+      "details": ""
+    },
+    {
+      "id": 1018,
+      "year": "2005",
+      "yearShow": "2005",
+      "title": "Charlie y la fábrica de chocolate",
+      "description": "Dirigida por Tim Burton",
+      "img": "cartas/1018.svg",
+      "details": ""
+    },
+    {
+      "id": 1019,
+      "year": "2006",
+      "yearShow": "2006",
+      "title": "Cuentos de Terramar",
+      "description": "Dirigida por Gorō Miyazaki",
+      "img": "cartas/1019.svg",
+      "details": ""
+    },
+    {
+      "id": 1020,
+      "year": "2006",
+      "yearShow": "2006",
+      "title": "Volver",
+      "description": "Dirigida por Pedro Almodóvar",
+      "img": "cartas/1020.svg",
+      "details": ""
+    },
+    {
+      "id": 1021,
+      "year": "2007",
+      "yearShow": "2007",
+      "title": "El orfanato",
+      "description": "Dirigida por J. A. Bayona",
+      "img": "cartas/1021.svg",
+      "details": ""
+    },
+    {
+      "id": 1022,
+      "year": "2007",
+      "yearShow": "2007",
+      "title": "[REC]",
+      "description": "Dirigida por Jaume Balagueró y Paco Plaza",
+      "img": "cartas/1022.svg",
+      "details": ""
+    },
+    {
+      "id": 1023,
+      "year": "2007",
+      "yearShow": "2007",
+      "title": "Ratatouille",
+      "description": "Dirigida por Brad Bird",
+      "img": "cartas/1023.svg",
+      "details": ""
+    },
+    {
+      "id": 1024,
+      "year": "2008",
+      "yearShow": "2008",
+      "title": "Ponyo en el acantilado",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/1024.svg",
+      "details": ""
+    },
+    {
+      "id": 1025,
+      "year": "2008",
+      "yearShow": "2008",
+      "title": "El caballero oscuro",
+      "description": "Dirigida por Christopher Nolan",
+      "img": "cartas/1025.svg",
+      "details": ""
+    },
+    {
+      "id": 1026,
+      "year": "2008",
+      "yearShow": "2008",
+      "title": "WALL·E",
+      "description": "Dirigida por Andrew Stanton",
+      "img": "cartas/1026.svg",
+      "details": ""
+    },
+    {
+      "id": 1027,
+      "year": "2009",
+      "yearShow": "2009",
+      "title": "Up",
+      "description": "Dirigida por Pete Docter",
+      "img": "cartas/1027.svg",
+      "details": ""
+    },
+    {
+      "id": 1028,
+      "year": "2010",
+      "yearShow": "2010",
+      "title": "Arrietty y el mundo de los diminutos",
+      "description": "Dirigida por Hiromasa Yonebayashi",
+      "img": "cartas/1028.svg",
+      "details": ""
+    },
+    {
+      "id": 1029,
+      "year": "2010",
+      "yearShow": "2010",
+      "title": "Gru, mi villano favorito",
+      "description": "Dirigida por Pierre Coffin y Chris Renaud",
+      "img": "cartas/1029.svg",
+      "details": ""
+    },
+    {
+      "id": 1030,
+      "year": "2011",
+      "yearShow": "2011",
+      "title": "La colina de las amapolas",
+      "description": "Dirigida por Gorō Miyazaki",
+      "img": "cartas/1030.svg",
+      "details": ""
+    },
+    {
+      "id": 1031,
+      "year": "2011",
+      "yearShow": "2011",
+      "title": "Intocable",
+      "description": "Dirigida por Olivier Nakache y Éric Toledano",
+      "img": "cartas/1031.svg",
+      "details": ""
+    },
+    {
+      "id": 1032,
+      "year": "2012",
+      "yearShow": "2012",
+      "title": "Los juegos del hambre",
+      "description": "Dirigida por Gary Ross",
+      "img": "cartas/1032.svg",
+      "details": ""
+    },
+    {
+      "id": 1033,
+      "year": "2012",
+      "yearShow": "2012",
+      "title": "Lo imposible",
+      "description": "Dirigida por J. A. Bayona",
+      "img": "cartas/1033.svg",
+      "details": ""
+    },
+    {
+      "id": 1034,
+      "year": "2013",
+      "yearShow": "2013",
+      "title": "El viento se levanta",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/1034.svg",
+      "details": ""
+    },
+    {
+      "id": 1035,
+      "year": "2013",
+      "yearShow": "2013",
+      "title": "El cuento de la princesa Kaguya",
+      "description": "Dirigida por Isao Takahata",
+      "img": "cartas/1035.svg",
+      "details": ""
+    },
+    {
+      "id": 1036,
+      "year": "2013",
+      "yearShow": "2013",
+      "title": "Frozen",
+      "description": "Dirigida por Chris Buck y Jennifer Lee",
+      "img": "cartas/1036.svg",
+      "details": ""
+    },
+    {
+      "id": 1037,
+      "year": "2014",
+      "yearShow": "2014",
+      "title": "El recuerdo de Marnie",
+      "description": "Dirigida por Hiromasa Yonebayashi",
+      "img": "cartas/1037.svg",
+      "details": ""
+    },
+    {
+      "id": 1038,
+      "year": "2014",
+      "yearShow": "2014",
+      "title": "Ocho apellidos vascos",
+      "description": "Dirigida por Emilio Martínez-Lázaro",
+      "img": "cartas/1038.svg",
+      "details": ""
+    },
+    {
+      "id": 1039,
+      "year": "2014",
+      "yearShow": "2014",
+      "title": "Interstellar",
+      "description": "Dirigida por Christopher Nolan",
+      "img": "cartas/1039.svg",
+      "details": ""
+    },
+    {
+      "id": 1040,
+      "year": "2015",
+      "yearShow": "2015",
+      "title": "Del revés",
+      "description": "Dirigida por Pete Docter",
+      "img": "cartas/1040.svg",
+      "details": ""
+    },
+    {
+      "id": 1041,
+      "year": "2016",
+      "yearShow": "2016",
+      "title": "La tortuga roja",
+      "description": "Dirigida por Michaël Dudok de Wit",
+      "img": "cartas/1041.svg",
+      "details": ""
+    },
+    {
+      "id": 1042,
+      "year": "2016",
+      "yearShow": "2016",
+      "title": "Your Name",
+      "description": "Dirigida por Makoto Shinkai",
+      "img": "cartas/1042.svg",
+      "details": ""
+    },
+    {
+      "id": 1043,
+      "year": "2016",
+      "yearShow": "2016",
+      "title": "La La Land",
+      "description": "Dirigida por Damien Chazelle",
+      "img": "cartas/1043.svg",
+      "details": ""
+    },
+    {
+      "id": 1044,
+      "year": "2017",
+      "yearShow": "2017",
+      "title": "It",
+      "description": "Dirigida por Andy Muschietti",
+      "img": "cartas/1044.svg",
+      "details": ""
+    },
+    {
+      "id": 1045,
+      "year": "2018",
+      "yearShow": "2018",
+      "title": "Bohemian Rhapsody",
+      "description": "Dirigida por Bryan Singer",
+      "img": "cartas/1045.svg",
+      "details": ""
+    },
+    {
+      "id": 1046,
+      "year": "2019",
+      "yearShow": "2019",
+      "title": "Joker",
+      "description": "Dirigida por Todd Phillips",
+      "img": "cartas/1046.svg",
+      "details": ""
+    },
+    {
+      "id": 1047,
+      "year": "2019",
+      "yearShow": "2019",
+      "title": "Vengadores: Endgame",
+      "description": "Dirigida por Anthony y Joe Russo",
+      "img": "cartas/1047.svg",
+      "details": ""
+    },
+    {
+      "id": 1048,
+      "year": "2020",
+      "yearShow": "2020",
+      "title": "Soul",
+      "description": "Dirigida por Pete Docter",
+      "img": "cartas/1048.svg",
+      "details": ""
+    },
+    {
+      "id": 1049,
+      "year": "2020",
+      "yearShow": "2020",
+      "title": "Earwig y la bruja",
+      "description": "Dirigida por Gorō Miyazaki",
+      "img": "cartas/1049.svg",
+      "details": ""
+    },
+    {
+      "id": 1050,
+      "year": "2021",
+      "yearShow": "2021",
+      "title": "Encanto",
+      "description": "Dirigida por Jared Bush y Byron Howard",
+      "img": "cartas/1050.svg",
+      "details": ""
+    },
+    {
+      "id": 1051,
+      "year": "2021",
+      "yearShow": "2021",
+      "title": "Dune",
+      "description": "Dirigida por Denis Villeneuve",
+      "img": "cartas/1051.svg",
+      "details": ""
+    },
+    {
+      "id": 1052,
+      "year": "2022",
+      "yearShow": "2022",
+      "title": "Top Gun: Maverick",
+      "description": "Dirigida por Joseph Kosinski",
+      "img": "cartas/1052.svg",
+      "details": ""
+    },
+    {
+      "id": 1053,
+      "year": "2023",
+      "yearShow": "2023",
+      "title": "El chico y la garza",
+      "description": "Dirigida por Hayao Miyazaki",
+      "img": "cartas/1053.svg",
+      "details": ""
+    },
+    {
+      "id": 1054,
+      "year": "2023",
+      "yearShow": "2023",
+      "title": "Barbie",
+      "description": "Dirigida por Greta Gerwig",
+      "img": "cartas/1054.svg",
+      "details": ""
+    },
+    {
+      "id": 1055,
+      "year": "2024",
+      "yearShow": "2024",
+      "title": "Robot salvaje",
+      "description": "Dirigida por Chris Sanders",
+      "img": "cartas/1055.svg",
+      "details": ""
+    },
+    {
+      "id": 1056,
+      "year": "2024",
+      "yearShow": "2024",
+      "title": "Flow",
+      "description": "Dirigida por Gints Zilbalodis",
+      "img": "cartas/1056.svg",
+      "details": ""
     }
   ]
 }

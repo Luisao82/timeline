@@ -188,21 +188,24 @@ test('se pueden mezclar varios temas, y al volver a elegir siguen marcados', () 
   fireEvent.click(screen.getByRole('checkbox', { name: /^Cine/ }));
   expect(screen.getByRole('button', { name: 'Marca al menos 2 temas' })).toBeDisabled();
   fireEvent.click(screen.getByRole('checkbox', { name: /^Videojuegos/ }));
-  fireEvent.click(screen.getByRole('button', { name: `Jugar con ${cine.cartas.length * 2} cartas` }));
+  // Los dos temas ponen tantas cartas como tenga el más pequeño.
+  const porTema = Math.min(cine.cartas.length, videojuegos.cartas.length);
+  const [mayor, tipoMayor] = cine.cartas.length > videojuegos.cartas.length ? [cine, 'Película'] : [videojuegos, 'Videojuego'];
+  fireEvent.click(screen.getByRole('button', { name: `Jugar con ${porTema * 2} cartas` }));
 
   expect(window.location.pathname).toBe('/Partida');
   const s = usePartidaStore.getState();
   const mano = usePlayersStore.getState().players[0].cards;
   const cartas = [...s.mazo, ...s.mesa, ...mano];
   const deTema = (tema) => cartas.filter((c) => tema.cartas.some((t) => t.id === c.id));
-  expect(new Set(cartas.map((c) => c.id)).size).toBe(cine.cartas.length * 2);
-  expect(deTema(cine)).toHaveLength(cine.cartas.length);
-  expect(deTema(videojuegos)).toHaveLength(cine.cartas.length);
-  // Otra partida saca otros videojuegos (que coincidan los 57 de 200 es imposible en la práctica).
-  const antes = deTema(videojuegos).map((c) => c.id);
+  expect(new Set(cartas.map((c) => c.id)).size).toBe(porTema * 2);
+  expect(deTema(cine)).toHaveLength(porTema);
+  expect(deTema(videojuegos)).toHaveLength(porTema);
+  // Otra partida saca otras cartas del tema mayor (que coincidan todas es imposible en la práctica).
+  const antes = deTema(mayor).map((c) => c.id);
   s.getCards();
-  expect(usePartidaStore.getState().mazo).toHaveLength(cine.cartas.length * 2);
-  expect(usePartidaStore.getState().mazo.filter((c) => c.tipo === 'Videojuego').every((c) => antes.includes(c.id))).toBe(false);
+  expect(usePartidaStore.getState().mazo).toHaveLength(porTema * 2);
+  expect(usePartidaStore.getState().mazo.filter((c) => c.tipo === tipoMayor).every((c) => antes.includes(c.id))).toBe(false);
   expect(screen.getByRole('button', { name: `${mano[0].title} ${mano[0].tipo}` })).toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: 'Menú' }));
   expect(screen.getByRole('dialog')).toHaveTextContent('Cine, año de estreno original; Videojuegos, año del primer lanzamiento.');

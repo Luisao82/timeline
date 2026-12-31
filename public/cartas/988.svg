@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><clipPath id="c988-f1"><path d="M182 236H218L212 338H188Z"/></clipPath><clipPath id="c988-f2"><path d="M136 166a64 64 0 1 0 128 0a64 64 0 1 0 -128 0Z"/></clipPath></defs>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<g clip-path="url(#c988-f1)" stroke="none"><path fill="#1f5f5b" d="M182 236H218L212 338H188Z"/><path fill="#2b1608" d="M222 0H400V400H182Z"/></g>
+<path stroke-width="8" d="M182 236H218L212 338H188Z"/>
+<path fill="#2b1608" d="M110 300C96 190 120 74 200 74C280 74 304 190 290 300C262 292 250 270 250 240H150C150 270 138 292 110 300Z" stroke-width="8"/>
+<g clip-path="url(#c988-f2)" stroke="none"><path fill="#7fb5a5" d="M136 166a64 64 0 1 0 128 0a64 64 0 1 0 -128 0Z"/><path fill="#1f5f5b" d="M226 90C246 140 240 190 206 235H270V90Z"/></g>
+<path stroke-width="8" d="M136 166a64 64 0 1 0 128 0a64 64 0 1 0 -128 0Z"/>
+<path stroke="#2b1608" stroke-width="4" d="M140 146H260M136 168H264M142 192H258M172 110V222M200 104V230M228 110V222"/>
+<path fill="#fdf0cf" d="M124 150C126 92 160 82 200 82C240 82 274 92 276 150C262 118 240 108 200 108C160 108 138 118 124 150Z" stroke-width="6"/>
+<path fill="#fcd34d" d="M160 228h80v18h-80Z" stroke-width="6"/>
+<path stroke="#2b1608" stroke-width="7" d="M84 188V142L68 148M316 120V166"/>
+<path fill="#2b1608" d="M65 190a11 9 0 1 0 22 0a11 9 0 1 0 -22 0Z" stroke="none"/>
+<path fill="#2b1608" d="M297 168a11 9 0 1 0 22 0a11 9 0 1 0 -22 0Z" stroke="none"/>
+<path stroke="#2b1608" stroke-width="6" d="M316 120C328 124 330 134 328 142"/>
+</g>
+</svg>

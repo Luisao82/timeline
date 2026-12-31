@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><clipPath id="c1039-f1"><path d="M60 196C100 176 300 176 340 196C300 226 100 226 60 196Z"/></clipPath><clipPath id="c1039-f2"><path d="M270 276h36v48h-36Z"/></clipPath></defs>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#d97706" d="M88 190a112 112 0 1 0 224 0a112 112 0 1 0 -224 0Z" stroke-width="8"/>
+<path fill="#fcd34d" d="M108 190a92 92 0 1 0 184 0a92 92 0 1 0 -184 0Z" stroke-width="5"/>
+<path fill="#2b1608" d="M128 190a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" stroke="none"/>
+<g clip-path="url(#c1039-f1)" stroke="none"><path fill="#fcd34d" d="M60 196C100 176 300 176 340 196C300 226 100 226 60 196Z"/><path fill="#d97706" d="M200 170H345V230H230Z"/></g>
+<path stroke-width="7" d="M60 196C100 176 300 176 340 196C300 226 100 226 60 196Z"/>
+<path stroke="#fdf0cf" stroke-width="5" d="M96 198C150 208 250 208 304 198"/>
+<path stroke="#fdf0cf" stroke-width="6" d="M112 142C124 114 146 96 172 88"/>
+<g transform="rotate(-28 288 300)">
+<g clip-path="url(#c1039-f2)" stroke="none"><path fill="#7fb5a5" d="M270 276h36v48h-36Z"/><path fill="#1f5f5b" d="M292 0H400V400H288Z"/></g>
+<path stroke-width="6" d="M270 276h36v48h-36Z"/>
+<path fill="#b5402a" d="M230 288h34v24h-34Z" stroke-width="5"/>
+<path fill="#b5402a" d="M312 288h34v24h-34Z" stroke-width="5"/>
+</g>
+<path fill="#fcd34d" d="M84 82L87 93L98 96L87 99L84 110L81 99L70 96L81 93Z" stroke-width="4"/>
+<path fill="#fcd34d" d="M320 68L324 80L336 84L324 88L320 100L316 88L304 84L316 80Z" stroke-width="4"/>
+<path fill="#fcd34d" d="M92 282L96 294L108 298L96 302L92 314L88 302L76 298L88 294Z" stroke-width="4"/>
+<path fill="#fcd34d" d="M170 321L172 328L179 330L172 332L170 339L168 332L161 330L168 328Z" stroke-width="4"/>
+</g>
+</svg>
