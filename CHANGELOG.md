@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.13.1] - 2026-12-31
+
+### Corregido
+- Con el móvil en horizontal y muy poca altura, la mesa cabe entera y las cartas de la mano ya no se cortan por abajo.
+
 ## [0.13.0] - 2026-12-31
 
 ### Añadido

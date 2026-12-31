@@ -35,13 +35,13 @@ export const CartaMesa = ({ carta, nueva }) => {
   return (
     <div
       data-id={carta.id}
-      className={`${base} h-44 w-32 shrink-0 p-1.5 bajo:h-[10.25rem] bajo:w-40 holgado:h-56 holgado:w-40 holgado:p-2 apaisado:h-[8.25rem] apaisado:w-52 alto:h-56 alto:w-44 alto:p-2 ${nueva ? "animate-aparecer ring-4 ring-amber-300" : ""}`}
+      className={`${base} h-44 w-32 shrink-0 p-1.5 bajo:h-[10.25rem] bajo:w-40 holgado:h-56 holgado:w-40 holgado:p-2 apaisado:h-[8.25rem] raso:h-[6.75rem] raso:w-56 raso:p-1 apaisado:w-52 alto:h-56 alto:w-44 alto:p-2 ${nueva ? "animate-aparecer ring-4 ring-amber-300" : ""}`}
     >
-      <p className="w-full rounded-md bg-amber-900 px-1 font-lilita text-base leading-snug text-amber-50 holgado:text-lg alto:text-xl">{carta.yearShow}</p>
+      <p className="w-full rounded-md bg-amber-900 px-1 font-lilita text-base leading-snug text-amber-50 holgado:text-lg alto:text-xl raso:text-sm raso:leading-tight">{carta.yearShow}</p>
       <h3 className={`mt-1 text-[0.8125rem] font-bold leading-[1.15] holgado:text-[0.9375rem] alto:mt-2 alto:text-base alto:leading-tight ${margen}`}>{carta.title}</h3>
       <p className={`mt-1 text-xs leading-[1.15] holgado:text-[0.8125rem] alto:mt-2 alto:text-sm alto:leading-snug ${margen}`}>{carta.description}</p>
       {/* Si no queda el alto mínimo, la ilustración salta a una segunda columna, que no se ve. */}
-      <div className={`flex min-h-0 w-full flex-1 flex-col flex-wrap content-start overflow-hidden ${alLado ? "apaisado:absolute apaisado:bottom-1.5 apaisado:right-1.5 apaisado:top-[1.875rem] apaisado:w-16" : "apaisado:hidden"}`}>
+      <div className={`flex min-h-0 w-full flex-1 flex-col flex-wrap content-start overflow-hidden ${alLado ? "apaisado:absolute apaisado:bottom-1.5 apaisado:right-1.5 apaisado:top-[1.875rem] apaisado:w-16 raso:bottom-1 raso:top-[1.375rem]" : "apaisado:hidden"}`}>
         <span className="h-px w-full" />
         <Ilustracion img={carta.img} className="mt-1.5 min-h-[2.2rem] w-full flex-1 basis-0 rounded-md" />
       </div>

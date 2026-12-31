@@ -47,6 +47,13 @@
       url('./assets/fondo.jpg') center / cover;
   }
 
+  @screen raso {
+    .pantalla {
+      padding-top: max(0.375rem, env(safe-area-inset-top));
+      padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
+    }
+  }
+
   /* El arrastre de la carta es nuestro. Si la mano no cabe entera, el gesto horizontal la desplaza. */
   .carta-mano {
     touch-action: none;

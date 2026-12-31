@@ -15,6 +15,9 @@ module.exports = {
         holgado: { raw: '(orientation: portrait) and (min-height: 800px) and (max-width: 767px), (min-width: 768px) and (min-height: 760px) and (max-height: 879px)' },
         // Tablet y escritorio con altura para cartas grandes
         alto: { raw: '(min-width: 768px) and (min-height: 880px)' },
+        // Móvil en horizontal con tan poca altura que la mesa no cabe a su tamaño normal.
+        // También cumple apaisado: va el último para mandar sobre él.
+        raso: { raw: '(orientation: landscape) and (max-height: 389px)' },
       },
       backgroundImage: {
         'card': "url('./assets/card-mesa.jpg')",

@@ -7,7 +7,7 @@ const Deck = () => {
   const card = mazo[0];
 
   return (
-    <section aria-label="Mazo" className="flex min-w-0 items-center gap-2 rounded-xl bg-stone-950/60 px-3 py-1.5 text-sm text-amber-50 bajo:py-1 apaisado:w-80 apaisado:shrink-0 alto:w-44 alto:shrink-0 alto:flex-col alto:bg-transparent alto:p-0">
+    <section aria-label="Mazo" className="flex min-w-0 items-center gap-2 rounded-xl bg-stone-950/60 px-3 py-1.5 text-sm text-amber-50 bajo:py-1 apaisado:w-80 raso:w-60 raso:py-0.5 apaisado:shrink-0 alto:w-44 alto:shrink-0 alto:flex-col alto:bg-transparent alto:p-0">
       <p className="shrink-0 font-lilita text-base text-amber-300 alto:text-xl">Mazo · {mazo.length}</p>
       {card ? (
         <>
