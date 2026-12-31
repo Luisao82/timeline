@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><clipPath id="c904-f1"><path d="M106 142a82 82 0 1 0 164 0a82 82 0 1 0 -164 0Z"/></clipPath><clipPath id="c904-f2"><path d="M156 242H318C334 242 336 262 332 286H156Z"/></clipPath><clipPath id="c904-f3"><path d="M166 262C140 262 110 280 66 292C60 312 74 322 90 318C130 312 152 300 176 292Z"/></clipPath></defs>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<g clip-path="url(#c904-f1)" stroke="none"><path fill="#fcd34d" d="M106 142a82 82 0 1 0 164 0a82 82 0 1 0 -164 0Z"/><path fill="#d97706" d="M220 50C256 110 240 180 176 230H280V50Z"/></g>
+<path stroke-width="8" d="M106 142a82 82 0 1 0 164 0a82 82 0 1 0 -164 0Z"/>
+<circle cx="160" cy="116" r="11" fill="#d97706" stroke="none"/>
+<circle cx="196" cy="186" r="8" fill="#d97706" stroke="none"/>
+<path fill="#fdf0cf" d="M72 150C120 130 250 126 320 142C270 158 150 166 72 150Z" stroke-width="7"/>
+<g transform="rotate(-18 200 280)">
+<g clip-path="url(#c904-f2)" stroke="none"><path fill="#7fb5a5" d="M156 242H318C334 242 336 262 332 286H156Z"/><path fill="#1f5f5b" d="M290 0H400V400H250Z"/></g>
+<path stroke-width="8" d="M156 242H318C334 242 336 262 332 286H156Z"/>
+<path stroke="#fdf0cf" stroke-width="6" d="M170 256H290"/>
+<g clip-path="url(#c904-f3)" stroke="none"><path fill="#b5402a" d="M166 262C140 262 110 280 66 292C60 312 74 322 90 318C130 312 152 300 176 292Z"/><path fill="#78350f" d="M60 304L176 278V330H60Z"/></g>
+<path stroke-width="8" d="M166 262C140 262 110 280 66 292C60 312 74 322 90 318C130 312 152 300 176 292Z"/>
+<circle cx="166" cy="277" r="6" fill="#fcd34d" stroke-width="5"/>
+</g>
+</g>
+</svg>

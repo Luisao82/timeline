@@ -3,6 +3,11 @@
 Cambios relevantes de Timeline, de la versión más reciente a la más antigua.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.15.0] - 2026-12-31
+
+### Añadido
+- 156 películas nuevas en el tema Cine, que pasa de 57 a 213, cada una con su ilustración propia. Entre ellas, las de Studio Ghibli.
+
 ## [0.14.0] - 2026-12-31
 
 ### Cambiado

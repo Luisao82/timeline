@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><pattern id="c994-t0" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.7" fill="#78350f"/></pattern><clipPath id="c994-f1"><path d="M200 164C236 160 254 180 250 206C246 222 234 226 236 240C240 254 264 262 264 298C262 334 232 346 200 346C168 346 138 334 136 298C136 262 160 254 164 240C166 226 154 222 150 206C146 180 164 160 200 164Z"/></clipPath></defs>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(28 200 200)">
+<path fill="#78350f" d="M190 64H210V200H190Z" stroke-width="7"/>
+<path fill="#78350f" d="M184 48H216V76H184Z" stroke-width="7"/>
+<path stroke="#2b1608" stroke-width="9" d="M170 56H184M216 56H230M170 70H184M216 70H230"/>
+<g clip-path="url(#c994-f1)" stroke="none"><path fill="#d97706" d="M200 164C236 160 254 180 250 206C246 222 234 226 236 240C240 254 264 262 264 298C262 334 232 346 200 346C168 346 138 334 136 298C136 262 160 254 164 240C166 226 154 222 150 206C146 180 164 160 200 164Z"/><path fill="#78350f" d="M222 160C250 230 250 300 200 350H270V160Z"/><path fill="url(#c994-t0)" d="M200 160C226 230 226 300 176 350H204C252 300 250 230 222 160Z"/></g>
+<path stroke-width="8" d="M200 164C236 160 254 180 250 206C246 222 234 226 236 240C240 254 264 262 264 298C262 334 232 346 200 346C168 346 138 334 136 298C136 262 160 254 164 240C166 226 154 222 150 206C146 180 164 160 200 164Z"/>
+<path fill="#2b1608" d="M188 100H212V234H188Z" stroke="none"/>
+<path stroke="#fdf0cf" stroke-width="2.5" d="M196 84V300M204 84V300"/>
+<path stroke="#fcd34d" stroke-width="9" d="M178 272H222"/>
+<path fill="#2b1608" d="M188 300H212L206 336H194Z" stroke="none"/>
+<path stroke="#2b1608" stroke-width="5" d="M168 246C160 256 172 268 164 282M232 246C240 256 228 268 236 282"/>
+<path stroke="#fcd34d" stroke-width="6" d="M152 300C152 286 158 276 164 270"/>
+</g>
+<path stroke="#2b1608" stroke-width="13" d="M318 74L272 336"/>
+<path stroke="#fcd34d" stroke-width="5" d="M318 74L272 336"/>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#1f5f5b" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#7fb5a5" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><clipPath id="c1044-f1"><path d="M60 268H340V338H60Z"/></clipPath><clipPath id="c1044-f2"><path d="M206 58C258 58 284 96 280 134C276 172 236 202 206 202C176 202 136 172 132 134C128 96 154 58 206 58Z"/></clipPath></defs>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<g clip-path="url(#c1044-f1)" stroke="none"><path fill="#7fb5a5" d="M60 268H340V338H60Z"/><path fill="#1f5f5b" d="M250 260H345V345H230Z"/></g>
+<path stroke-width="8" d="M60 268H340V338H60Z"/>
+<path fill="#2b1608" d="M104 284H296V322H104Z" stroke-width="6"/>
+<path fill="#fcd34d" d="M162 302a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" stroke="none"/>
+<path fill="#fcd34d" d="M204 302a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" stroke="none"/>
+<path stroke="#2b1608" stroke-width="5" d="M60 268H340"/>
+<path stroke="#2b1608" stroke-width="6" d="M206 210C192 230 216 246 200 286"/>
+<path fill="#78350f" d="M194 200H218L224 214H188Z" stroke-width="6"/>
+<g clip-path="url(#c1044-f2)" stroke="none"><path fill="#b5402a" d="M206 58C258 58 284 96 280 134C276 172 236 202 206 202C176 202 136 172 132 134C128 96 154 58 206 58Z"/><path fill="#78350f" d="M236 50C264 110 250 170 206 210H295V50Z"/></g>
+<path stroke-width="8" d="M206 58C258 58 284 96 280 134C276 172 236 202 206 202C176 202 136 172 132 134C128 96 154 58 206 58Z"/>
+<path stroke="#fdf0cf" stroke-width="8" d="M154 122C156 102 168 90 184 84"/>
+<path stroke="#1f5f5b" stroke-width="7" d="M84 90L74 114M104 150L94 174M320 90L310 114M314 160L304 184M80 200L70 224M334 210L324 234"/>
+</g>
+</svg>

@@ -9,7 +9,7 @@ import juegos from "../assets/juegos.json";
 
 /*
 Temas del juego. Para añadir uno: crea su JSON en src/assets con el mismo formato, con ids que no
-use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600, las cofradías del 601 al 645, las series del 701 al 800 y los juegos de mesa del 801 al 878), y añade aquí su ficha.
+use ningún otro tema (los inventos llegan al 71, el cine va del 101 al 157 y del 901 al 1056 y los videojuegos del 201 al 400 y las batallas del 401 al 485 y los clásicos del 501 al 600, las cofradías del 601 al 645, las series del 701 al 800 y los juegos de mesa del 801 al 878), y añade aquí su ficha.
 Con 4 jugadores y 8 cartas se reparten 33: hacen falta bastantes más para poder robar.
   tipo: qué es cada carta, en singular. Se ve en las partidas mezcladas; sin tipo, el tema no se puede mezclar.
   fecha: qué significa el año de las cartas.

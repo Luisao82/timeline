@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<path fill="#b5402a" d="M-800-800H1200V1200H-800Z"/>
+<path fill="#d97706" d="M200 200L-9 -1386L409 -1386ZM200 200L812 -1278L1174 -1069ZM200 200L1469 -774L1678 -412ZM200 200L1786 -9L1786 409ZM200 200L1678 812L1469 1174ZM200 200L1174 1469L812 1678ZM200 200L409 1786L-9 1786ZM200 200L-412 1678L-774 1469ZM200 200L-1069 1174L-1278 812ZM200 200L-1386 409L-1386 -9ZM200 200L-1278 -412L-1069 -774ZM200 200L-774 -1069L-412 -1278Z"/>
+<circle cx="200" cy="200" r="150" fill="#fdf0cf"/>
+<defs><clipPath id="c934-f1"><path d="M88 108H292L198 214H182Z"/></clipPath><clipPath id="c934-f2"><path d="M182 212H198V292H182Z"/></clipPath></defs>
+<g fill="none" stroke="#2b1608" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#2b1608" stroke-width="10" d="M262 72L186 154"/>
+<path stroke="#fcd34d" stroke-width="3" d="M262 72L190 150"/>
+<g clip-path="url(#c934-f1)" stroke="none"><path fill="#fdf0cf" d="M88 108H292L198 214H182Z"/><path fill="#7fb5a5" d="M104 126H276L196 210H184Z"/><path fill="#1f5f5b" d="M210 126H280L196 214Z"/></g>
+<path stroke-width="8" d="M88 108H292L198 214H182Z"/>
+<path fill="#1f5f5b" d="M174 150a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z" stroke-width="6"/>
+<circle cx="186" cy="146" r="6" fill="#b5402a" stroke="none"/>
+<g clip-path="url(#c934-f2)" stroke="none"><path fill="#fdf0cf" d="M182 212H198V292H182Z"/><path fill="#fcd34d" d="M190 0H400V400H190Z"/></g>
+<path stroke-width="7" d="M182 212H198V292H182Z"/>
+<path fill="#fdf0cf" d="M130 304C140 290 240 290 250 304Z" stroke-width="7"/>
+<path fill="#2b1608" d="M200 306L140 282V334ZM200 306L260 282V334Z" stroke-width="8"/>
+<path fill="#2b1608" d="M188 308a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z" stroke-width="8"/>
+<path stroke="#1f5f5b" stroke-width="5" d="M154 298V318M246 298V318"/>
+<path fill="#fcd34d" d="M306 128L312 146L330 152L312 158L306 176L300 158L282 152L300 146Z" stroke-width="5"/>
+<path fill="#fcd34d" d="M84 182L88 196L102 200L88 204L84 218L80 204L66 200L80 196Z" stroke-width="5"/>
+</g>
+</svg>
